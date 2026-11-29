@@ -51,7 +51,7 @@ def main() -> None:
 
     for category, source_dir in SOURCES.items():
         for source in sorted(source_dir.iterdir()):
-            if not source.is_file() or source.suffix.lower() not in {".jpg", ".jpeg", ".png"}:
+            if not source.is_file() or source.suffix.lower() not in {".jpg", ".jpeg", ".png", ".webp"}:
                 continue
 
             stem = slugify(source.stem)

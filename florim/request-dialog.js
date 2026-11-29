@@ -1,6 +1,7 @@
 (() => {
   const dialog = document.getElementById('florimRequestDialog');
   if (!dialog) return;
+  const brand = document.body.dataset.catalogBrand || 'Florim';
   const form = dialog.querySelector('[data-contact-form]');
   const closeButton = dialog.querySelector('.florim-request-dialog__close');
   const requestTypes = [...form.querySelectorAll('[name="requestType"]')];
@@ -23,7 +24,7 @@
       `\u00dcr\u00fcn / koleksiyon: ${value('product')}`,
       `A\u00e7\u0131klama: ${value('message')}`,
     ].join('\n');
-    emailLink.href = `mailto:info@bekamar.com?subject=${encodeURIComponent(`Florim - ${type}`)}&body=${encodeURIComponent(body)}`;
+    emailLink.href = `mailto:info@bekamar.com?subject=${encodeURIComponent(`${brand} - ${type}`)}&body=${encodeURIComponent(body)}`;
   };
 
   form.addEventListener('input', updateEmailFallback);
@@ -34,12 +35,11 @@
       lastTrigger = trigger;
       selectedType = trigger.dataset.requestType;
       requestTypes.forEach((field) => { field.checked = field.value === selectedType; });
-      form.elements.namedItem('topic').value = 'Katalog / Numune talebi';
       form.elements.namedItem('message').value = selectedType === 'Katalog talebi'
-        ? 'Florim koleksiyon katalo\u011fu talep ediyorum.'
+        ? `${brand} koleksiyon katalo\u011fu talep ediyorum.`
         : selectedType === 'Numune talebi'
-          ? 'Florim \u00fcr\u00fcn numunesi talep ediyorum. \u0130lgilendi\u011fim koleksiyon / \u00fcr\u00fcn: '
-          : 'Florim koleksiyon katalo\u011fu ve \u00fcr\u00fcn numunesi talep ediyorum.';
+          ? `${brand} \u00fcr\u00fcn numunesi talep ediyorum. \u0130lgilendi\u011fim koleksiyon / \u00fcr\u00fcn: `
+          : `${brand} koleksiyon katalo\u011fu ve \u00fcr\u00fcn numunesi talep ediyorum.`;
       updateEmailFallback();
       dialog.showModal();
       form.elements.namedItem('firstName').focus();

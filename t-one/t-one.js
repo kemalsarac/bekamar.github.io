@@ -50,7 +50,12 @@
   let applicationViewSlug = '';
   let showingApplications = false;
   let applicationIndex = 0;
-  let florimType = 'stone';
+  const epiqProductsUrl = document.body.dataset.catalogEpiqProducts;
+  const configuredGroup = document.body.dataset.catalogDefaultGroup;
+  const emptyGroupMessage = document.body.dataset.catalogEmptyGroup;
+  const hasProductGroups = catalogBrand === 'Florim' || Boolean(epiqProductsUrl || configuredGroup);
+  const defaultGroup = configuredGroup || (epiqProductsUrl ? 'cimstone' : 'stone');
+  let productGroup = defaultGroup;
   const florimGroups = {
     stone: { name: 'FLORIM stone', thickness: '12 mm' },
     ceramiche: { name: 'Florim Ceramiche', thickness: '6 mm' },
@@ -63,10 +68,16 @@
   const brandIntro = document.querySelector('[data-brand-intro]');
   const brandButtons = [...document.querySelectorAll('[data-brand]')];
   const brandCopy = {
-    'T-One': '<p class="eyebrow">T-ONE / PORSELEN TEZG&#194;H</p><p>T-ONE porselen tezg&#226;hlar&#305; Kalebodur porselen plakadan &#252;retilir. &#220;retici dok&#252;man&#305;nda 12 mm nominal kal&#305;nl&#305;k ve 160 &#215; 320 cm rektifiyeli ebat belirtilir; projede g&#252;ncel &#252;r&#252;n belgesini kontrol edin.</p>',
+    'T-One': '<p class="eyebrow">T-ONE / PORSELEN TEZGÂH</p><p>T-ONE porselen tezgâhlar&#305; Kalebodur porselen plakadan &#252;retilir. &#220;retici dok&#252;man&#305;nda 12 mm nominal kal&#305;nl&#305;k ve 160 &#215; 320 cm rektifiyeli ebat belirtilir; projede g&#252;ncel &#252;r&#252;n belgesini kontrol edin.</p>',
     'Kale': '<p class="eyebrow">KALE / BANYO &#220;R&#220;NLER&#304;</p><p>Kale; lavabo, klozet, armat&#252;r, du&#351; sistemi, banyo mobilyas&#305; ve tamamlay&#305;c&#305; &#252;r&#252;n gruplar&#305; sunar. A&#351;a&#287;&#305;daki se&#231;kide &#252;r&#252;n kodu ve &#252;retici sayfas&#305;nda do&#287;rulanabilen bilgiler g&#246;sterilir.</p>',
     'Kalebodur': '<p class="eyebrow">KALEBODUR / SERAM&#304;K VE PORSELEN</p><p>Kalebodur &#252;r&#252;n gam&#305;nda karo ve b&#252;y&#252;k ebatl&#305; porselen y&#252;zeyler bulunur. &#220;retici marka sayfas&#305; farkl&#305; &#252;r&#252;n aileleri i&#231;in 2&#8211;20 mm kal&#305;nl&#305;k ve 120 &#215; 120 ile 160 &#215; 320 cm aras&#305;nda formatlar listeler; her &#252;r&#252;n&#252;n &#246;l&#231;&#252;s&#252; ve teknik niteli&#287;i kendi kayd&#305;nda ayr&#305;ca belirtilir.</p>',
   };
+  const getProductGroup = product => configuredGroup
+    ? (['calia', 'calisco calia'].includes(normalize(product.collection || '')) ? 'calia' : configuredGroup)
+    : epiqProductsUrl
+    ? (product.collection === 'EPIQ' ? 'epiq' : 'cimstone')
+    : getFlorimType(product);
+
   function selectBrand(brand) {
     if (!productSets[brand]) return;
     activeBrand = brand;
@@ -88,8 +99,8 @@
 
   function visibleProducts() {
     const query = normalize(search.value);
-    const categoryProducts = catalogBrand === 'Florim'
-      ? products.filter(product => getFlorimType(product) === florimType)
+    const categoryProducts = hasProductGroups
+      ? products.filter(product => getProductGroup(product) === productGroup)
       : products;
     return query ? categoryProducts.filter(product => normalize(`${product.name} ${product.collection || ''} ${product.code || ''} ${product.description || ''}`).includes(query)) : categoryProducts;
   }
@@ -106,7 +117,7 @@
       ? `srcset="${assetUrl(image.smallThumbnail)} ${image.smallThumbnailWidth}w, ${assetUrl(image.thumbnail)} ${image.thumbnailWidth}w"`
       : '';
     const productLabel = activeBrand === 'T-One'
-      ? escapeHtml(product.name).replace(/\b(?:White|Line|Vein|Unique|Collection|Light|Cityscape|Ivory|Silver|Highway|Industrial|Innovation|Massive|Metallic)\b/g, '<span lang="en">$&</span>')
+      ? escapeHtml(product.name).replace(/\b(?:Anthracite|Beige|Cityscape|Collection|Constantinople|Greige|Highway|Industrial|Innovation|Ivory|Light|Line|Massive|Mayfair|Metallic|Silver|Travertine|Unique|Vein|White)\b/g, '<span lang="en">$&</span>')
       : escapeHtml(product.name);
     return `<a class="tone-product-card" href="?urun=${encodeURIComponent(product.slug)}" data-product-link="${escapeHtml(product.slug)}" aria-label="${escapeHtml(product.name)} ürününü incele">
       <span class="tone-product-card__image"><img src="${assetUrl(image.thumbnail)}" ${cardSrcset} sizes="${escapeHtml(image.sizes || '(max-width: 680px) 46vw, 22vw')}" width="${image.thumbnailWidth}" height="${image.thumbnailHeight}" alt="${escapeHtml(product.imageAlt || product.name)}" loading="lazy" decoding="async"></span>
@@ -120,14 +131,30 @@
     else url.searchParams.delete('marka');
     if (activeSlug) url.searchParams.set('urun', activeSlug);
     else url.searchParams.delete('urun');
-    if (catalogBrand === 'Florim') {
-      if (florimType !== 'stone') url.searchParams.set('grup', florimType);
+    if (hasProductGroups) {
+      if (productGroup !== defaultGroup) url.searchParams.set('grup', productGroup);
       else url.searchParams.delete('grup');
     }
     if (currentPage > 1) url.searchParams.set('sayfa', String(currentPage));
     else url.searchParams.delete('sayfa');
     const method = push ? 'pushState' : 'replaceState';
     window.history[method]({}, '', url);
+  }
+
+  function fitEpiqSpecifications() {
+    const rows = detail.querySelectorAll('[data-product-group="epiq"] .tone-detail__specs > span');
+    rows.forEach(row => row.style.removeProperty('font-size'));
+    rows.forEach(row => {
+      for (let attempt = 0; attempt < 3 && row.clientWidth && row.scrollWidth > row.clientWidth; attempt += 1) {
+        const fontSize = parseFloat(getComputedStyle(row).fontSize);
+        row.style.fontSize = `${fontSize * (row.clientWidth - 2) / row.scrollWidth}px`;
+      }
+    });
+  }
+
+  if (epiqProductsUrl) {
+    new ResizeObserver(fitEpiqSpecifications).observe(detail);
+    document.fonts.ready.then(fitEpiqSpecifications);
   }
 
   function renderDetail() {
@@ -152,7 +179,11 @@
 
     const image = product.mainImage;
     const applications = product.applications || [];
-    const relatedProducts = catalogBrand === 'Florim' ? products.filter(item => getFlorimType(item) === getFlorimType(product)) : products;
+    detail.dataset.productGroup = hasProductGroups ? getProductGroup(product) : '';
+    if (detail.dataset.productGroup === 'epiq') {
+      detail.style.setProperty('--epiq-plate-ratio', image.thumbnailWidth / image.thumbnailHeight);
+    }
+    const relatedProducts = hasProductGroups ? products.filter(item => getProductGroup(item) === getProductGroup(product)) : products;
     const productIndex = relatedProducts.indexOf(product);
     const nextProducts = relatedProducts.slice(productIndex + 1, productIndex + 5);
     const otherProducts = nextProducts.length ? nextProducts : relatedProducts.slice(Math.max(0, productIndex - 4), productIndex);
@@ -179,15 +210,16 @@
     const documentsMarkup = product.documents?.length
       ? `<div class="tone-detail__documents"><p class="eyebrow">ÜRÜN DOKÜMANLARI</p>${product.documents.map(document => `<p><a href="${assetUrl(document.file)}" target="_blank" rel="noopener">${escapeHtml(document.label)} <span aria-hidden="true">↗</span></a> <a class="tone-detail__download" href="${assetUrl(document.file)}" download>PDF indir <span aria-hidden="true">↓</span></a></p>`).join('')}</div>`
       : '';
-    const sharesApplicationStage = catalogBrand === 'T-One' || catalogBrand === 'Florim';
-    const showSingleApplication = catalogBrand === 'Florim';
+    const isEpiq = detail.dataset.productGroup === 'epiq';
+    const showSingleApplication = catalogBrand === 'Florim' || detail.dataset.productGroup === 'calia' || isEpiq;
+    const sharesApplicationStage = catalogBrand === 'T-One' || showSingleApplication;
     const applicationStageMarkup = showingApplications && applications.length
       ? `<div class="tone-detail__application-stage${showSingleApplication || applications.length === 1 ? ' tone-detail__application-stage--single' : ''}" aria-label="${escapeHtml(product.name)} uygulama görselleri">${showSingleApplication ? applicationImage(applications[applicationIndex]) : applications.map(applicationButton).join('')}</div>`
       : '';
     const applicationNavigation = showSingleApplication && showingApplications && applications.length > 1
       ? `<div class="tone-detail__application-navigation"><button type="button" data-step-application="-1" aria-label="Önceki uygulama görseli">←</button><span role="status">${applicationIndex + 1} / ${applications.length}</span><button type="button" data-step-application="1" aria-label="Sonraki uygulama görseli">→</button></div>`
       : '';
-    const applicationLabel = showSingleApplication ? 'Uygulama görselini görüntüle' : 'Uygulama görsellerini göster';
+    const applicationLabel = isEpiq ? 'Uygulama görsellerini gör' : showSingleApplication ? 'Uygulama görselini görüntüle' : 'Uygulama görsellerini göster';
     const applicationsMarkup = sharesApplicationStage
       ? (applications.length ? `<div class="tone-detail__applications"><button class="tone-detail__applications-toggle" type="button" data-toggle-applications aria-pressed="${showingApplications}">${showingApplications ? 'Plaka görselini göster' : applicationLabel} <span aria-hidden="true">${showingApplications ? '↶' : '+'}</span></button>${applicationNavigation}</div>` : '')
       : applications.length ? `<div class="tone-detail__applications"><p class="eyebrow">Mekân uygulamaları</p>${galleryMarkup}</div>` : '';
@@ -195,12 +227,13 @@
       ? applicationStageMarkup
       : `<button class="tone-detail__image-button" type="button" data-lightbox-kind="product" aria-label="${escapeHtml(product.name)} görselini büyüt" style="display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in"><img class="tone-detail__main" src="${assetUrl(image.thumbnail)}" width="${image.thumbnailWidth}" height="${image.thumbnailHeight}" alt="${escapeHtml(product.name)} ${escapeHtml(productNoun)} dokusu" decoding="async"></button>`;
     const requestUrl = `../bize-ulasin/index.html?marka=${encodeURIComponent(catalogBrand)}&amp;urun=${encodeURIComponent(product.name)}`;
-    const sourceLink = product.sourceUrl ? `<a href="${escapeHtml(product.sourceUrl)}" target="_blank" rel="noopener">Florim ürün sayfası ↗</a>` : '';
+    const sourceLink = product.sourceUrl ? `<a href="${escapeHtml(product.sourceUrl)}" target="_blank" rel="noopener">${escapeHtml(catalogBrand)} ürün sayfası ↗</a>` : '';
     detail.innerHTML = `<button class="tone-detail__close" type="button" data-close-detail aria-label="Ürün detayını kapat">×</button><div class="tone-detail__layout">
       ${productVisual}
       <div class="tone-detail__copy"><p class="eyebrow">${escapeHtml(catalogBrand)} / Ürün detayı</p><h3 tabindex="-1">${escapeHtml(product.name)}</h3>${collectionMarkup}${descriptionMarkup}${specifications ? `<div class="tone-detail__specs">${specifications}</div>` : ''}${documentsMarkup}<div class="tone-detail__actions"><button type="button" data-close-detail>← Koleksiyona dön</button><a href="${requestUrl}">Bekamar’dan bilgi alın ↗</a>${sourceLink}</div>${applicationsMarkup}</div></div>
     <div class="tone-detail__similar"><h4>Koleksiyondan diğer yüzeyler</h4><div class="tone-detail__similar-links">${otherProducts.map(item => `<a href="?urun=${encodeURIComponent(item.slug)}" data-product-link="${escapeHtml(item.slug)}">${escapeHtml(item.name)} ↗</a>`).join('')}</div></div>`;
     if (!detail.open) detail.showModal();
+    if (isEpiq) fitEpiqSpecifications();
   }
 
   function render() {
@@ -213,10 +246,11 @@
     if (toolbar) toolbar.hidden = products.length === 0 && Boolean(emptyMessage);
     count.textContent = `${filtered.length} ürün${search.value ? ' bulundu' : ''}`;
     grid.classList.toggle('tone-product-grid--empty', products.length === 0);
+    const groupIsEmpty = emptyGroupMessage && !products.some(product => getProductGroup(product) === productGroup);
     grid.innerHTML = pageProducts.length
       ? pageProducts.map(cardMarkup).join('')
-      : products.length === 0 && emptyMessage
-        ? `<div class="tone-catalog__empty-state"><p>${escapeHtml(emptyMessage)}</p><a href="${escapeHtml(catalogRequestUrl)}">Koleksiyon hakkında bilgi alın ↗</a></div>`
+      : groupIsEmpty || (products.length === 0 && emptyMessage)
+        ? `<div class="tone-catalog__empty-state"><p>${escapeHtml(groupIsEmpty ? emptyGroupMessage : emptyMessage)}</p><a href="${escapeHtml(catalogRequestUrl)}">Koleksiyon hakkında bilgi alın ↗</a></div>`
         : '<p class="tone-catalog__empty">Aramanızla eşleşen ürün bulunamadı.</p>';
     grid.setAttribute('aria-busy', 'false');
     pagination.hidden = filtered.length <= PAGE_SIZE;
@@ -240,6 +274,10 @@
       ? `<source type="image/avif" srcset="${assetUrl(image.detailAvif)}">`
       : '';
     lightboxContent.dataset.kind = kind;
+    lightboxContent.dataset.productGroup = detail.dataset.productGroup;
+    if (kind === 'product' && detail.dataset.productGroup === 'epiq') {
+      lightboxContent.style.setProperty('--epiq-plate-ratio', image.detailWidth / image.detailHeight);
+    }
     lightboxContent.innerHTML = `<picture>${avif}<img src="${assetUrl(image.detailWebp)}" width="${image.width}" height="${image.height}" alt="${escapeHtml(alt)}" decoding="async"></picture>`;
     lightboxCaption.textContent = alt;
     lightbox.showModal();
@@ -329,8 +367,8 @@
   const florimTabs = [...document.querySelectorAll('[data-florim-type]')];
   const florimTablist = document.querySelector('[data-florim-tablist]');
   const productPanel = document.getElementById('toneProductPanel');
-  function setFlorimType(type) {
-    florimType = type;
+  function setProductGroup(type) {
+    productGroup = type;
     florimTabs.forEach(tab => {
       const selected = tab.dataset.florimType === type;
       tab.classList.toggle('is-active', selected);
@@ -340,11 +378,12 @@
     });
     if (florimTablist) florimTablist.dataset.activeTab = type;
   }
-  function restoreFlorimType(params) {
-    if (catalogBrand !== 'Florim') return;
+  function restoreProductGroup(params) {
+    if (!hasProductGroups) return;
     const product = products.find(item => item.slug === activeSlug);
     const type = params.get('grup');
-    setFlorimType(product ? getFlorimType(product) : Object.hasOwn(florimGroups, type) ? type : 'stone');
+    const validGroup = florimTabs.some(tab => tab.dataset.florimType === type);
+    setProductGroup(product ? getProductGroup(product) : validGroup ? type : defaultGroup);
   }
   florimTablist?.addEventListener('keydown', event => {
     const currentIndex = florimTabs.indexOf(event.target.closest('[role="tab"]'));
@@ -362,7 +401,7 @@
 
   florimTabs.forEach(button => button.addEventListener('click', event => {
     event.preventDefault();
-    setFlorimType(button.dataset.florimType);
+    setProductGroup(button.dataset.florimType);
     productPanel?.classList.add('is-switching');
     currentPage = 1;
     activeSlug = '';
@@ -397,7 +436,7 @@
     const brand = catalogBrand === 'T-One' ? (url.searchParams.get('marka') || 'T-One') : catalogBrand;
     if (brand !== activeBrand) selectBrand(brand);
     activeSlug = url.searchParams.get('urun') || '';
-    restoreFlorimType(url.searchParams);
+    restoreProductGroup(url.searchParams);
     currentPage = Number(url.searchParams.get('sayfa') || 1);
     render();
   });
@@ -406,22 +445,31 @@
   Promise.all([
     fetch(productsUrl).then(response => { if (!response.ok) throw new Error('T-ONE data unavailable'); return response.json(); }),
     fetch(partnerProductsUrl).then(response => { if (!response.ok) throw new Error('Kale data unavailable'); return response.json(); }),
+    epiqProductsUrl ? fetch(epiqProductsUrl).then(response => {
+      if (!response.ok) throw new Error('EPIQ data unavailable');
+      return response.json();
+    }) : [],
     skinProductsUrl ? fetch(skinProductsUrl).then(response => {
       if (!response.ok) throw new Error('Florim skin data unavailable');
       return response.json();
     }) : [],
   ])
-    .then(([toneData, partnerData, skinProducts]) => {
+    .then(([toneData, partnerData, epiqProducts, skinProducts]) => {
       productSets = {
         'T-One': toneData.products || [],
         'Kale': (partnerData.products || []).filter(product => product.brand === 'Kale'),
         'Kalebodur': (partnerData.products || []).filter(product => product.brand === 'Kalebodur'),
       };
-      if (!productSets[catalogBrand]) productSets[catalogBrand] = [...(toneData.products || []), ...skinProducts];
+      if (!productSets[catalogBrand]) {
+        const catalogProducts = toneData.products || [];
+        productSets[catalogBrand] = catalogBrand === 'Florim'
+          ? [...catalogProducts.filter(product => product.specifications?.thickness !== '3 mm' && !/\bskin\s*$/i.test(product.collection || '')), ...skinProducts]
+          : [...catalogProducts, ...epiqProducts];
+      }
       selectBrand(activeBrand);
       florimTabs.forEach(tab => {
         const badge = tab.querySelector('[data-category-count]');
-        if (badge) badge.textContent = `${products.filter(product => getFlorimType(product) === tab.dataset.florimType).length} ürün`;
+        if (badge) badge.textContent = `${products.filter(product => getProductGroup(product) === tab.dataset.florimType).length} ürün`;
       });
       catalogDocuments = toneData.catalogs || [];
       const catalogLink = document.getElementById(document.body.dataset.catalogLinksId || 'florimCatalogLinks');
@@ -432,7 +480,7 @@
       }
       const url = new URL(window.location.href);
       activeSlug = url.searchParams.get('urun') || '';
-      restoreFlorimType(url.searchParams);
+      restoreProductGroup(url.searchParams);
       currentPage = Number(url.searchParams.get('sayfa') || 1);
       const activeIndex = visibleProducts().findIndex(product => product.slug === activeSlug);
       if (activeIndex >= 0 && !url.searchParams.has('sayfa')) currentPage = Math.floor(activeIndex / PAGE_SIZE) + 1;

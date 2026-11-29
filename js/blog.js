@@ -25,8 +25,8 @@
       "guide"
     ],
     "categoryLabel": "UYGULAMA ÖRNEKLERİ · DOĞAL TAŞ REHBERİ",
-    "image": "Mermer Tezgâhta Modern Mutfak Natürmortu.png",
-    "alt": "Doğal taş tezgâhlı modern mutfakta mermer sunum ve mutfak gereçleri",
+    "image": "Mermer Tezgâhta Modern Mutfak Natürmortu.webp",
+    "alt": "Doğal taş tezgahlı modern mutfakta mermer sunum ve mutfak gereçleri",
     "excerpt": "Mutfağınızın Işığına Dikkat Edin!",
     "blocks": [
       {
@@ -37,12 +37,12 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Mutfak tezgâhı seçiminde renk kadar önemli olan bir diğer detay, mutfağınızın aldığı doğal ışık. Mekânın cephesi ve gün ışığından ne kadar yararlandığı, tercih edeceğiniz yüzeyin görünümünü doğrudan etkiliyor. Geniş pencerelere sahip, gün ışığını bolca alan mutfaklarda koyu renk tezgâhlar oldukça etkileyici bir görünüm yaratabilir. Bekamar Granit Star Galaxy, derin siyah tonu ve yüzeyindeki ışıltılı detaylarla bu atmosferi tamamlayan seçeneklerden biri. Işıkla birlikte belirginleşen dokusu, mutfağa sofistike ve canlı bir görünüm kazandırıyor. Gün ışığının daha sınırlı olduğu mutfaklarda ise açık renkli yüzeyler, mekânın daha ferah ve aydınlık algılanmasına yardımcı oluyor. Calisco Royal Gold kuvars yüzey, açık renkli zemini üzerinde uzanan zarif damarlarıyla sofistike bir görünüm sunarken mekânlara şıklık, hareket ve derinlik katıyor."
+        "text": "Mutfak tezgâhı seçiminde renk kadar önemli olan bir diğer detay, mutfağınızın aldığı doğal ışık. Mekânın cephesi ve gün ışığından ne kadar yararlandığı, tercih edeceğiniz yüzeyin görünümünü doğrudan etkiliyor. Geniş pencerelere sahip, gün ışığını bolca alan mutfaklarda koyu renk tezgâhlar oldukça etkileyici bir görünüm yaratabilir. Bekamar Granit Star Galaxy, derin siyah tonu ve yüzeyindeki ışıltılı detaylarla bu atmosferi tamamlayan seçeneklerden biri. Işıkla birlikte belirginleşen dokusu, mutfağa sofistike ve canlı bir görünüm kazandırıyor. Gün ışığının daha sınırlı olduğu mutfaklarda ise açık renkli yüzeyler, mekânın daha ferah ve aydınlık algılanmasına yardımcı oluyor. Calisco Royal Gold kuvars yüzey, açık renkli zemini üzerinde uzanan zarif damarlarıyla sofistike bir görünüm sunarken mekanlara şıklık, hareket ve derinlik katıyor."
       },
       {
         "type": "heading",
         "level": 3,
-        "text": "Mutfak Tezgâhlarında Malzeme Seçimi Neden Önemli?"
+        "text": "Mutfak Tezgahlarında Malzeme Seçimi Neden Önemli?"
       },
       {
         "type": "paragraph",
@@ -57,7 +57,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Mutfak tasarımında kullanılan renkler ve desenler, mekânın atmosferini belirleyen en güçlü unsurlardan biri. Seçilen tezgâhın dolaplar, zemin ve diğer dekoratif detaylarla uyum içinde olması, bütüncül ve dengeli bir görünüm yaratıyor. Rustik, Country veya Akdeniz stilinden ilham alan mutfaklarda doğayı çağrıştıran renkler ve dokular ön plana çıkıyor. Verde Guatemala, yeşilin farklı tonlarını bir araya getiren, yosun dokusunu anımsatan görünümüyle bu tarz tasarımlara sıcak ve özgün bir atmosfer kazandırıyor. Doğadan ilham alan renk geçişleri, yazın enerjisini yılın her döneminde mekânlarınıza taşıyor. Daha güçlü ve çarpıcı bir görünüm arayanlar için ise koyu tonlu doğal taşlar dikkat çekici bir alternatif oluşturuyor. Granit Belvedere, derin siyah zemini üzerinde uzanan altın ve beyaz damarlarıyla özellikle geniş ve aydınlık mutfaklarda etkileyici bir duruş sergiliyor. Kontrast yaratan renk geçişleri, mekâna sofistike bir görünüm kazandırırken tasarımın odak noktası haline geliyor. İster açık tonların ferahlığını ister koyu renklerin güçlü etkisini tercih edin; doğru yüzey seçimiyle mutfağınızın tarzını yansıtan, estetik ve işlevsel bir yaşam alanı oluşturabilirsiniz."
+        "text": "Mutfak tasarımında kullanılan renkler ve desenler, mekânın atmosferini belirleyen en güçlü unsurlardan biri. Seçilen tezgâhın dolaplar, zemin ve diğer dekoratif detaylarla uyum içinde olması, bütüncül ve dengeli bir görünüm yaratıyor. Rustik, Country veya Akdeniz stilinden ilham alan mutfaklarda doğayı çağrıştıran renkler ve dokular ön plana çıkıyor. Verde Guatemala, yeşilin farklı tonlarını bir araya getiren, yosun dokusunu anımsatan görünümüyle bu tarz tasarımlara sıcak ve özgün bir atmosfer kazandırıyor. Doğadan ilham alan renk geçişleri, yazın enerjisini yılın her döneminde mekanlarınıza taşıyor. Daha güçlü ve çarpıcı bir görünüm arayanlar için ise koyu tonlu doğal taşlar dikkat çekici bir alternatif oluşturuyor. Granit Belvedere, derin siyah zemini üzerinde uzanan altın ve beyaz damarlarıyla özellikle geniş ve aydınlık mutfaklarda etkileyici bir duruş sergiliyor. Kontrast yaratan renk geçişleri, mekâna sofistike bir görünüm kazandırırken tasarımın odak noktası hâline geliyor. İster açık tonların ferahlığını ister koyu renklerin güçlü etkisini tercih edin; doğru yüzey seçimiyle mutfağınızın tarzını yansıtan, estetik ve işlevsel bir yaşam alanı oluşturabilirsiniz."
       }
     ],
     "sourcePage": 3
@@ -69,7 +69,7 @@
       "design"
     ],
     "categoryLabel": "MİMARİ VE TASARIM",
-    "image": "Siyah Beyaz Mermerin Zarif Dansı.png",
+    "image": "Siyah Beyaz Mermerin Zarif Dansı.webp",
     "alt": "Siyah ve beyaz mermer yüzeylerle tasarlanmış modern banyo",
     "excerpt": "Zıtlıkların Uyumu: Mermerin Zamansız Estetiği",
     "blocks": [
@@ -81,12 +81,12 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Mekân tasarımında zıtlıklar, ilk bakışta birbirinden uzak görünen ancak bir araya geldiklerinde güçlü bir görsel bütünlük oluşturan unsurlardır. Siyah ve beyaz, aydınlık ve karanlık, sadelik ve ihtişam... Birbirine karşıt bu kavramlar, yaşamın her alanında olduğu gibi mimari ve dekorasyon dünyasında da etkileyici bir uyum yaratır. Yüzyıllardır sanatın, felsefenin ve tasarımın merkezinde yer alan zıtlık kavramı, günümüzde yaşam alanlarının şekillenmesinde önemli bir rol oynuyor. Renklerin, dokuların ve malzemelerin birbiriyle kurduğu ilişki, mekânlara yalnızca estetik bir görünüm kazandırmakla kalmıyor; aynı zamanda kendine özgü bir atmosfer oluşturuyor. Modern mimaride bu anlayışın en etkileyici yansımalarından biri ise doğal taş ve mermer yüzeylerde karşımıza çıkıyor. Geçmişten günümüze mimarinin vazgeçilmez malzemelerinden biri olan mermer, zamansız görünümü ve kendine özgü dokusuyla yaşam alanlarında önemli bir yere sahip."
+        "text": "Mekân tasarımında zıtlıklar, ilk bakışta birbirinden uzak görünen ancak bir araya geldiklerinde güçlü bir görsel bütünlük oluşturan unsurlardır. Siyah ve beyaz, aydınlık ve karanlık, sadelik ve ihtişam... Birbirine karşıt bu kavramlar, yaşamın her alanında olduğu gibi mimari ve dekorasyon dünyasında da etkileyici bir uyum yaratır. Yüzyıllardır sanatın, felsefenin ve tasarımın merkezinde yer alan zıtlık kavramı, günümüzde yaşam alanlarının şekillenmesinde önemli bir rol oynuyor. Renklerin, dokuların ve malzemelerin birbiriyle kurduğu ilişki, mekanlara yalnızca estetik bir görünüm kazandırmakla kalmıyor; aynı zamanda kendine özgü bir atmosfer oluşturuyor. Modern mimaride bu anlayışın en etkileyici yansımalarından biri ise doğal taş ve mermer yüzeylerde karşımıza çıkıyor. Geçmişten günümüze mimarinin vazgeçilmez malzemelerinden biri olan mermer, zamansız görünümü ve kendine özgü dokusuyla yaşam alanlarında önemli bir yere sahip."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Gelişen teknoloji ve değişen tasarım anlayışıyla birlikte mermer, geleneksel kullanım alanlarının ötesine geçerek modern mimarinin güçlü bir tamamlayıcısı haline geldi. Mutfak tezgâhlarından banyo tasarımlarına, zemin kaplamalarından dekoratif duvar uygulamalarına kadar pek çok alanda tercih edilen mermer yüzeyler, farklı renk ve damar yapılarıyla tasarımda özgün seçenekler sunuyor. Özellikle siyah ve beyaz mermerin oluşturduğu kontrast, sade tasarımlara derinlik katarken gösterişli mekânlarda dengeli ve sofistike bir görünüm yaratıyor. Bekamar'ın farklı tasarım anlayışlarına hitap eden mermer koleksiyonu, doğanın sunduğu benzersiz desenleri yaşam alanlarıyla buluşturuyor. Beyazın ferahlığını gri damarların hareketli dokusuyla birleştiren Bekamar Volakas Mermer, zarif ve dengeli tasarımların öne çıkan seçeneklerinden biri. Açık renkli zemin üzerinde kendiliğinden şekillenen gri damarlar, yüzeye derinlik kazandırırken mekânlarda yalın ama etkileyici bir görünüm oluşturuyor. Işığı yansıtan açık tonları sayesinde özellikle ferah ve aydınlık bir atmosfer hedeflenen iç mekânlarda güçlü bir tasarım unsuru olarak öne çıkıyor. Modern, klasik veya minimal dekorasyon stilleriyle uyum sağlayabilen Volakas Mermer, doğallığın ve zarafetin bir arada hissedildiği yaşam alanları için zamansız bir tercih sunuyor. Bazı tasarımlar sadeliğiyle, bazıları ise güçlü kontrastlarıyla dikkat çeker. Bekamar Panda White Mermer, bu iki yaklaşımı tek bir yüzeyde buluşturuyor. Beyaz zemin üzerinde özgürce uzanan belirgin siyah damarlar, adeta bir sanat eserini andıran desenler oluşturuyor. Birbirine zıt iki rengin yarattığı bu çarpıcı görünüm, mermerin doğal yapısıyla birleşerek her mekâna özgün bir kimlik kazandırıyor. Panda White Mermer, özellikle güçlü bir odak noktası oluşturulmak istenen tasarımlarda dikkat çekiyor. Mutfak tezgâhları, banyo yüzeyleri, merdiven uygulamaları ve dekoratif duvar kaplamalarında kullanılan bu özel mermer, mekânın genel tasarımını tamamlayan etkileyici bir unsur haline geliyor. Siyahın güçlü duruşu ile beyazın yalın zarafeti, Panda White yüzeylerde kusursuz bir görsel denge oluşturuyor. Dekorasyon dünyasında siyah, her dönemde güçlü bir ifade biçimi olmuştur. Derinliği, asaleti ve zamansız görünümüyle öne çıkan bu renk, özellikle modern mimaride sofistike tasarımların vazgeçilmezleri arasında yer alıyor. Bekamar Bruno Perla Mermer, koyu tonların etkileyici duruşunu doğal taşın kendine özgü dokusuyla bir araya getiriyor. Mekânlarda derinlik hissi oluşturan koyu renkli yüzeyler, açık tonlu mobilyalar ve farklı dokularla birlikte kullanıldığında dikkat çekici bir kontrast yaratıyor. Özellikle modern ve lüks dekorasyon anlayışında tercih edilen Bruno Perla Mermer, güçlü görünümüyle tasarımın merkezinde yer alabiliyor. Estetik görünümünün yanı sıra doğru uygulama ve düzenli bakımla uzun yıllar kullanılabilen mermer yüzeyler, yaşam alanlarında kalıcı tasarımlar oluşturulmasına katkı sağlıyor. Bir mekânı etkileyici kılan yalnızca kullanılan renkler veya malzemeler değil, bu unsurların birbiriyle kurduğu dengedir. Beyazın ferahlığı, siyahın güçlü duruşu ve mermerin kendine özgü damar yapıları bir araya geldiğinde, sıradan yüzeyler tasarımın en dikkat çekici detaylarına dönüşebilir. Volakas'ın zarif çizgileri, Panda White'ın çarpıcı kontrastı ve Bruno Perla'nın sofistike görünümü, farklı tasarım anlayışlarının ortak bir noktada buluşabileceğini gösteriyor. Çünkü iyi tasarım, her zaman benzerliklerin değil, bazen en güçlü zıtlıkların uyumundan doğar. Bekamar, farklı renk, doku ve desen seçeneklerine sahip mermer koleksiyonuyla yaşam alanlarında estetiği ve özgünlüğü bir araya getiriyor."
+        "text": "Gelişen teknoloji ve değişen tasarım anlayışıyla birlikte mermer, geleneksel kullanım alanlarının ötesine geçerek modern mimarinin güçlü bir tamamlayıcısı hâline geldi. Mutfak tezgahlarından banyo tasarımlarına, zemin kaplamalarından dekoratif duvar uygulamalarına kadar pek çok alanda tercih edilen mermer yüzeyler, farklı renk ve damar yapılarıyla tasarımda özgün seçenekler sunuyor. Özellikle siyah ve beyaz mermerin oluşturduğu kontrast, sade tasarımlara derinlik katarken gösterişli mekanlarda dengeli ve sofistike bir görünüm yaratıyor. Bekamar'ın farklı tasarım anlayışlarına hitap eden mermer koleksiyonu, doğanın sunduğu benzersiz desenleri yaşam alanlarıyla buluşturuyor. Beyazın ferahlığını gri damarların hareketli dokusuyla birleştiren Bekamar Volakas Mermer, zarif ve dengeli tasarımların öne çıkan seçeneklerinden biri. Açık renkli zemin üzerinde kendiliğinden şekillenen gri damarlar, yüzeye derinlik kazandırırken mekanlarda yalın ama etkileyici bir görünüm oluşturuyor. Işığı yansıtan açık tonları sayesinde özellikle ferah ve aydınlık bir atmosfer hedeflenen iç mekanlarda güçlü bir tasarım unsuru olarak öne çıkıyor. Modern, klasik veya minimal dekorasyon stilleriyle uyum sağlayabilen Volakas Mermer, doğallığın ve zarafetin bir arada hissedildiği yaşam alanları için zamansız bir tercih sunuyor. Bazı tasarımlar sadeliğiyle, bazıları ise güçlü kontrastlarıyla dikkat çeker. Bekamar Panda White Mermer, bu iki yaklaşımı tek bir yüzeyde buluşturuyor. Beyaz zemin üzerinde özgürce uzanan belirgin siyah damarlar, adeta bir sanat eserini andıran desenler oluşturuyor. Birbirine zıt iki rengin yarattığı bu çarpıcı görünüm, mermerin doğal yapısıyla birleşerek her mekâna özgün bir kimlik kazandırıyor. Panda White Mermer, özellikle güçlü bir odak noktası oluşturulmak istenen tasarımlarda dikkat çekiyor. Mutfak tezgahları, banyo yüzeyleri, merdiven uygulamaları ve dekoratif duvar kaplamalarında kullanılan bu özel mermer, mekânın genel tasarımını tamamlayan etkileyici bir unsur hâline geliyor. Siyahın güçlü duruşu ile beyazın yalın zarafeti, Panda White yüzeylerde kusursuz bir görsel denge oluşturuyor. Dekorasyon dünyasında siyah, her dönemde güçlü bir ifade biçimi olmuştur. Derinliği, asaleti ve zamansız görünümüyle öne çıkan bu renk, özellikle modern mimaride sofistike tasarımların vazgeçilmezleri arasında yer alıyor. Bekamar Bruno Perla Mermer, koyu tonların etkileyici duruşunu doğal taşın kendine özgü dokusuyla bir araya getiriyor. Mekanlarda derinlik hissi oluşturan koyu renkli yüzeyler, açık tonlu mobilyalar ve farklı dokularla birlikte kullanıldığında dikkat çekici bir kontrast yaratıyor. Özellikle modern ve lüks dekorasyon anlayışında tercih edilen Bruno Perla Mermer, güçlü görünümüyle tasarımın merkezinde yer alabiliyor. Estetik görünümünün yanı sıra doğru uygulama ve düzenli bakımla uzun yıllar kullanılabilen mermer yüzeyler, yaşam alanlarında kalıcı tasarımlar oluşturulmasına katkı sağlıyor. Bir mekânı etkileyici kılan yalnızca kullanılan renkler veya malzemeler değil, bu unsurların birbiriyle kurduğu dengedir. Beyazın ferahlığı, siyahın güçlü duruşu ve mermerin kendine özgü damar yapıları bir araya geldiğinde, sıradan yüzeyler tasarımın en dikkat çekici detaylarına dönüşebilir. Volakas'ın zarif çizgileri, Panda White'ın çarpıcı kontrastı ve Bruno Perla'nın sofistike görünümü, farklı tasarım anlayışlarının ortak bir noktada buluşabileceğini gösteriyor. Çünkü iyi tasarım, her zaman benzerliklerin değil, bazen en güçlü zıtlıkların uyumundan doğar. Bekamar, farklı renk, doku ve desen seçeneklerine sahip mermer koleksiyonuyla yaşam alanlarında estetiği ve özgünlüğü bir araya getiriyor."
       }
     ],
     "sourcePage": 4
@@ -99,7 +99,7 @@
       "design"
     ],
     "categoryLabel": "UYGULAMA ÖRNEKLERİ · MİMARİ VE TASARIM",
-    "image": "Güneşli Traverten Teras Köşesi.png",
+    "image": "Güneşli Traverten Teras Köşesi.webp",
     "alt": "Traverten duvar kaplamalı güneşli teras ve oturma alanı",
     "excerpt": "Doğanın Dokusu, Yaşam Alanlarının Bir Parçası",
     "blocks": [
@@ -121,12 +121,12 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Teras ve balkon tasarımlarında kullanılan renkler, mekânın atmosferini doğrudan etkiler. Özellikle açık tonlar, gün ışığıyla bütünleşerek daha aydınlık ve ferah bir görünüm oluşturur. Nötr renk paletleri, ahşap detaylar ve doğal dokularla tamamlanan açık alanlar, günün her saatinde keyifle vakit geçirilebilecek yaşam alanlarına dönüşebilir. Dış mekân tasarımlarında her zaman sade ve nötr renkler tercih edilmez. Bazen güçlü bir renk geçişi ya da belirgin bir doku, mekânın tüm atmosferini değiştirebilir. Bekamar Imperial Red Granit, kırmızı tonlarının sıcaklığını koyu renkli damarların hareketli görünümüyle bir araya getirir. Kendine özgü desenleri sayesinde yüzeylerde dikkat çekici bir kontrast oluşturarak dış mekânlara güçlü bir görsel etki kazandırır. Teras duvarlarında, zemin döşemelerinde ve dekoratif kaplama uygulamalarında değerlendirilebilen Imperial Red, özellikle karakteristik bir tasarım dili oluşturmak isteyenler için etkileyici bir seçenektir. Açık renkli mobilyalar ve sade dekoratif unsurlarla birlikte kullanıldığında taşın zengin renk geçişleri daha belirgin hale gelir. Dış mekân yüzeyleri, iç mekânlardan farklı olarak yıl boyunca değişen hava koşullarına maruz kalır. Yağmur, kar, güneş ışınları, sıcaklık değişimleri ve yoğun kullanım gibi etkenler, tercih edilen malzemenin performansını doğrudan etkileyebilir. Bu nedenle dış mekânlarda doğal taş seçimi, yalnızca renk ve desen özelliklerine göre değil, taşın teknik yapısına ve kullanılacağı alanın ihtiyaçlarına göre yapılmalıdır. Özellikle zemin kaplamalarında kayma direnci, yüzey işlemi, su emme oranı ve bakım gereksinimleri göz önünde bulundurulmalıdır. Doğru malzeme ve uygun uygulama yöntemleri, dış mekânların estetik görünümünü uzun yıllar korumasına yardımcı olur. Gri, mimaride farklı renk ve malzemelerle kolayca bütünleşebilen, zamansız bir renk olarak öne çıkar. Özellikle dış mekân tasarımlarında modern ve dengeli bir görünüm oluşturmak için sıklıkla tercih edilir. Bekamar Tundra Grey Mermer, kendine özgü gri tonları ve damar yapısıyla bahçe düzenlemelerinden duvar kaplamalarına kadar farklı uygulamalarda estetik bir bütünlük sağlar. Gri tonların bir diğer etkileyici yorumu olan Grizio Mermer ise sade ve modern tasarımları tamamlayan görünümüyle dikkat çeker. Uygun yüzey işlemleriyle dış mekân zeminlerinde değerlendirilebilen bu mermer, çevresindeki mimari detaylarla uyumlu bir atmosfer oluşturur. Her iki yüzey de özellikle ahşap, metal ve yeşil bitkilerle bir araya geldiğinde doğal dokuların ön planda olduğu dengeli tasarımlar ortaya çıkarır. Doğanın renklerinden ilham alan tasarımlar, açık alanlarda çevreyle bütünleşen bir atmosfer oluşturur. Bu yaklaşımda yeşil tonlu doğal taşlar, bitkilerle ve peyzaj unsurlarıyla kurdukları görsel uyum sayesinde öne çıkar. Bekamar Verde Guatemala, derin yeşil tonları ve kendine özgü damar yapısıyla dış mekân tasarımlarına farklı bir estetik kazandırır."
+        "text": "Teras ve balkon tasarımlarında kullanılan renkler, mekânın atmosferini doğrudan etkiler. Özellikle açık tonlar, gün ışığıyla bütünleşerek daha aydınlık ve ferah bir görünüm oluşturur. Nötr renk paletleri, ahşap detaylar ve doğal dokularla tamamlanan açık alanlar, günün her saatinde keyifle vakit geçirilebilecek yaşam alanlarına dönüşebilir. Dış mekân tasarımlarında her zaman sade ve nötr renkler tercih edilmez. Bazen güçlü bir renk geçişi ya da belirgin bir doku, mekânın tüm atmosferini değiştirebilir. Bekamar Imperial Red Granit, kırmızı tonlarının sıcaklığını koyu renkli damarların hareketli görünümüyle bir araya getirir. Kendine özgü desenleri sayesinde yüzeylerde dikkat çekici bir kontrast oluşturarak dış mekanlara güçlü bir görsel etki kazandırır. Teras duvarlarında, zemin döşemelerinde ve dekoratif kaplama uygulamalarında değerlendirilebilen Imperial Red, özellikle karakteristik bir tasarım dili oluşturmak isteyenler için etkileyici bir seçenektir. Açık renkli mobilyalar ve sade dekoratif unsurlarla birlikte kullanıldığında taşın zengin renk geçişleri daha belirgin hale gelir. Dış mekân yüzeyleri, iç mekanlardan farklı olarak yıl boyunca değişen hava koşullarına maruz kalır. Yağmur, kar, güneş ışınları, sıcaklık değişimleri ve yoğun kullanım gibi etkenler, tercih edilen malzemenin performansını doğrudan etkileyebilir. Bu nedenle dış mekanlarda doğal taş seçimi, yalnızca renk ve desen özelliklerine göre değil, taşın teknik yapısına ve kullanılacağı alanın ihtiyaçlarına göre yapılmalıdır. Özellikle zemin kaplamalarında kayma direnci, yüzey işlemi, su emme oranı ve bakım gereksinimleri göz önünde bulundurulmalıdır. Doğru malzeme ve uygun uygulama yöntemleri, dış mekanların estetik görünümünü uzun yıllar korumasına yardımcı olur. Gri, mimaride farklı renk ve malzemelerle kolayca bütünleşebilen, zamansız bir renk olarak öne çıkar. Özellikle dış mekân tasarımlarında modern ve dengeli bir görünüm oluşturmak için sıklıkla tercih edilir. Bekamar Tundra Grey Mermer, kendine özgü gri tonları ve damar yapısıyla bahçe düzenlemelerinden duvar kaplamalarına kadar farklı uygulamalarda estetik bir bütünlük sağlar. Gri tonların bir diğer etkileyici yorumu olan Grizio Mermer ise sade ve modern tasarımları tamamlayan görünümüyle dikkat çeker. Uygun yüzey işlemleriyle dış mekân zeminlerinde değerlendirilebilen bu mermer, çevresindeki mimari detaylarla uyumlu bir atmosfer oluşturur. Her iki yüzey de özellikle ahşap, metal ve yeşil bitkilerle bir araya geldiğinde doğal dokuların ön planda olduğu dengeli tasarımlar ortaya çıkarır. Doğanın renklerinden ilham alan tasarımlar, açık alanlarda çevreyle bütünleşen bir atmosfer oluşturur. Bu yaklaşımda yeşil tonlu doğal taşlar, bitkilerle ve peyzaj unsurlarıyla kurdukları görsel uyum sayesinde öne çıkar. Bekamar Verde Guatemala, derin yeşil tonları ve kendine özgü damar yapısıyla dış mekân tasarımlarına farklı bir estetik kazandırır."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Bahçe duvarlarında, dekoratif yüzeylerde ve uygun koşullarda zemin kaplamalarında kullanılabilen Verde Guatemala, özellikle bitkilerin yoğun olduğu alanlarda güçlü bir görsel bütünlük oluşturur. Yeşilin farklı tonlarını bir araya getiren bu mermer, doğanın renklerini mimari tasarımın bir parçası haline getirir."
+        "text": "Bahçe duvarlarında, dekoratif yüzeylerde ve uygun koşullarda zemin kaplamalarında kullanılabilen Verde Guatemala, özellikle bitkilerin yoğun olduğu alanlarda güçlü bir görsel bütünlük oluşturur. Yeşilin farklı tonlarını bir araya getiren bu mermer, doğanın renklerini mimari tasarımın bir parçası hâline getirir."
       }
     ],
     "sourcePage": 5
@@ -139,7 +139,7 @@
       "design"
     ],
     "categoryLabel": "UYGULAMA ÖRNEKLERİ · MİMARİ VE TASARIM",
-    "image": "Lüks Mermer Banyoda Altın Detaylar.png",
+    "image": "Lüks Mermer Banyoda Altın Detaylar.webp",
     "alt": "Mermer kaplamalı modern banyoda altın renkli batarya detayları",
     "excerpt": "Geçmişten Günümüze Banyo Tasarımında Mermerin Zamansız Etkisi",
     "blocks": [
@@ -156,7 +156,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Banyolar, tarih boyunca yalnızca temizlik ihtiyacının karşılandığı alanlar değil, aynı zamanda dinlenmenin ve yenilenmenin bir parçası olmuştur. Özellikle Türk kültüründe önemli bir yere sahip olan hamamlar, mimari özellikleri ve sosyal yaşam içindeki rolleriyle geçmişten günümüze uzanan köklü bir geleneği temsil eder. Osmanlı döneminde saraylardan konaklara, şehir merkezlerinden mahallelere kadar pek çok yapıda kendine yer bulan hamamlar, dönemin mimari anlayışını yansıtan önemli mekânlar arasında yer alıyordu. Bu yapıların en belirgin özelliklerinden biri ise mermerin yaygın kullanımıydı. Dayanıklı yapısı, kendine özgü dokusu ve estetik görünümüyle mermer; hamamların zeminlerinde, duvarlarında, kurnalarında ve oturma alanlarında kullanılarak mimarinin ayrılmaz bir parçası haline geldi. Bugün ise bu köklü gelenek, modern banyolarda farklı tasarım anlayışlarıyla yaşamaya devam ediyor."
+        "text": "Banyolar, tarih boyunca yalnızca temizlik ihtiyacının karşılandığı alanlar değil, aynı zamanda dinlenmenin ve yenilenmenin bir parçası olmuştur. Özellikle Türk kültüründe önemli bir yere sahip olan hamamlar, mimari özellikleri ve sosyal yaşam içindeki rolleriyle geçmişten günümüze uzanan köklü bir geleneği temsil eder. Osmanlı döneminde saraylardan konaklara, şehir merkezlerinden mahallelere kadar pek çok yapıda kendine yer bulan hamamlar, dönemin mimari anlayışını yansıtan önemli mekânlar arasında yer alıyordu. Bu yapıların en belirgin özelliklerinden biri ise mermerin yaygın kullanımıydı. Dayanıklı yapısı, kendine özgü dokusu ve estetik görünümüyle mermer; hamamların zeminlerinde, duvarlarında, kurnalarında ve oturma alanlarında kullanılarak mimarinin ayrılmaz bir parçası hâline geldi. Bugün ise bu köklü gelenek, modern banyolarda farklı tasarım anlayışlarıyla yaşamaya devam ediyor."
       },
       {
         "type": "heading",
@@ -176,7 +176,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Banyo tasarımında açık renklerin tercih edilmesinin en önemli nedenlerinden biri, mekâna kazandırdıkları ferahlık hissidir. Özellikle beyaz tonlar, ışığı yansıtarak alanın daha aydınlık ve geniş algılanmasına yardımcı olur. Bekamar Calacatta Mermer, beyaz zemin üzerinde uzanan karakteristik gri damarlarıyla sadeliği ve zarafeti bir araya getiriyor. Mermerin kendine özgü damar geçişleri, yüzeye hareket kazandırırken mekânın genelinde dengeli bir görünüm oluşturuyor. Açık renkli banyo dolaplarıyla bütünleşen Calacatta, ahşap detaylar veya koyu renkli armatürlerle birlikte kullanıldığında ise etkileyici bir kontrast yaratıyor. Duvar kaplamalarından lavabo tezgâhlarına kadar farklı uygulamalarda değerlendirilebilen Calacatta Mermer, modern ve klasik tasarım anlayışlarına uyum sağlayan zamansız bir seçenek sunuyor."
+        "text": "Banyo tasarımında açık renklerin tercih edilmesinin en önemli nedenlerinden biri, mekâna kazandırdıkları ferahlık hissidir. Özellikle beyaz tonlar, ışığı yansıtarak alanın daha aydınlık ve geniş algılanmasına yardımcı olur. Bekamar Calacatta Mermer, beyaz zemin üzerinde uzanan karakteristik gri damarlarıyla sadeliği ve zarafeti bir araya getiriyor. Mermerin kendine özgü damar geçişleri, yüzeye hareket kazandırırken mekânın genelinde dengeli bir görünüm oluşturuyor. Açık renkli banyo dolaplarıyla bütünleşen Calacatta, ahşap detaylar veya koyu renkli armatürlerle birlikte kullanıldığında ise etkileyici bir kontrast yaratıyor. Duvar kaplamalarından lavabo tezgahlarına kadar farklı uygulamalarda değerlendirilebilen Calacatta Mermer, modern ve klasik tasarım anlayışlarına uyum sağlayan zamansız bir seçenek sunuyor."
       },
       {
         "type": "heading",
@@ -219,7 +219,7 @@
       "design"
     ],
     "categoryLabel": "DOĞAL TAŞ REHBERİ · MİMARİ VE TASARIM",
-    "image": "Aydınlık Oniks Duvarlı Lüks Salon.png",
+    "image": "Aydınlık Oniks Duvarlı Lüks Salon.webp",
     "alt": "Oniks taş duvarın aydınlattığı lüks salon",
     "excerpt": "Onyx: Işığın Doğal Taşla Buluştuğu Zamansız Tasarımlar",
     "blocks": [
@@ -236,7 +236,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Doğal taşlar, yüzyıllardır mimarinin, sanatın ve dekorasyonun vazgeçilmez unsurları arasında yer alıyor. Geçmişte mücevherlerden dekoratif objelere kadar farklı alanlarda kullanılan bu özel malzemeler, değişen tasarım anlayışlarıyla birlikte yaşam alanlarının da önemli bir parçası haline geldi. Zaman içerisinde dekorasyon trendleri değişse de doğal malzemelere duyulan ilgi varlığını korudu. Gösterişli detayların ön planda olduğu klasik tasarımlardan sadeliğin benimsendiği modern yaşam alanlarına kadar doğal taşlar, kendilerine özgü dokularıyla her dönemde farklı bir estetik anlayışını temsil etti. Bu taşlar arasında Onyx, ışık geçirgenliği ve etkileyici renk geçişleriyle kendine özgü bir yere sahip. Doğanın uzun yıllar boyunca şekillendirdiği desenleri, ışıkla buluştuğunda bambaşka bir görünüme kavuşarak sıradan yüzeyleri dikkat çekici tasarım detaylarına dönüştürüyor."
+        "text": "Doğal taşlar, yüzyıllardır mimarinin, sanatın ve dekorasyonun vazgeçilmez unsurları arasında yer alıyor. Geçmişte mücevherlerden dekoratif objelere kadar farklı alanlarda kullanılan bu özel malzemeler, değişen tasarım anlayışlarıyla birlikte yaşam alanlarının da önemli bir parçası hâline geldi. Zaman içerisinde dekorasyon trendleri değişse de doğal malzemelere duyulan ilgi varlığını korudu. Gösterişli detayların ön planda olduğu klasik tasarımlardan sadeliğin benimsendiği modern yaşam alanlarına kadar doğal taşlar, kendilerine özgü dokularıyla her dönemde farklı bir estetik anlayışını temsil etti. Bu taşlar arasında Onyx, ışık geçirgenliği ve etkileyici renk geçişleriyle kendine özgü bir yere sahip. Doğanın uzun yıllar boyunca şekillendirdiği desenleri, ışıkla buluştuğunda bambaşka bir görünüme kavuşarak sıradan yüzeyleri dikkat çekici tasarım detaylarına dönüştürüyor."
       },
       {
         "type": "heading",
@@ -256,7 +256,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Mavi, dekorasyonda sakinliği ve dinginliği çağrıştıran renklerin başında gelir. Gökyüzünün açıklığını ve denizin derinliğini hatırlatan tonlarıyla yaşam alanlarında ferah bir atmosfer oluşturur. Bekamar Blue Onyx, mavinin farklı tonlarını kendine özgü damar geçişleriyle bir araya getirerek doğal taşın estetik zenginliğini ortaya koyuyor. Yüzey boyunca uzanan desenler, her plakada farklı bir görünüm oluştururken ışıkla buluştuğunda taşın renkleri ve katmanları daha belirgin hale geliyor. Özellikle arkadan aydınlatılan dekoratif duvar uygulamalarında Blue Onyx, mekânın odak noktası haline gelebiliyor. Sade mobilyalar, metalik detaylar ve nötr renklerle tamamlandığında ise taşın etkileyici görünümü daha fazla ön plana çıkıyor. Modern yaşam alanlarından özel tasarım projelerine kadar farklı dekorasyon anlayışlarıyla bütünleşebilen Blue Onyx, ışığın ve doğal desenlerin bir araya geldiği özgün tasarımlar için dikkat çekici bir seçenek sunuyor."
+        "text": "Mavi, dekorasyonda sakinliği ve dinginliği çağrıştıran renklerin başında gelir. Gökyüzünün açıklığını ve denizin derinliğini hatırlatan tonlarıyla yaşam alanlarında ferah bir atmosfer oluşturur. Bekamar Blue Onyx, mavinin farklı tonlarını kendine özgü damar geçişleriyle bir araya getirerek doğal taşın estetik zenginliğini ortaya koyuyor. Yüzey boyunca uzanan desenler, her plakada farklı bir görünüm oluştururken ışıkla buluştuğunda taşın renkleri ve katmanları daha belirgin hale geliyor. Özellikle arkadan aydınlatılan dekoratif duvar uygulamalarında Blue Onyx, mekânın odak noktası hâline gelebiliyor. Sade mobilyalar, metalik detaylar ve nötr renklerle tamamlandığında ise taşın etkileyici görünümü daha fazla ön plana çıkıyor. Modern yaşam alanlarından özel tasarım projelerine kadar farklı dekorasyon anlayışlarıyla bütünleşebilen Blue Onyx, ışığın ve doğal desenlerin bir araya geldiği özgün tasarımlar için dikkat çekici bir seçenek sunuyor."
       },
       {
         "type": "heading",
@@ -266,7 +266,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Dekorasyonda kullanılan renkler, bir mekânın atmosferini belirleyen en önemli unsurlar arasında yer alır. Özellikle bal, krem ve altın tonları, yaşam alanlarında sıcak ve davetkar bir görünüm oluşturur. Bekamar Bal Onyx, yumuşak renk geçişleri ve kendine özgü damar yapısıyla bu sıcaklığı doğal taşın estetiğiyle buluşturuyor. Gün ışığının yüzeyde bıraktığı sıcak yansımaları anımsatan tonları, taşın ışık geçirgen yapısıyla birleştiğinde etkileyici bir derinlik kazanıyor. Özellikle aydınlatmalı duvar panellerinde, dekoratif yüzeylerde ve özel tasarım banyo uygulamalarında değerlendirilebilen Bal Onyx, mekânlara zarif bir görünüm kazandırıyor. Ahşap detaylar, açık renkli mobilyalar ve sade aksesuarlarla birlikte kullanıldığında taşın sıcak tonları daha belirgin hale gelirken modern ve klasik tasarımlarla uyumlu bir bütünlük oluşturuyor."
+        "text": "Dekorasyonda kullanılan renkler, bir mekânın atmosferini belirleyen en önemli unsurlar arasında yer alır. Özellikle bal, krem ve altın tonları, yaşam alanlarında sıcak ve davetkar bir görünüm oluşturur. Bekamar Bal Onyx, yumuşak renk geçişleri ve kendine özgü damar yapısıyla bu sıcaklığı doğal taşın estetiğiyle buluşturuyor. Gün ışığının yüzeyde bıraktığı sıcak yansımaları anımsatan tonları, taşın ışık geçirgen yapısıyla birleştiğinde etkileyici bir derinlik kazanıyor. Özellikle aydınlatmalı duvar panellerinde, dekoratif yüzeylerde ve özel tasarım banyo uygulamalarında değerlendirilebilen Bal Onyx, mekanlara zarif bir görünüm kazandırıyor. Ahşap detaylar, açık renkli mobilyalar ve sade aksesuarlarla birlikte kullanıldığında taşın sıcak tonları daha belirgin hale gelirken modern ve klasik tasarımlarla uyumlu bir bütünlük oluşturuyor."
       },
       {
         "type": "heading",
@@ -299,7 +299,7 @@
       "design"
     ],
     "categoryLabel": "DOĞAL TAŞ REHBERİ · MİMARİ VE TASARIM",
-    "image": "Dünya Harikaları Üçlü Kolajı.png",
+    "image": "Dünya Harikaları Üçlü Kolajı.webp",
     "alt": "Kolezyum, Çin Seddi ve Tac Mahal’den mimari kolaj",
     "excerpt": "Taşın Hafızası: Dünya Mimarisinde İz Bırakan Üç Anıtsal Yapı",
     "blocks": [
@@ -391,7 +391,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Aradan geçen yaklaşık iki bin yıla rağmen Kolezyum'un önemli bölümlerinin günümüze ulaşması, doğru malzeme kullanımının ve gelişmiş yapı tekniklerinin mimarlık tarihindeki önemini ortaya koymaktadır. Travertenin kendine özgü dokusu ve sıcak renk tonları ise bugün hâlâ modern mimaride tercih edilen doğal taş estetiğinin köklü geçmişini hatırlatmaktadır."
+        "text": "Aradan geçen yaklaşık iki bin yıla rağmen Kolezyum'un önemli bölümlerinin günümüze ulaşması, doğru malzeme kullanımının ve gelişmiş yapı tekniklerinin mimarlık tarihindeki önemini ortaya koymaktadır. Travertenin kendine özgü dokusu ve sıcak renk tonları ise bugün hala modern mimaride tercih edilen doğal taş estetiğinin köklü geçmişini hatırlatmaktadır."
       },
       {
         "type": "heading",
@@ -428,7 +428,7 @@
       "guide"
     ],
     "categoryLabel": "DOĞAL TAŞ REHBERİ",
-    "image": "sirketimizimage-clean.png",
+    "image": "sirketimizimage-clean.webp",
     "alt": "Açık tonlu doğal taş dokusu",
     "excerpt": "",
     "blocks": [
@@ -440,7 +440,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Doğanın kendine özgü dokusunu mimari tasarımlarla buluşturan traverten, geçmişten günümüze yapı ve dekorasyon alanında tercih edilen doğal taşlardan biridir. Yüzyıllardır tarihi yapılardan sanat eserlerine kadar pek çok alanda kullanılan traverten, günümüzde de zamansız görünümü ve karakteristik yapısıyla modern yaşam alanlarında önemli bir yere sahiptir. Bej, krem, kahverengi ve gri gibi farklı renk tonlarıyla öne çıkan bu doğal taş, hem klasik hem de çağdaş tasarımlara uyum sağlayarak mekânlara sıcak ve dengeli bir atmosfer kazandırır."
+        "text": "Doğanın kendine özgü dokusunu mimari tasarımlarla buluşturan traverten, geçmişten günümüze yapı ve dekorasyon alanında tercih edilen doğal taşlardan biridir. Yüzyıllardır tarihi yapılardan sanat eserlerine kadar pek çok alanda kullanılan traverten, günümüzde de zamansız görünümü ve karakteristik yapısıyla modern yaşam alanlarında önemli bir yere sahiptir. Bej, krem, kahverengi ve gri gibi farklı renk tonlarıyla öne çıkan bu doğal taş, hem klasik hem de çağdaş tasarımlara uyum sağlayarak mekanlara sıcak ve dengeli bir atmosfer kazandırır."
       },
       {
         "type": "paragraph",
@@ -450,7 +450,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Dayanıklılığı ve uzun ömürlü kullanım potansiyeli, traverteni iç ve dış mekân uygulamalarında değerlendirilebilen bir malzeme haline getirir. Bahçe düzenlemelerinden teraslara, yürüyüş yollarından havuz çevrelerine kadar farklı alanlarda tercih edilebilen traverten, uygun kalınlık, yüzey işlemi ve doğru uygulama yöntemleriyle uzun yıllar kullanılabilir. Bununla birlikte dış mekânlarda taşın su emme özellikleri, donma ve çözülme koşullarına karşı performansı ve kayma direnci mutlaka göz önünde bulundurulmalıdır. Özellikle havuz kenarları ve açık alan zeminlerinde kayma riskini azaltan yüzey işlemlerinin tercih edilmesi, güvenli ve konforlu bir kullanım açısından önemlidir."
+        "text": "Dayanıklılığı ve uzun ömürlü kullanım potansiyeli, traverteni iç ve dış mekân uygulamalarında değerlendirilebilen bir malzeme hâline getirir. Bahçe düzenlemelerinden teraslara, yürüyüş yollarından havuz çevrelerine kadar farklı alanlarda tercih edilebilen traverten, uygun kalınlık, yüzey işlemi ve doğru uygulama yöntemleriyle uzun yıllar kullanılabilir. Bununla birlikte dış mekanlarda taşın su emme özellikleri, donma ve çözülme koşullarına karşı performansı ve kayma direnci mutlaka göz önünde bulundurulmalıdır. Özellikle havuz kenarları ve açık alan zeminlerinde kayma riskini azaltan yüzey işlemlerinin tercih edilmesi, güvenli ve konforlu bir kullanım açısından önemlidir."
       },
       {
         "type": "paragraph",
@@ -478,7 +478,7 @@
       "applications"
     ],
     "categoryLabel": "MİMARİ VE TASARIM · UYGULAMA ÖRNEKLERİ",
-    "image": "Mermer Masalı Lüks Yönetici Ofisi.png",
+    "image": "Mermer Masalı Lüks Yönetici Ofisi.webp",
     "alt": "Mermer yüzeylerin öne çıktığı modern yönetici ofisi",
     "excerpt": "Ofis Tasarımlarında Mermerin Zamansız Estetiği",
     "blocks": [
@@ -505,7 +505,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Son yıllarda ofis dekorasyonunda öne çıkan minimal tasarım anlayışı, gereksiz detaylardan uzak, sade ve işlevsel yaşam alanları oluşturmayı hedefliyor. Bu yaklaşımda kullanılan her malzemenin hem estetik hem de işlevsel açıdan tasarıma katkı sağlaması önem taşıyor. Mermer, kendine özgü damar yapısı ve renk geçişleri sayesinde yoğun dekoratif unsurlara ihtiyaç duyulmadan mekânlarda dikkat çekici bir görünüm oluşturabiliyor. Duvar kaplamalarından masa yüzeylerine, dekoratif objelerden küçük aksesuarlara kadar farklı alanlarda kullanılan mermer, minimal tasarımlara zarif bir dokunuş kazandırıyor. Altın ve rose gold tonlarındaki metalik detaylar, mint yeşili aksesuarlar ve ahşap mobilyalarla birlikte kullanıldığında ise dengeli ve modern bir atmosfer ortaya çıkıyor."
+        "text": "Son yıllarda ofis dekorasyonunda öne çıkan minimal tasarım anlayışı, gereksiz detaylardan uzak, sade ve işlevsel yaşam alanları oluşturmayı hedefliyor. Bu yaklaşımda kullanılan her malzemenin hem estetik hem de işlevsel açıdan tasarıma katkı sağlaması önem taşıyor. Mermer, kendine özgü damar yapısı ve renk geçişleri sayesinde yoğun dekoratif unsurlara ihtiyaç duyulmadan mekanlarda dikkat çekici bir görünüm oluşturabiliyor. Duvar kaplamalarından masa yüzeylerine, dekoratif objelerden küçük aksesuarlara kadar farklı alanlarda kullanılan mermer, minimal tasarımlara zarif bir dokunuş kazandırıyor. Altın ve rose gold tonlarındaki metalik detaylar, mint yeşili aksesuarlar ve ahşap mobilyalarla birlikte kullanıldığında ise dengeli ve modern bir atmosfer ortaya çıkıyor."
       },
       {
         "type": "paragraph",
@@ -520,7 +520,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Doğal taşın kendine özgü estetiğini modern mimariyle buluşturan Bekamar, farklı renk, desen ve doku seçeneklerine sahip mermer koleksiyonuyla ofis tasarımlarına özgün çözümler sunuyor. Volakas'ın zarif damarlarından Calacatta Gold'un sofistike görünümüne, Toros Black'in güçlü duruşundan minimal tasarımları tamamlayan farklı mermer seçeneklerine kadar geniş bir yelpazede değerlendirilebilen bu yüzeyler, çalışma alanlarında estetik bütünlük oluşturuyor. Doğru malzeme, dengeli renk kullanımı ve özenle planlanan detaylarla mermer, ofisleri yalnızca çalışma alanı olmaktan çıkararak kurumsal kimliği yansıtan zamansız mekânlara dönüştürüyor."
+        "text": "Doğal taşın kendine özgü estetiğini modern mimariyle buluşturan Bekamar, farklı renk, desen ve doku seçeneklerine sahip mermer koleksiyonuyla ofis tasarımlarına özgün çözümler sunuyor. Volakas'ın zarif damarlarından Calacatta Gold'un sofistike görünümüne, Toros Black'in güçlü duruşundan minimal tasarımları tamamlayan farklı mermer seçeneklerine kadar geniş bir yelpazede değerlendirilebilen bu yüzeyler, çalışma alanlarında estetik bütünlük oluşturuyor. Doğru malzeme, dengeli renk kullanımı ve özenle planlanan detaylarla mermer, ofisleri yalnızca çalışma alanı olmaktan çıkararak kurumsal kimliği yansıtan zamansız mekanlara dönüştürüyor."
       }
     ],
     "sourcePage": 11
@@ -533,39 +533,39 @@
       "design"
     ],
     "categoryLabel": "DOĞAL TAŞ REHBERİ",
-    "image": "Granitin Zamansız Mimarisi.png",
+    "image": "Granitin Zamansız Mimarisi.webp",
     "alt": "Granit tezgâhı ile antik taş mimarisini buluşturan mutfak sahnesi",
     "excerpt": "",
     "blocks": [
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Doğal taşlar, tarih boyunca mimarinin ve sanatın gelişiminde önemli bir rol oynamıştır. Bu malzemeler arasında dayanıklılığı, kendine özgü dokusu ve zamansız görünümüyle öne çıkan granit, antik dönemlerden günümüze kadar pek çok yapının inşasında kullanılmıştır. Modern teknolojilerin henüz var olmadığı dönemlerde dahi ustalar tarafından özenle işlenen granit; tarihi yapılardan anıtlara, sütunlardan zemin kaplamalarına kadar farklı alanlarda değerlendirilmiştir. Özellikle Antik Roma döneminde mimari yapılarda kullanılan granit, sağlam yapısı ve estetik görünümü sayesinde hem işlevsel hem de dekoratif bir malzeme olarak önem kazanmıştır. Günümüzde ise gelişen üretim ve işleme teknolojileriyle birlikte granit, geleneksel kullanım alanlarının ötesine geçerek modern yaşam alanlarının vazgeçilmez yüzey seçeneklerinden biri haline gelmiştir."
+        "text": "Doğal taşlar, tarih boyunca mimarinin ve sanatın gelişiminde önemli bir rol oynamıştır. Bu malzemeler arasında dayanıklılığı, kendine özgü dokusu ve zamansız görünümüyle öne çıkan granit, antik dönemlerden günümüze kadar pek çok yapının inşasında kullanılmıştır. Modern teknolojilerin henüz var olmadığı dönemlerde dahi ustalar tarafından özenle işlenen granit; tarihi yapılardan anıtlara, sütunlardan zemin kaplamalarına kadar farklı alanlarda değerlendirilmiştir. Özellikle Antik Roma döneminde mimari yapılarda kullanılan granit, sağlam yapısı ve estetik görünümü sayesinde hem işlevsel hem de dekoratif bir malzeme olarak önem kazanmıştır. Günümüzde ise gelişen üretim ve işleme teknolojileriyle birlikte granit, geleneksel kullanım alanlarının ötesine geçerek modern yaşam alanlarının vazgeçilmez yüzey seçeneklerinden biri hâline gelmiştir."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Doğal oluşum sürecinde meydana gelen mineral yapısı sayesinde granit, sertliği ve aşınmaya karşı gösterdiği dirençle dikkat çeker. Genellikle kuvars, feldispat ve mika gibi minerallerden oluşan bu doğal taş, kendine özgü renk geçişleri ve kristalli dokusuyla her yüzeyde farklı bir görünüm sunar. Isıya, çizilmelere ve günlük kullanımdan kaynaklanan aşınmalara karşı dayanıklılığı, graniti özellikle mutfak tezgâhlarında tercih edilen malzemelerden biri haline getirir. Bununla birlikte granitin dayanıklılığı, yüzeyin tamamen çizilmez veya lekelenmez olduğu anlamına gelmez. Doğru kullanım, uygun yüzey işlemleri ve düzenli bakım, taşın estetik görünümünün uzun yıllar korunmasına yardımcı olur."
+        "text": "Doğal oluşum sürecinde meydana gelen mineral yapısı sayesinde granit, sertliği ve aşınmaya karşı gösterdiği dirençle dikkat çeker. Genellikle kuvars, feldispat ve mika gibi minerallerden oluşan bu doğal taş, kendine özgü renk geçişleri ve kristalli dokusuyla her yüzeyde farklı bir görünüm sunar. Isıya, çizilmelere ve günlük kullanımdan kaynaklanan aşınmalara karşı dayanıklılığı, graniti özellikle mutfak tezgahlarında tercih edilen malzemelerden biri hâline getirir. Bununla birlikte granitin dayanıklılığı, yüzeyin tamamen çizilmez veya lekelenmez olduğu anlamına gelmez. Doğru kullanım, uygun yüzey işlemleri ve düzenli bakım, taşın estetik görünümünün uzun yıllar korunmasına yardımcı olur."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Granitin mimari tasarımlardaki kullanım alanı yalnızca mutfak tezgâhlarıyla sınırlı değildir. Duvar kaplamalarından zemin uygulamalarına, merdiven basamaklarından dekoratif yüzeylere kadar pek çok alanda değerlendirilebilen bu doğal taş, farklı renk ve desen seçenekleriyle tasarımlara özgün bir kimlik kazandırır. Bekamar Tan Brown Granit, kahverengi ve koyu tonların bir araya geldiği karakteristik dokusuyla özellikle sıcak ve güçlü bir atmosfer oluşturmak isteyenler için dikkat çekici bir alternatiftir. Yüzeyindeki renk geçişleri, açık tonlu mobilyalar ve doğal ahşap detaylarla birlikte kullanıldığında dengeli bir kontrast yaratırken koyu renkli dekorasyon unsurlarıyla tamamlandığında daha sofistike bir görünüm sunar."
+        "text": "Granitin mimari tasarımlardaki kullanım alanı yalnızca mutfak tezgahlarıyla sınırlı değildir. Duvar kaplamalarından zemin uygulamalarına, merdiven basamaklarından dekoratif yüzeylere kadar pek çok alanda değerlendirilebilen bu doğal taş, farklı renk ve desen seçenekleriyle tasarımlara özgün bir kimlik kazandırır. Bekamar Tan Brown Granit, kahverengi ve koyu tonların bir araya geldiği karakteristik dokusuyla özellikle sıcak ve güçlü bir atmosfer oluşturmak isteyenler için dikkat çekici bir alternatiftir. Yüzeyindeki renk geçişleri, açık tonlu mobilyalar ve doğal ahşap detaylarla birlikte kullanıldığında dengeli bir kontrast yaratırken koyu renkli dekorasyon unsurlarıyla tamamlandığında daha sofistike bir görünüm sunar."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Gelişen taş işleme teknolojileri, granitin farklı yüzey dokularıyla mimari projelerde kullanılmasına olanak tanır. Cilalı granit yüzeyler, ışığı yansıtan parlak görünümleriyle özellikle mutfak tezgâhlarında, dekoratif duvarlarda ve iç mekân uygulamalarında öne çıkar. Honlanmış granit yüzeyler ise daha mat ve yumuşak bir görünüm sunarak sade tasarım anlayışını tamamlar. Dış mekân zeminlerinde ve merdiven basamaklarında ise kayma direncinin artırılması amacıyla alevli, kumlanmış veya uygun şekilde dokulandırılmış yüzeyler tercih edilebilir. Yüzey işleminin kullanılacak alanın koşullarına göre belirlenmesi, hem estetik bütünlük hem de güvenli kullanım açısından önem taşır."
+        "text": "Gelişen taş işleme teknolojileri, granitin farklı yüzey dokularıyla mimari projelerde kullanılmasına olanak tanır. Cilalı granit yüzeyler, ışığı yansıtan parlak görünümleriyle özellikle mutfak tezgahlarında, dekoratif duvarlarda ve iç mekân uygulamalarında öne çıkar. Honlanmış granit yüzeyler ise daha mat ve yumuşak bir görünüm sunarak sade tasarım anlayışını tamamlar. Dış mekân zeminlerinde ve merdiven basamaklarında ise kayma direncinin artırılması amacıyla alevli, kumlanmış veya uygun şekilde dokulandırılmış yüzeyler tercih edilebilir. Yüzey işleminin kullanılacak alanın koşullarına göre belirlenmesi, hem estetik bütünlük hem de güvenli kullanım açısından önem taşır."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Granitin dış mekân koşullarına karşı gösterdiği direnç, onu mimari projelerde çok yönlü bir malzeme haline getirir. Güneş ışığı, yağmur, sıcaklık değişimleri ve yoğun kullanım gibi çevresel etkenlere karşı genel olarak dayanıklı olan granit, uygun taş seçimi ve doğru uygulama yöntemleriyle dış cephe kaplamalarında, bahçe düzenlemelerinde, yürüyüş yollarında ve merdivenlerde kullanılabilir. Bununla birlikte taşın mineral yapısı, su emme oranı ve bulunduğu bölgenin iklim koşulları, uzun vadeli performansını etkileyebilir. Bu nedenle özellikle dış mekân uygulamalarında kullanılacak granitin teknik özelliklerinin değerlendirilmesi önemlidir."
+        "text": "Granitin dış mekân koşullarına karşı gösterdiği direnç, onu mimari projelerde çok yönlü bir malzeme hâline getirir. Güneş ışığı, yağmur, sıcaklık değişimleri ve yoğun kullanım gibi çevresel etkenlere karşı genel olarak dayanıklı olan granit, uygun taş seçimi ve doğru uygulama yöntemleriyle dış cephe kaplamalarında, bahçe düzenlemelerinde, yürüyüş yollarında ve merdivenlerde kullanılabilir. Bununla birlikte taşın mineral yapısı, su emme oranı ve bulunduğu bölgenin iklim koşulları, uzun vadeli performansını etkileyebilir. Bu nedenle özellikle dış mekân uygulamalarında kullanılacak granitin teknik özelliklerinin değerlendirilmesi önemlidir."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Kendine özgü mineral dağılımı ve küçük beneklerden oluşan desenleriyle dikkat çeken Bekamar Rosa Porino, Rosa Minho ve White Pearl taşları, doğal taşın estetik çeşitliliğini yansıtan seçeneklerdendir. Yüzey boyunca dağılan renk ve doku farklılıkları, mekânlara hareket kazandırırken hem klasik hem de modern tasarımlarla uyumlu bir görünüm oluşturur. Mutfak tezgâhlarından zemin kaplamalarına kadar farklı uygulamalarda değerlendirilebilen granit yüzeyler, dayanıklılıkları ve bakım kolaylıklarıyla günlük yaşamda işlevsel çözümler sunar."
+        "text": "Kendine özgü mineral dağılımı ve küçük beneklerden oluşan desenleriyle dikkat çeken Bekamar Rosa Porino, Rosa Minho ve White Pearl taşları, doğal taşın estetik çeşitliliğini yansıtan seçeneklerdendir. Yüzey boyunca dağılan renk ve doku farklılıkları, mekanlara hareket kazandırırken hem klasik hem de modern tasarımlarla uyumlu bir görünüm oluşturur. Mutfak tezgahlarından zemin kaplamalarına kadar farklı uygulamalarda değerlendirilebilen granit yüzeyler, dayanıklılıkları ve bakım kolaylıklarıyla günlük yaşamda işlevsel çözümler sunar."
       },
       {
         "type": "paragraph",
@@ -583,7 +583,7 @@
       "design"
     ],
     "categoryLabel": "UYGULAMA ÖRNEKLERİ · MİMARİ VE TASARIM",
-    "image": "Traverten Duvarlı Modern Salon.png",
+    "image": "Traverten Duvarlı Modern Salon.webp",
     "alt": "Traverten duvar kaplaması ve sehpası bulunan aydınlık modern salon",
     "excerpt": "İç Mekân Tasarımlarında Doğal Taşın Zamansız Etkisi",
     "blocks": [
@@ -595,12 +595,12 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Doğal taşlar, tarih boyunca mimarinin ve yaşam alanlarının önemli bir parçası olmuştur. Antik medeniyetlerden günümüzün modern yapılarına kadar farklı dönemlerde kullanılan bu malzemeler, dayanıklılıkları, kendilerine özgü dokuları ve estetik görünümleriyle mimari tasarımlarda önemli bir yere sahiptir. Gelişen üretim ve işleme teknolojileri sayesinde farklı ölçü, form ve yüzey seçenekleriyle kullanılabilen doğal taşlar, günümüzde yalnızca yapı malzemesi olarak değil, yaşam alanlarının karakterini belirleyen dekoratif unsurlar olarak da öne çıkıyor. Mermer, granit, traverten ve onyx gibi doğal taş çeşitleri, zengin renk ve desen alternatifleriyle farklı tasarım anlayışlarına uyum sağlayarak iç mekânlara zamansız bir estetik kazandırıyor."
+        "text": "Doğal taşlar, tarih boyunca mimarinin ve yaşam alanlarının önemli bir parçası olmuştur. Antik medeniyetlerden günümüzün modern yapılarına kadar farklı dönemlerde kullanılan bu malzemeler, dayanıklılıkları, kendilerine özgü dokuları ve estetik görünümleriyle mimari tasarımlarda önemli bir yere sahiptir. Gelişen üretim ve işleme teknolojileri sayesinde farklı ölçü, form ve yüzey seçenekleriyle kullanılabilen doğal taşlar, günümüzde yalnızca yapı malzemesi olarak değil, yaşam alanlarının karakterini belirleyen dekoratif unsurlar olarak da öne çıkıyor. Mermer, granit, traverten ve onyx gibi doğal taş çeşitleri, zengin renk ve desen alternatifleriyle farklı tasarım anlayışlarına uyum sağlayarak iç mekanlara zamansız bir estetik kazandırıyor."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Son yıllarda mimari ve dekorasyon dünyasında öne çıkan minimalist tasarım anlayışı, doğal taşların iç mekânlardaki kullanımını farklı bir boyuta taşıyor. Sade çizgilerin, dengeli renklerin ve işlevsel detayların ön planda olduğu bu yaklaşımda doğal taşlar, kendilerine özgü damar yapılarıyla mekânlara hareket kazandırırken estetik bütünlüğü destekliyor. Bekamar Marmara Mermer, açık renkli zemini ve karakteristik gri damarlarıyla özellikle duvar kaplamalarında ferah ve modern bir görünüm oluşturuyor. Işığı yansıtan açık tonları sayesinde mekânların daha aydınlık algılanmasına yardımcı olan bu mermer, sade mobilyalar ve minimal dekoratif detaylarla birlikte kullanıldığında dengeli bir atmosfer sunuyor."
+        "text": "Son yıllarda mimari ve dekorasyon dünyasında öne çıkan minimalist tasarım anlayışı, doğal taşların iç mekanlardaki kullanımını farklı bir boyuta taşıyor. Sade çizgilerin, dengeli renklerin ve işlevsel detayların ön planda olduğu bu yaklaşımda doğal taşlar, kendilerine özgü damar yapılarıyla mekanlara hareket kazandırırken estetik bütünlüğü destekliyor. Bekamar Marmara Mermer, açık renkli zemini ve karakteristik gri damarlarıyla özellikle duvar kaplamalarında ferah ve modern bir görünüm oluşturuyor. Işığı yansıtan açık tonları sayesinde mekanların daha aydınlık algılanmasına yardımcı olan bu mermer, sade mobilyalar ve minimal dekoratif detaylarla birlikte kullanıldığında dengeli bir atmosfer sunuyor."
       },
       {
         "type": "paragraph",
@@ -610,12 +610,12 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Modern iç mekân tasarımlarında renk kontrastları, mekânlara derinlik ve hareket kazandıran önemli unsurlar arasında yer alıyor. Özellikle siyah ve beyazın bir araya geldiği yüzeyler, sade dekorasyon anlayışını güçlü bir görsel etkiyle tamamlıyor. Bekamar Panda White Mermer, beyaz zemin üzerinde uzanan belirgin siyah damarlarıyla doğal taşın sanatsal görünümünü yaşam alanlarına taşıyor. Duvar kaplamalarından dekoratif panellere kadar farklı uygulamalarda değerlendirilebilen Panda White, özellikle geniş yüzeylerde dikkat çekici bir tasarım bütünlüğü oluşturuyor. Minimal mobilyalar ve nötr renklerle birlikte kullanıldığında taşın karakteristik damar yapısı daha belirgin hale gelirken mekâna modern ve zarif bir görünüm kazandırıyor."
+        "text": "Modern iç mekân tasarımlarında renk kontrastları, mekanlara derinlik ve hareket kazandıran önemli unsurlar arasında yer alıyor. Özellikle siyah ve beyazın bir araya geldiği yüzeyler, sade dekorasyon anlayışını güçlü bir görsel etkiyle tamamlıyor. Bekamar Panda White Mermer, beyaz zemin üzerinde uzanan belirgin siyah damarlarıyla doğal taşın sanatsal görünümünü yaşam alanlarına taşıyor. Duvar kaplamalarından dekoratif panellere kadar farklı uygulamalarda değerlendirilebilen Panda White, özellikle geniş yüzeylerde dikkat çekici bir tasarım bütünlüğü oluşturuyor. Minimal mobilyalar ve nötr renklerle birlikte kullanıldığında taşın karakteristik damar yapısı daha belirgin hale gelirken mekâna modern ve zarif bir görünüm kazandırıyor."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Doğal taşların iç mekânlarda sunduğu estetik çeşitlilik, dekoratif mobilya ve özel tasarım uygulamalarında da kendini gösteriyor. Bekamar Blue Onyx, mavinin farklı tonlarını bir araya getiren renk geçişleri ve ışık geçirgen yapısıyla dikkat çekiyor. Özellikle arkadan aydınlatılan dekoratif panellerde ve özel tasarım yüzeylerde kullanılan Blue Onyx, ışıkla buluştuğunda damarlarını ve katmanlarını daha belirgin hale getirerek etkileyici bir atmosfer oluşturuyor. Yemek masaları ve dekoratif mobilyalarda da uygun taşıyıcı sistemler ve koruyucu uygulamalarla değerlendirilebilen bu özel doğal taş, hassas yapısı nedeniyle dikkatli kullanım gerektiriyor. Sade mobilyalar ve dengeli aydınlatmayla tamamlandığında Blue Onyx, yaşam alanlarında özgün bir tasarım unsuru haline geliyor."
+        "text": "Doğal taşların iç mekanlarda sunduğu estetik çeşitlilik, dekoratif mobilya ve özel tasarım uygulamalarında da kendini gösteriyor. Bekamar Blue Onyx, mavinin farklı tonlarını bir araya getiren renk geçişleri ve ışık geçirgen yapısıyla dikkat çekiyor. Özellikle arkadan aydınlatılan dekoratif panellerde ve özel tasarım yüzeylerde kullanılan Blue Onyx, ışıkla buluştuğunda damarlarını ve katmanlarını daha belirgin hale getirerek etkileyici bir atmosfer oluşturuyor. Yemek masaları ve dekoratif mobilyalarda da uygun taşıyıcı sistemler ve koruyucu uygulamalarla değerlendirilebilen bu özel doğal taş, hassas yapısı nedeniyle dikkatli kullanım gerektiriyor. Sade mobilyalar ve dengeli aydınlatmayla tamamlandığında Blue Onyx, yaşam alanlarında özgün bir tasarım unsuru hâline geliyor."
       },
       {
         "type": "paragraph",
@@ -638,7 +638,7 @@
       "applications"
     ],
     "categoryLabel": "MİMARİ VE TASARIM",
-    "image": "Akdeniz Esintili Alaçatı Terası.png",
+    "image": "Akdeniz Esintili Alaçatı Terası.webp",
     "alt": "Alaçatı taş evinde traverten duvarlar ve doğal taş teraslı Akdeniz stili",
     "excerpt": "Alaçatı'nın Zamansız Estetiğini Doğal Taşlarla Yaşam Alanlarınıza Taşıyın",
     "blocks": [
@@ -650,12 +650,12 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Dar sokakları, begonvillerle çevrili taş evleri, nostaljik kapıları ve Ege'nin kendine özgü atmosferiyle Alaçatı, mimari dokusu ve doğal güzellikleriyle ilham veren yerlerden biridir. Beyazın ferahlığını, taşın sıcaklığını ve Akdeniz mimarisinin yalın çizgilerini bir araya getiren bu özel bölge, yalnızca bir tatil rotası değil, aynı zamanda zamansız bir tasarım anlayışının da temsilcisidir. Günümüzde Alaçatı'nın kendine özgü mimari tarzı, yazlık evlerden şehir yaşamına kadar farklı mekânlarda ilham kaynağı olmaya devam ediyor. Doğal dokular, sıcak renk geçişleri ve sade dekoratif detaylarla şekillenen bu anlayış, yaşam alanlarında huzurlu ve dengeli bir atmosfer oluşturuyor."
+        "text": "Dar sokakları, begonvillerle çevrili taş evleri, nostaljik kapıları ve Ege'nin kendine özgü atmosferiyle Alaçatı, mimari dokusu ve doğal güzellikleriyle ilham veren yerlerden biridir. Beyazın ferahlığını, taşın sıcaklığını ve Akdeniz mimarisinin yalın çizgilerini bir araya getiren bu özel bölge, yalnızca bir tatil rotası değil, aynı zamanda zamansız bir tasarım anlayışının da temsilcisidir. Günümüzde Alaçatı'nın kendine özgü mimari tarzı, yazlık evlerden şehir yaşamına kadar farklı mekanlarda ilham kaynağı olmaya devam ediyor. Doğal dokular, sıcak renk geçişleri ve sade dekoratif detaylarla şekillenen bu anlayış, yaşam alanlarında huzurlu ve dengeli bir atmosfer oluşturuyor."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Alaçatı stilinin en belirgin özelliklerinden biri, doğal malzemelerin mimari tasarımlarla uyum içinde kullanılmasıdır. Taş duvarlar, ahşap detaylar, açık renkli yüzeyler ve geleneksel dokular, mekânlara hem sıcaklık hem de özgün bir kimlik kazandırır. Bu tasarım anlayışında mermer, granit ve traverten gibi doğal taşlar, farklı renk ve desen seçenekleriyle öne çıkar. Özellikle bej, krem, kahverengi ve toprak tonları, Ege mimarisinin karakteristik görünümünü tamamlayan önemli unsurlar arasında yer alır. Bekamar, zengin doğal taş koleksiyonuyla Alaçatı'nın kendine özgü estetiğini modern yaşam alanlarına taşıyan farklı tasarım alternatifleri sunuyor."
+        "text": "Alaçatı stilinin en belirgin özelliklerinden biri, doğal malzemelerin mimari tasarımlarla uyum içinde kullanılmasıdır. Taş duvarlar, ahşap detaylar, açık renkli yüzeyler ve geleneksel dokular, mekanlara hem sıcaklık hem de özgün bir kimlik kazandırır. Bu tasarım anlayışında mermer, granit ve traverten gibi doğal taşlar, farklı renk ve desen seçenekleriyle öne çıkar. Özellikle bej, krem, kahverengi ve toprak tonları, Ege mimarisinin karakteristik görünümünü tamamlayan önemli unsurlar arasında yer alır. Bekamar, zengin doğal taş koleksiyonuyla Alaçatı'nın kendine özgü estetiğini modern yaşam alanlarına taşıyan farklı tasarım alternatifleri sunuyor."
       },
       {
         "type": "paragraph",
@@ -665,7 +665,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Alaçatı'nın mimari kimliğinde yalnızca sade ve açık renkler değil, doğadan ilham alan hareketli dokular da önemli bir yere sahip. Farklı renklerin ve desenlerin bir araya geldiği doğal taş yüzeyler, mekânlara canlılık kazandırırken özgün bir tasarım dili oluşturuyor. Bekamar Green Marinace, kendine özgü çakıl taşı görünümlü desenleri ve zengin renk geçişleriyle bu anlayışın dikkat çekici örneklerinden biri. Yüzey boyunca farklı boyutlarda ve tonlarda dağılan doğal oluşumlar, taşın karakteristik görünümünü ortaya çıkarırken mekânlarda güçlü bir görsel etki yaratıyor. Özellikle mutfak tezgâhlarında, dekoratif duvar uygulamalarında ve özel tasarım yüzeylerde değerlendirilebilen Green Marinace, sade mobilyalar ve doğal dokularla birlikte kullanıldığında tasarımın odak noktası haline gelebiliyor."
+        "text": "Alaçatı'nın mimari kimliğinde yalnızca sade ve açık renkler değil, doğadan ilham alan hareketli dokular da önemli bir yere sahip. Farklı renklerin ve desenlerin bir araya geldiği doğal taş yüzeyler, mekanlara canlılık kazandırırken özgün bir tasarım dili oluşturuyor. Bekamar Green Marinace, kendine özgü çakıl taşı görünümlü desenleri ve zengin renk geçişleriyle bu anlayışın dikkat çekici örneklerinden biri. Yüzey boyunca farklı boyutlarda ve tonlarda dağılan doğal oluşumlar, taşın karakteristik görünümünü ortaya çıkarırken mekanlarda güçlü bir görsel etki yaratıyor. Özellikle mutfak tezgahlarında, dekoratif duvar uygulamalarında ve özel tasarım yüzeylerde değerlendirilebilen Green Marinace, sade mobilyalar ve doğal dokularla birlikte kullanıldığında tasarımın odak noktası hâline gelebiliyor."
       },
       {
         "type": "paragraph",
@@ -697,7 +697,7 @@
       "industry"
     ],
     "categoryLabel": "SEKTÖR HABERLERİ",
-    "image": "şubemerkez2.png",
+    "image": "şubemerkez2.webp",
     "alt": "Bekamar merkezindeki doğal taş stok ve çalışma alanı",
     "excerpt": "Doğadan İlham Alan Tasarımlar: Bekamar'ın Taş Dünyası",
     "blocks": [
@@ -719,7 +719,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Mimari tasarımlarda kullanılan malzemeler, bir mekânın yalnızca görünümünü değil, aynı zamanda kullanım deneyimini de belirliyor. Bu noktada mermer, kendine özgü damar yapısı, renk geçişleri ve zarif görünümüyle öne çıkıyor. Geçmişte anıtsal yapılardan heykellere kadar pek çok alanda kullanılan mermer, günümüzde mutfak tezgâhlarından banyo tasarımlarına, zemin ve duvar kaplamalarından dekoratif mobilyalara kadar geniş bir kullanım alanına sahip. Klasik tasarımların yanı sıra modern ve minimalist mekânlarla da uyum sağlayabilen mermer yüzeyler, doğal dokularıyla yaşam alanlarına zamansız bir estetik kazandırıyor."
+        "text": "Mimari tasarımlarda kullanılan malzemeler, bir mekânın yalnızca görünümünü değil, aynı zamanda kullanım deneyimini de belirliyor. Bu noktada mermer, kendine özgü damar yapısı, renk geçişleri ve zarif görünümüyle öne çıkıyor. Geçmişte anıtsal yapılardan heykellere kadar pek çok alanda kullanılan mermer, günümüzde mutfak tezgahlarından banyo tasarımlarına, zemin ve duvar kaplamalarından dekoratif mobilyalara kadar geniş bir kullanım alanına sahip. Klasik tasarımların yanı sıra modern ve minimalist mekanlarla da uyum sağlayabilen mermer yüzeyler, doğal dokularıyla yaşam alanlarına zamansız bir estetik kazandırıyor."
       },
       {
         "type": "paragraph",
@@ -739,12 +739,12 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Doğal ve kompoze taşların bir arada sunulması, mimari projelerde farklı ihtiyaçlara ve tasarım anlayışlarına yönelik daha geniş bir seçim alanı oluşturuyor. Açık renkli ve sade yüzeyler ferah bir atmosfer sağlarken koyu tonlar ve belirgin damar yapıları mekânlarda güçlü bir görsel etki yaratıyor. Ahşap, cam ve metal gibi farklı malzemelerle birlikte kullanılabilen taş yüzeyler, klasik dekorasyondan minimalist tasarımlara kadar çeşitli stillerle uyumlu bir bütünlük oluşturuyor. Doğru renk, doku ve yüzey seçimiyle yaşam alanlarının karakterini ön plana çıkarmak mümkün hale geliyor."
+        "text": "Doğal ve kompoze taşların bir arada sunulması, mimari projelerde farklı ihtiyaçlara ve tasarım anlayışlarına yönelik daha geniş bir seçim alanı oluşturuyor. Açık renkli ve sade yüzeyler ferah bir atmosfer sağlarken koyu tonlar ve belirgin damar yapıları mekanlarda güçlü bir görsel etki yaratıyor. Ahşap, cam ve metal gibi farklı malzemelerle birlikte kullanılabilen taş yüzeyler, klasik dekorasyondan minimalist tasarımlara kadar çeşitli stillerle uyumlu bir bütünlük oluşturuyor. Doğru renk, doku ve yüzey seçimiyle yaşam alanlarının karakterini ön plana çıkarmak mümkün hale geliyor."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Bekamar, doğal taşların zamansız estetiğini ve kompoze yüzeylerin sunduğu modern seçenekleri geniş ürün yelpazesinde bir araya getiriyor. Mermer, granit, onyx, traverten ve kuvars yüzeylerden oluşan koleksiyonuyla farklı mimari ihtiyaçlara yönelik çözümler sunan Bekamar, doğadan ilham alan tasarımları yaşam alanlarıyla buluşturuyor. Doğru malzeme seçimi, estetik bütünlük ve işlevselliğin bir araya geldiği projelerde doğal ve kompoze taşlar, mekânlara özgün bir kimlik ve kalıcı değer kazandırıyor."
+        "text": "Bekamar, doğal taşların zamansız estetiğini ve kompoze yüzeylerin sunduğu modern seçenekleri geniş ürün yelpazesinde bir araya getiriyor. Mermer, granit, onyx, traverten ve kuvars yüzeylerden oluşan koleksiyonuyla farklı mimari ihtiyaçlara yönelik çözümler sunan Bekamar, doğadan ilham alan tasarımları yaşam alanlarıyla buluşturuyor. Doğru malzeme seçimi, estetik bütünlük ve işlevselliğin bir araya geldiği projelerde doğal ve kompoze taşlar, mekanlara özgün bir kimlik ve kalıcı değer kazandırıyor."
       }
     ],
     "sourcePage": 15
@@ -757,8 +757,8 @@
       "applications"
     ],
     "categoryLabel": "DOĞAL TAŞ REHBERİ · YÜZEYLER",
-    "image": "Modern Mutfakta Sıcak Şıklık.png",
-    "alt": "Koyu kuvars tezgâhlı, sıcak ahşap tonlarında modern mutfak",
+    "image": "Modern Mutfakta Sıcak Şıklık.webp",
+    "alt": "Koyu kuvars tezgahlı, sıcak ahşap tonlarında modern mutfak",
     "excerpt": "Calisco Kuvars: Modern Yaşam Alanlarında Estetik ve Dayanıklılık",
     "blocks": [
       {
@@ -774,22 +774,22 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Calisco Kuvars, modern üretim teknolojileriyle hazırlanan kompoze yapısı sayesinde farklı renk, desen ve doku seçeneklerini bir araya getiriyor. Kuvars minerali esas alınarak üretilen bu yüzeyler, mineral bileşenlerin bağlayıcı malzemeler ve pigmentlerle birleştirilmesiyle elde ediliyor. Böylece hem sade ve minimal tasarımlara hem de daha belirgin desenlerin tercih edildiği dekorasyon anlayışlarına uyum sağlayan alternatifler ortaya çıkıyor. Açık renkli yüzeyler yaşam alanlarında ferah ve aydınlık bir görünüm oluştururken koyu tonlar ve karakteristik desenler mekânlara güçlü bir görsel etki kazandırıyor."
+        "text": "Calisco Kuvars, modern üretim teknolojileriyle hazırlanan kompoze yapısı sayesinde farklı renk, desen ve doku seçeneklerini bir araya getiriyor. Kuvars minerali esas alınarak üretilen bu yüzeyler, mineral bileşenlerin bağlayıcı malzemeler ve pigmentlerle birleştirilmesiyle elde ediliyor. Böylece hem sade ve minimal tasarımlara hem de daha belirgin desenlerin tercih edildiği dekorasyon anlayışlarına uyum sağlayan alternatifler ortaya çıkıyor. Açık renkli yüzeyler yaşam alanlarında ferah ve aydınlık bir görünüm oluştururken koyu tonlar ve karakteristik desenler mekanlara güçlü bir görsel etki kazandırıyor."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Kuvars esaslı kompoze yüzeylerin öne çıkan özelliklerinden biri, düşük gözeneklilik oranına sahip olmalarıdır. Bu yapı, sıvıların yüzeye nüfuz etmesini zorlaştırarak günlük temizlik ve bakım açısından kullanım kolaylığı sağlar. Özellikle mutfak tezgâhlarında tercih edilen Calisco Kuvars yüzeyler, yemek hazırlama ve günlük kullanım sırasında oluşabilecek kirlerin temizlenmesini kolaylaştırır. Bununla birlikte hiçbir yüzeyin tamamen lekelenmez olmadığı unutulmamalıdır. Kahve, çay, yağ ve renkli gıdalar gibi maddelerin uzun süre yüzeyde bekletilmeden temizlenmesi, tezgâhın estetik görünümünün korunmasına yardımcı olur."
+        "text": "Kuvars esaslı kompoze yüzeylerin öne çıkan özelliklerinden biri, düşük gözeneklilik oranına sahip olmalarıdır. Bu yapı, sıvıların yüzeye nüfuz etmesini zorlaştırarak günlük temizlik ve bakım açısından kullanım kolaylığı sağlar. Özellikle mutfak tezgahlarında tercih edilen Calisco Kuvars yüzeyler, yemek hazırlama ve günlük kullanım sırasında oluşabilecek kirlerin temizlenmesini kolaylaştırır. Bununla birlikte hiçbir yüzeyin tamamen lekelenmez olmadığı unutulmamalıdır. Kahve, çay, yağ ve renkli gıdalar gibi maddelerin uzun süre yüzeyde bekletilmeden temizlenmesi, tezgâhın estetik görünümünün korunmasına yardımcı olur."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Mutfak tasarımlarında estetik ve işlevselliği bir araya getiren Calisco Kuvars, farklı dekorasyon stillerine uyum sağlayan yüzey seçenekleri sunuyor. Modern mutfak adalarından geniş tezgâh uygulamalarına kadar farklı alanlarda kullanılabilen bu yüzeyler, homojen yapıları ve çeşitli renk alternatifleriyle tasarım bütünlüğünü destekliyor. Ahşap dolaplarla birlikte kullanıldığında sıcak ve dengeli bir atmosfer oluştururken metalik detaylar, cam yüzeyler ve minimal aksesuarlarla tamamlandığında çağdaş bir görünüm ortaya çıkarıyor. Böylece Calisco Kuvars, yalnızca işlevsel bir çalışma yüzeyi değil, aynı zamanda mutfağın genel tasarımını tamamlayan önemli bir unsur haline geliyor."
+        "text": "Mutfak tasarımlarında estetik ve işlevselliği bir araya getiren Calisco Kuvars, farklı dekorasyon stillerine uyum sağlayan yüzey seçenekleri sunuyor. Modern mutfak adalarından geniş tezgâh uygulamalarına kadar farklı alanlarda kullanılabilen bu yüzeyler, homojen yapıları ve çeşitli renk alternatifleriyle tasarım bütünlüğünü destekliyor. Ahşap dolaplarla birlikte kullanıldığında sıcak ve dengeli bir atmosfer oluştururken metalik detaylar, cam yüzeyler ve minimal aksesuarlarla tamamlandığında çağdaş bir görünüm ortaya çıkarıyor. Böylece Calisco Kuvars, yalnızca işlevsel bir çalışma yüzeyi değil, aynı zamanda mutfağın genel tasarımını tamamlayan önemli bir unsur hâline geliyor."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Kuvars esaslı kompoze yüzeyler, günlük kullanımdan kaynaklanan çizilme ve aşınmalara karşı dirençli yapılarıyla dikkat çekiyor. Ancak bu özellik, yüzeylerin tamamen çizilmez, kırılmaz veya çatlamaz olduğu anlamına gelmiyor. Sert ve keskin cisimlerle doğrudan temas, ağır darbeler ve yanlış kullanım yüzeyde hasara neden olabilir. Bu nedenle mutfak tezgâhlarında kesme tahtası kullanılması, ağır nesnelerin özellikle kenar ve köşelere çarpmasının önlenmesi ve yüzeyin kullanım talimatlarına uygun şekilde korunması öneriliyor. Ayrıca kuvars esaslı kompoze yüzeylerin üretiminde kullanılan bağlayıcı bileşenler yüksek sıcaklıklardan etkilenebileceği için sıcak tencere ve tavaların doğrudan tezgâh üzerine yerleştirilmemesi önem taşıyor."
+        "text": "Kuvars esaslı kompoze yüzeyler, günlük kullanımdan kaynaklanan çizilme ve aşınmalara karşı dirençli yapılarıyla dikkat çekiyor. Ancak bu özellik, yüzeylerin tamamen çizilmez, kırılmaz veya çatlamaz olduğu anlamına gelmiyor. Sert ve keskin cisimlerle doğrudan temas, ağır darbeler ve yanlış kullanım yüzeyde hasara neden olabilir. Bu nedenle mutfak tezgahlarında kesme tahtası kullanılması, ağır nesnelerin özellikle kenar ve köşelere çarpmasının önlenmesi ve yüzeyin kullanım talimatlarına uygun şekilde korunması öneriliyor. Ayrıca kuvars esaslı kompoze yüzeylerin üretiminde kullanılan bağlayıcı bileşenler yüksek sıcaklıklardan etkilenebileceği için sıcak tencere ve tavaların doğrudan tezgâh üzerine yerleştirilmemesi önem taşıyor."
       },
       {
         "type": "paragraph",
@@ -799,7 +799,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Mutfakların yanı sıra banyo tezgâhları, lavabo çevreleri ve dekoratif iç mekân uygulamaları da kuvars yüzeylerin değerlendirilebildiği alanlar arasında bulunuyor. Düşük gözeneklilik özellikleri ve farklı ölçülerde işlenebilme imkanları sayesinde bu yüzeyler, modern mimarinin estetik ve işlevsel beklentilerine yönelik çözümler sunuyor. Bununla birlikte kuvars esaslı kompoze malzemelerin dış mekânlarda kullanımı, ürünün teknik özelliklerine ve üretici onayına bağlı olarak değerlendirilmelidir. Uzun süreli doğrudan güneş ışığı ve çevresel koşullar, bazı kompoze yüzeylerin renk ve yapısal özelliklerini etkileyebileceğinden her kuvars ürününün dış cephe veya açık alan uygulamaları için uygun olduğu varsayılmamalıdır."
+        "text": "Mutfakların yanı sıra banyo tezgahları, lavabo çevreleri ve dekoratif iç mekân uygulamaları da kuvars yüzeylerin değerlendirilebildiği alanlar arasında bulunuyor. Düşük gözeneklilik özellikleri ve farklı ölçülerde işlenebilme imkanları sayesinde bu yüzeyler, modern mimarinin estetik ve işlevsel beklentilerine yönelik çözümler sunuyor. Bununla birlikte kuvars esaslı kompoze malzemelerin dış mekanlarda kullanımı, ürünün teknik özelliklerine ve üretici onayına bağlı olarak değerlendirilmelidir. Uzun süreli doğrudan güneş ışığı ve çevresel koşullar, bazı kompoze yüzeylerin renk ve yapısal özelliklerini etkileyebileceğinden her kuvars ürününün dış cephe veya açık alan uygulamaları için uygun olduğu varsayılmamalıdır."
       },
       {
         "type": "paragraph",
@@ -821,7 +821,7 @@
       "guide"
     ],
     "categoryLabel": "DOĞAL TAŞ REHBERİ",
-    "image": "Granitler Hakkında Radon Radyasyon.png",
+    "image": "Granitler Hakkında Radon Radyasyon.webp",
     "alt": "Granit tezgâh üzerinde radon ölçüm cihazı",
     "excerpt": "Granit, Radon ve Radyasyon: Doğal Taşlar Hakkında Bilinmesi Gerekenler",
     "blocks": [
@@ -833,7 +833,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Doğal taşlar, yüzyıllardır mimarinin ve yaşam alanlarının önemli bir parçası olmuştur. Dayanıklılığı, kendine özgü mineral yapısı ve estetik görünümüyle öne çıkan granit, günümüzde özellikle mutfak tezgâhlarında, zemin kaplamalarında ve dekoratif uygulamalarda tercih edilen malzemeler arasında yer alıyor. Bununla birlikte doğal taşların yapısında bulunabilen radyoaktif elementler, zaman zaman granit yüzeylerin insan sağlığı üzerindeki etkileri konusunda soru işaretleri oluşturabiliyor. Özellikle granit tezgâhların radyasyon yaydığına ilişkin tartışmalar, doğal taş tercihinde bulunan tüketicilerin doğru ve güvenilir bilgiye ulaşmasını önemli hale getiriyor."
+        "text": "Doğal taşlar, yüzyıllardır mimarinin ve yaşam alanlarının önemli bir parçası olmuştur. Dayanıklılığı, kendine özgü mineral yapısı ve estetik görünümüyle öne çıkan granit, günümüzde özellikle mutfak tezgahlarında, zemin kaplamalarında ve dekoratif uygulamalarda tercih edilen malzemeler arasında yer alıyor. Bununla birlikte doğal taşların yapısında bulunabilen radyoaktif elementler, zaman zaman granit yüzeylerin insan sağlığı üzerindeki etkileri konusunda soru işaretleri oluşturabiliyor. Özellikle granit tezgahların radyasyon yaydığına ilişkin tartışmalar, doğal taş tercihinde bulunan tüketicilerin doğru ve güvenilir bilgiye ulaşmasını önemli hale getiriyor."
       },
       {
         "type": "paragraph",
@@ -873,7 +873,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Binalarda radonun başlıca kaynağı genellikle yapının temelinde bulunan toprak ve kayaçlardır. Radon gazı, zemin ve duvarlardaki çatlaklardan, tesisat geçişlerinden ve diğer açıklıklardan iç mekânlara ulaşabilir. Bununla birlikte bazı yapı malzemeleri de iç ortam radon düzeyine katkıda bulunabilir. Bu katkının miktarı, malzemenin özelliklerine, kullanılan miktara, mekânın büyüklüğüne ve havalandırma koşullarına bağlı olarak değişir."
+        "text": "Binalarda radonun başlıca kaynağı genellikle yapının temelinde bulunan toprak ve kayaçlardır. Radon gazı, zemin ve duvarlardaki çatlaklardan, tesisat geçişlerinden ve diğer açıklıklardan iç mekanlara ulaşabilir. Bununla birlikte bazı yapı malzemeleri de iç ortam radon düzeyine katkıda bulunabilir. Bu katkının miktarı, malzemenin özelliklerine, kullanılan miktara, mekânın büyüklüğüne ve havalandırma koşullarına bağlı olarak değişir."
       },
       {
         "type": "heading",
@@ -883,12 +883,12 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Granit, doğal mineral yapısı nedeniyle düşük düzeylerde iyonlaştırıcı radyasyon yayabilen bir malzemedir. Ancak bu durum, granit tezgâhların günlük kullanımda mutlaka sağlık riski oluşturduğu anlamına gelmez. Bir yüzeyin radyolojik açıdan değerlendirilmesinde içerdiği doğal radyoaktif elementlerin miktarı, yaydığı radyasyonun türü ve kullanıcıların maruz kalabileceği toplam doz dikkate alınmalıdır."
+        "text": "Granit, doğal mineral yapısı nedeniyle düşük düzeylerde iyonlaştırıcı radyasyon yayabilen bir malzemedir. Ancak bu durum, granit tezgahların günlük kullanımda mutlaka sağlık riski oluşturduğu anlamına gelmez. Bir yüzeyin radyolojik açıdan değerlendirilmesinde içerdiği doğal radyoaktif elementlerin miktarı, yaydığı radyasyonun türü ve kullanıcıların maruz kalabileceği toplam doz dikkate alınmalıdır."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Granit mutfak tezgâhlarının iç mekânlardaki radyasyon ve radon düzeylerine katkısı üzerine gerçekleştirilen araştırmalar, yaygın kullanım koşullarında bu katkının çoğunlukla sınırlı olduğunu göstermektedir. Bununla birlikte doğal taşların mineral bileşimleri farklılık gösterebildiğinden tüm granit türleri için tek bir radyasyon değeri belirlemek mümkün değildir."
+        "text": "Granit mutfak tezgahlarının iç mekanlardaki radyasyon ve radon düzeylerine katkısı üzerine gerçekleştirilen araştırmalar, yaygın kullanım koşullarında bu katkının çoğunlukla sınırlı olduğunu göstermektedir. Bununla birlikte doğal taşların mineral bileşimleri farklılık gösterebildiğinden tüm granit türleri için tek bir radyasyon değeri belirlemek mümkün değildir."
       },
       {
         "type": "paragraph",
@@ -918,7 +918,7 @@
       {
         "type": "heading",
         "level": 3,
-        "text": "İç Mekânlarda Radon Seviyesi Neden Önemlidir?"
+        "text": "İç Mekanlarda Radon Seviyesi Neden Önemlidir?"
       },
       {
         "type": "paragraph",
@@ -943,17 +943,17 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Granit mutfak tezgâhları hakkında merak edilen konulardan biri de yüzey üzerinde hazırlanan yiyeceklerin radyasyondan etkilenip etkilenmediğidir. Granitin doğal radyoaktivitesi, tezgâh üzerinde hazırlanan yiyeceklerin radyoaktif hale geldiği anlamına gelmez."
+        "text": "Granit mutfak tezgahları hakkında merak edilen konulardan biri de yüzey üzerinde hazırlanan yiyeceklerin radyasyondan etkilenip etkilenmediğidir. Granitin doğal radyoaktivitesi, tezgâh üzerinde hazırlanan yiyeceklerin radyoaktif hale geldiği anlamına gelmez."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Bir yiyeceğin radyasyona maruz kalması ile radyoaktif maddeyle kirlenmesi birbirinden farklı durumlardır. Granit tezgâhların normal kullanım koşullarında yiyecekleri radyoaktif hale getirmesi beklenmez. Bununla birlikte gıda güvenliği açısından tezgâh yüzeylerinin düzenli temizlenmesi, uygun bakım ürünlerinin kullanılması ve gıdaların hijyenik koşullarda hazırlanması önem taşır."
+        "text": "Bir yiyeceğin radyasyona maruz kalması ile radyoaktif maddeyle kirlenmesi birbirinden farklı durumlardır. Granit tezgahların normal kullanım koşullarında yiyecekleri radyoaktif hale getirmesi beklenmez. Bununla birlikte gıda güvenliği açısından tezgâh yüzeylerinin düzenli temizlenmesi, uygun bakım ürünlerinin kullanılması ve gıdaların hijyenik koşullarda hazırlanması önem taşır."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Granitin sert ve dayanıklı yapısı, mutfaklarda uzun ömürlü kullanım açısından avantaj sağlar. Ancak doğal taş yüzeylerin gözeneklilik özellikleri ve uygulanan koruyucu işlemler farklılık gösterebilir. Bu nedenle granit tezgâhların kullanımında üretici tarafından önerilen bakım ve temizlik yöntemlerine uyulmalıdır."
+        "text": "Granitin sert ve dayanıklı yapısı, mutfaklarda uzun ömürlü kullanım açısından avantaj sağlar. Ancak doğal taş yüzeylerin gözeneklilik özellikleri ve uygulanan koruyucu işlemler farklılık gösterebilir. Bu nedenle granit tezgahların kullanımında üretici tarafından önerilen bakım ve temizlik yöntemlerine uyulmalıdır."
       },
       {
         "type": "heading",
@@ -973,7 +973,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "İç mekânlarda radon maruziyetinin azaltılması açısından ise yapıların uygun şekilde havalandırılması, zeminden kaynaklanan gaz girişlerinin kontrol edilmesi ve gerekli durumlarda radon ölçümlerinin yapılması önem taşır. Ölçümlerde yüksek radon konsantrasyonları belirlenirse, uygun yapı iyileştirmeleri ve radon azaltma yöntemleri değerlendirilmelidir."
+        "text": "İç mekanlarda radon maruziyetinin azaltılması açısından ise yapıların uygun şekilde havalandırılması, zeminden kaynaklanan gaz girişlerinin kontrol edilmesi ve gerekli durumlarda radon ölçümlerinin yapılması önem taşır. Ölçümlerde yüksek radon konsantrasyonları belirlenirse, uygun yapı iyileştirmeleri ve radon azaltma yöntemleri değerlendirilmelidir."
       },
       {
         "type": "heading",
@@ -983,12 +983,12 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Granit, dayanıklılığı, kendine özgü renk ve desenleriyle mimari tasarımlarda uzun yıllardır kullanılan doğal taşlardan biridir. Mutfak tezgâhlarından zemin ve duvar kaplamalarına kadar geniş bir kullanım alanına sahip olan bu malzeme, estetik görünümü ve işlevsel özellikleriyle modern yaşam alanlarında önemli bir yere sahiptir."
+        "text": "Granit, dayanıklılığı, kendine özgü renk ve desenleriyle mimari tasarımlarda uzun yıllardır kullanılan doğal taşlardan biridir. Mutfak tezgahlarından zemin ve duvar kaplamalarına kadar geniş bir kullanım alanına sahip olan bu malzeme, estetik görünümü ve işlevsel özellikleriyle modern yaşam alanlarında önemli bir yere sahiptir."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Granitin doğal radyoaktif elementler içerebilmesi, tek başına kullanımının tehlikeli olduğu anlamına gelmez. Bilimsel değerlendirmelerde önemli olan, taşın özelliklerine ve kullanım koşullarına bağlı olarak ortaya çıkabilecek gerçek radyasyon maruziyetidir. Yaygın kullanım koşullarında granit tezgâhların radyolojik katkısı genellikle sınırlı olmakla birlikte, belirli bir ürün hakkında kesin değerlendirme yapılabilmesi için ölçüm verileri esas alınmalıdır."
+        "text": "Granitin doğal radyoaktif elementler içerebilmesi, tek başına kullanımının tehlikeli olduğu anlamına gelmez. Bilimsel değerlendirmelerde önemli olan, taşın özelliklerine ve kullanım koşullarına bağlı olarak ortaya çıkabilecek gerçek radyasyon maruziyetidir. Yaygın kullanım koşullarında granit tezgahların radyolojik katkısı genellikle sınırlı olmakla birlikte, belirli bir ürün hakkında kesin değerlendirme yapılabilmesi için ölçüm verileri esas alınmalıdır."
       },
       {
         "type": "paragraph",
@@ -1022,7 +1022,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Mimari yapılarda en çok tercih edilen doğal taşlardan biri olan mermer, kendine özgü damar yapısı ve işlenebilirliğiyle geçmişten günümüze önemini korumuştur. Tarihi sütunlardan heykellere, çeşmelerden anıtsal yapılara kadar geniş bir kullanım alanına sahip olan mermer, günümüzde mutfak tezgâhlarında, banyo tasarımlarında, zemin ve duvar kaplamalarında da tercih edilmektedir. Ancak mermerin uzun ömürlü kullanımı için yüzey özelliklerine uygun bakım yöntemlerinin uygulanması gerekir. Özellikle kalsiyum karbonat esaslı yapısı nedeniyle asidik maddelere karşı hassas olan mermer, yanlış temizlik ürünleri kullanıldığında yüzeyinde matlaşma ve aşınma izleri oluşturabilir."
+        "text": "Mimari yapılarda en çok tercih edilen doğal taşlardan biri olan mermer, kendine özgü damar yapısı ve işlenebilirliğiyle geçmişten günümüze önemini korumuştur. Tarihi sütunlardan heykellere, çeşmelerden anıtsal yapılara kadar geniş bir kullanım alanına sahip olan mermer, günümüzde mutfak tezgahlarında, banyo tasarımlarında, zemin ve duvar kaplamalarında da tercih edilmektedir. Ancak mermerin uzun ömürlü kullanımı için yüzey özelliklerine uygun bakım yöntemlerinin uygulanması gerekir. Özellikle kalsiyum karbonat esaslı yapısı nedeniyle asidik maddelere karşı hassas olan mermer, yanlış temizlik ürünleri kullanıldığında yüzeyinde matlaşma ve aşınma izleri oluşturabilir."
       },
       {
         "type": "paragraph",
@@ -1042,7 +1042,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Granit, sert mineral yapısı ve aşınmaya karşı gösterdiği direnç sayesinde özellikle yoğun kullanılan alanlarda öne çıkar. Mutfak tezgâhları, zemin kaplamaları ve merdiven basamakları gibi farklı uygulamalarda tercih edilen granit, uygun bakım koşullarıyla uzun yıllar kullanılabilir. Mermer ve travertene kıyasla genel olarak çizilmelere karşı daha dirençli olsa da granit yüzeyler tamamen çizilmez veya lekelenmez değildir. Günlük temizlikte yumuşak bezler ve uygun temizleyiciler tercih edilmeli, güçlü kimyasalların ve aşındırıcı malzemelerin kullanımından kaçınılmalıdır. Ayrıca taşın gözeneklilik özelliklerine bağlı olarak koruyucu emprenye uygulamaları değerlendirilebilir."
+        "text": "Granit, sert mineral yapısı ve aşınmaya karşı gösterdiği direnç sayesinde özellikle yoğun kullanılan alanlarda öne çıkar. Mutfak tezgahları, zemin kaplamaları ve merdiven basamakları gibi farklı uygulamalarda tercih edilen granit, uygun bakım koşullarıyla uzun yıllar kullanılabilir. Mermer ve travertene kıyasla genel olarak çizilmelere karşı daha dirençli olsa da granit yüzeyler tamamen çizilmez veya lekelenmez değildir. Günlük temizlikte yumuşak bezler ve uygun temizleyiciler tercih edilmeli, güçlü kimyasalların ve aşındırıcı malzemelerin kullanımından kaçınılmalıdır. Ayrıca taşın gözeneklilik özelliklerine bağlı olarak koruyucu emprenye uygulamaları değerlendirilebilir."
       },
       {
         "type": "paragraph",
@@ -1052,12 +1052,12 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Doğal taşların uzun ömürlü kullanımında yalnızca temizlik değil, doğru uygulama ve koruma yöntemleri de önem taşır. Özellikle mutfak, banyo ve dış mekân gibi farklı koşullara sahip alanlarda kullanılacak taşların su emme oranı, sertliği, yüzey işlemi ve çevresel etkenlere karşı dayanıklılığı değerlendirilmelidir. Islak hacimlerde uygun su yalıtımı ve yüzey koruması, dış mekânlarda ise iklim koşullarına uygun taş seçimi ve doğru montaj yöntemleri, malzemenin performansını doğrudan etkiler. Bu nedenle her doğal taşın aynı bakım ürünleriyle temizlenebileceği veya her kullanım alanında aynı performansı göstereceği düşünülmemelidir."
+        "text": "Doğal taşların uzun ömürlü kullanımında yalnızca temizlik değil, doğru uygulama ve koruma yöntemleri de önem taşır. Özellikle mutfak, banyo ve dış mekân gibi farklı koşullara sahip alanlarda kullanılacak taşların su emme oranı, sertliği, yüzey işlemi ve çevresel etkenlere karşı dayanıklılığı değerlendirilmelidir. Islak hacimlerde uygun su yalıtımı ve yüzey koruması, dış mekanlarda ise iklim koşullarına uygun taş seçimi ve doğru montaj yöntemleri, malzemenin performansını doğrudan etkiler. Bu nedenle her doğal taşın aynı bakım ürünleriyle temizlenebileceği veya her kullanım alanında aynı performansı göstereceği düşünülmemelidir."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Gelişen kesim ve işleme teknolojileri sayesinde doğal taşlar, farklı ölçü ve formlarda hazırlanarak mimari projelerin ihtiyaçlarına uygun hale getirilebiliyor. Mutfak tezgâhlarından dekoratif aksesuarlara, geniş zemin uygulamalarından özel tasarım mobilyalara kadar pek çok alanda kullanılan bu yüzeyler, doğru bakım uygulamalarıyla estetik görünümlerini koruyabiliyor. Bekamar, mermer, granit, traverten ve onyx koleksiyonuyla doğal taşların kendine özgü dokularını modern yaşam alanlarına taşıyor. Doğru malzeme seçimi, düzenli bakım ve uygun temizlik yöntemleriyle doğal taşlar, yaşam alanlarına uzun yıllar eşlik eden zamansız bir estetik sunuyor."
+        "text": "Gelişen kesim ve işleme teknolojileri sayesinde doğal taşlar, farklı ölçü ve formlarda hazırlanarak mimari projelerin ihtiyaçlarına uygun hale getirilebiliyor. Mutfak tezgahlarından dekoratif aksesuarlara, geniş zemin uygulamalarından özel tasarım mobilyalara kadar pek çok alanda kullanılan bu yüzeyler, doğru bakım uygulamalarıyla estetik görünümlerini koruyabiliyor. Bekamar, mermer, granit, traverten ve onyx koleksiyonuyla doğal taşların kendine özgü dokularını modern yaşam alanlarına taşıyor. Doğru malzeme seçimi, düzenli bakım ve uygun temizlik yöntemleriyle doğal taşlar, yaşam alanlarına uzun yıllar eşlik eden zamansız bir estetik sunuyor."
       }
     ],
     "sourcePage": 19
@@ -1070,7 +1070,7 @@
       "design"
     ],
     "categoryLabel": "DOĞAL TAŞ REHBERİ · MİMARİ VE TASARIM",
-    "image": "carrarawhite.png",
+    "image": "carrarawhite.webp",
     "alt": "Beyaz mermer yüzeyde doğal gri damarlar",
     "excerpt": "Geçmişten Günümüze Mermerin Mimari Yolculuğu",
     "blocks": [
@@ -1092,7 +1092,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Türkiye, jeolojik yapısı sayesinde zengin doğal taş kaynaklarına sahip ülkelerden biridir. Özellikle Alp-Himalaya orojenik kuşağı içerisinde yer alması, farklı jeolojik dönemlerde oluşmuş mermer yataklarının ortaya çıkmasına katkı sağlamıştır. Afyonkarahisar, Denizli, Muğla, Bilecik, Kütahya, Balıkesir ve İzmir gibi farklı bölgelerde çıkarılan mermerler, kendilerine özgü renkleri ve damar yapılarıyla dikkat çeker. Anadolu'nun doğal taş zenginliği, tarih boyunca farklı medeniyetler tarafından değerlendirilmiş ve bölgedeki mermer ocakları önemli üretim merkezleri haline gelmiştir."
+        "text": "Türkiye, jeolojik yapısı sayesinde zengin doğal taş kaynaklarına sahip ülkelerden biridir. Özellikle Alp-Himalaya orojenik kuşağı içerisinde yer alması, farklı jeolojik dönemlerde oluşmuş mermer yataklarının ortaya çıkmasına katkı sağlamıştır. Afyonkarahisar, Denizli, Muğla, Bilecik, Kütahya, Balıkesir ve İzmir gibi farklı bölgelerde çıkarılan mermerler, kendilerine özgü renkleri ve damar yapılarıyla dikkat çeker. Anadolu'nun doğal taş zenginliği, tarih boyunca farklı medeniyetler tarafından değerlendirilmiş ve bölgedeki mermer ocakları önemli üretim merkezleri hâline gelmiştir."
       },
       {
         "type": "paragraph",
@@ -1117,12 +1117,12 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Modern mimaride mermer, geçmişten gelen estetik değerini çağdaş tasarım anlayışıyla birleştirerek yaşam alanlarında kendine yer bulmaya devam ediyor. Mutfak tezgâhlarından banyo tasarımlarına, zemin ve duvar kaplamalarından merdiven basamaklarına kadar geniş bir kullanım alanına sahip olan mermer, dekoratif mobilyalarda ve küçük ev aksesuarlarında da tercih ediliyor. Oteller, alışveriş merkezleri, havalimanları ve kurumsal yapılar gibi farklı ölçeklerdeki projelerde kullanılan mermer yüzeyler, mekânlara zarif ve güçlü bir görünüm kazandırıyor. Doğal renk geçişleri ve kendine özgü damar yapıları sayesinde her mermer plaka, tasarımlara farklı bir karakter katıyor."
+        "text": "Modern mimaride mermer, geçmişten gelen estetik değerini çağdaş tasarım anlayışıyla birleştirerek yaşam alanlarında kendine yer bulmaya devam ediyor. Mutfak tezgahlarından banyo tasarımlarına, zemin ve duvar kaplamalarından merdiven basamaklarına kadar geniş bir kullanım alanına sahip olan mermer, dekoratif mobilyalarda ve küçük ev aksesuarlarında da tercih ediliyor. Oteller, alışveriş merkezleri, havalimanları ve kurumsal yapılar gibi farklı ölçeklerdeki projelerde kullanılan mermer yüzeyler, mekanlara zarif ve güçlü bir görünüm kazandırıyor. Doğal renk geçişleri ve kendine özgü damar yapıları sayesinde her mermer plaka, tasarımlara farklı bir karakter katıyor."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Mermerin uzun ömürlü kullanımında doğru malzeme seçimi, uygun uygulama yöntemleri ve düzenli bakım büyük önem taşıyor. Mermer, dayanıklı bir doğal taş olmakla birlikte asidik maddelere, çizilmelere ve bazı çevresel etkenlere karşı hassasiyet gösterebilir. Özellikle dış mekân uygulamalarında kullanılacak mermerlerin iklim koşullarına, su emme özelliklerine ve yüzey işlemlerine uygun şekilde seçilmesi gerekir. İç mekânlarda ise kullanım yoğunluğu ve bakım gereksinimleri dikkate alınarak doğru yüzey alternatiflerinin tercih edilmesi, taşın estetik görünümünün korunmasına yardımcı olur."
+        "text": "Mermerin uzun ömürlü kullanımında doğru malzeme seçimi, uygun uygulama yöntemleri ve düzenli bakım büyük önem taşıyor. Mermer, dayanıklı bir doğal taş olmakla birlikte asidik maddelere, çizilmelere ve bazı çevresel etkenlere karşı hassasiyet gösterebilir. Özellikle dış mekân uygulamalarında kullanılacak mermerlerin iklim koşullarına, su emme özelliklerine ve yüzey işlemlerine uygun şekilde seçilmesi gerekir. İç mekanlarda ise kullanım yoğunluğu ve bakım gereksinimleri dikkate alınarak doğru yüzey alternatiflerinin tercih edilmesi, taşın estetik görünümünün korunmasına yardımcı olur."
       },
       {
         "type": "paragraph",
@@ -1140,7 +1140,7 @@
       "design"
     ],
     "categoryLabel": "DOĞAL TAŞ REHBERİ · MİMARİ VE TASARIM",
-    "image": "Honlu Mermer ile Cilalı Mermer.png",
+    "image": "Honlu Mermer ile Cilalı Mermer.webp",
     "alt": "Antik mermer sütunları ve işlenmiş taş mimari detaylar",
     "excerpt": "",
     "blocks": [
@@ -1187,17 +1187,17 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Cilalı mermer, taş yüzeyinin farklı aşındırma ve parlatma aşamalarından geçirilerek yüksek parlaklığa ulaştırılmasıyla elde edilir. Bu işlem sonucunda mermerin doğal renkleri ve damar yapısı daha belirgin hale gelir. Işığı güçlü biçimde yansıtan yüzey, mekânlarda dikkat çekici ve zarif bir görünüm oluşturur."
+        "text": "Cilalı mermer, taş yüzeyinin farklı aşındırma ve parlatma aşamalarından geçirilerek yüksek parlaklığa ulaştırılmasıyla elde edilir. Bu işlem sonucunda mermerin doğal renkleri ve damar yapısı daha belirgin hale gelir. Işığı güçlü biçimde yansıtan yüzey, mekanlarda dikkat çekici ve zarif bir görünüm oluşturur."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Cilalı mermer yüzeyler, özellikle klasik ve modern tasarımlarda tercih edilen seçenekler arasında bulunur. Parlak dokusu sayesinde ışığın mekân içerisinde daha belirgin şekilde yansımasına katkı sağlayabilir. Bu özellik, özellikle doğal veya yapay aydınlatmanın ön plana çıkarıldığı iç mekânlarda etkileyici bir görsel bütünlük oluşturur."
+        "text": "Cilalı mermer yüzeyler, özellikle klasik ve modern tasarımlarda tercih edilen seçenekler arasında bulunur. Parlak dokusu sayesinde ışığın mekân içerisinde daha belirgin şekilde yansımasına katkı sağlayabilir. Bu özellik, özellikle doğal veya yapay aydınlatmanın ön plana çıkarıldığı iç mekanlarda etkileyici bir görsel bütünlük oluşturur."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Bekamar Panda White mermer, beyaz zemin üzerindeki belirgin koyu damarlarıyla cilalı yüzey uygulamalarında dikkat çekici bir görünüm sunabilir. Parlatma işlemi, taşın karakteristik desenlerini ön plana çıkararak mutfak tezgâhlarında, dekoratif duvar kaplamalarında ve özel tasarım mobilyalarda güçlü bir estetik etki oluşturur."
+        "text": "Bekamar Panda White mermer, beyaz zemin üzerindeki belirgin koyu damarlarıyla cilalı yüzey uygulamalarında dikkat çekici bir görünüm sunabilir. Parlatma işlemi, taşın karakteristik desenlerini ön plana çıkararak mutfak tezgahlarında, dekoratif duvar kaplamalarında ve özel tasarım mobilyalarda güçlü bir estetik etki oluşturur."
       },
       {
         "type": "paragraph",
@@ -1262,12 +1262,12 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Mutfak tezgâhları, banyo yüzeyleri, zemin kaplamaları ve dekoratif uygulamalar için seçilecek mermerin yalnızca görünümü değil, kullanım koşullarına uygunluğu da önem taşır. Her doğal taşın kendine özgü mineral yapısı ve fiziksel özellikleri bulunduğundan yüzey işleminin bu özelliklerle birlikte değerlendirilmesi gerekir."
+        "text": "Mutfak tezgahları, banyo yüzeyleri, zemin kaplamaları ve dekoratif uygulamalar için seçilecek mermerin yalnızca görünümü değil, kullanım koşullarına uygunluğu da önem taşır. Her doğal taşın kendine özgü mineral yapısı ve fiziksel özellikleri bulunduğundan yüzey işleminin bu özelliklerle birlikte değerlendirilmesi gerekir."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Bekamar, farklı renk ve damar yapılarına sahip mermer koleksiyonuyla klasik ve modern tasarımlara yönelik çeşitli yüzey seçenekleri sunuyor. Honlanmış mermerin sakin ve mat dokusundan cilalı mermerin dikkat çekici parlaklığına kadar farklı uygulamalar, doğal taşın estetik potansiyelini yaşam alanlarına taşıyor. Doğru yüzey seçimiyle mermer, mekânların karakterini tamamlayan ve yıllar boyunca değerini koruyan zamansız bir tasarım unsuruna dönüşüyor."
+        "text": "Bekamar, farklı renk ve damar yapılarına sahip mermer koleksiyonuyla klasik ve modern tasarımlara yönelik çeşitli yüzey seçenekleri sunuyor. Honlanmış mermerin sakin ve mat dokusundan cilalı mermerin dikkat çekici parlaklığına kadar farklı uygulamalar, doğal taşın estetik potansiyelini yaşam alanlarına taşıyor. Doğru yüzey seçimiyle mermer, mekanların karakterini tamamlayan ve yıllar boyunca değerini koruyan zamansız bir tasarım unsuruna dönüşüyor."
       }
     ],
     "sourcePage": 21
@@ -1280,7 +1280,7 @@
       "design"
     ],
     "categoryLabel": "DOĞAL TAŞ REHBERİ · MİMARİ VE TASARIM",
-    "image": "Granitin Zamansız Şıklığı.png",
+    "image": "Granitin Zamansız Şıklığı.webp",
     "alt": "Kırmızı kahverengi granit tezgâhı ve doğal ışık alan modern mutfak",
     "excerpt": "Minimalist Tasarımlarda Granitin Etkisi",
     "blocks": [
@@ -1292,7 +1292,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Doğal taşlar, kendilerine özgü renkleri, dokuları ve dayanıklı yapılarıyla mimari tasarımların önemli bir parçası olmaya devam ediyor. Özellikle granit, güçlü mineral yapısı ve estetik görünümü sayesinde mutfaklardan banyolara, yaşam alanlarından ofislere kadar farklı mekânlarda tercih edilen doğal taşlar arasında yer alıyor. Açık ve koyu renk seçenekleriyle farklı dekorasyon stillerine uyum sağlayan granit yüzeyler, sade tasarımlara derinlik kazandırırken dikkat çekici desenleriyle mekânların karakterini ön plana çıkarıyor. Doğru malzeme seçimi ve uygun bakım koşullarıyla uzun yıllar kullanılabilen granit, modern mimaride estetik ve işlevselliği bir araya getiriyor."
+        "text": "Doğal taşlar, kendilerine özgü renkleri, dokuları ve dayanıklı yapılarıyla mimari tasarımların önemli bir parçası olmaya devam ediyor. Özellikle granit, güçlü mineral yapısı ve estetik görünümü sayesinde mutfaklardan banyolara, yaşam alanlarından ofislere kadar farklı mekanlarda tercih edilen doğal taşlar arasında yer alıyor. Açık ve koyu renk seçenekleriyle farklı dekorasyon stillerine uyum sağlayan granit yüzeyler, sade tasarımlara derinlik kazandırırken dikkat çekici desenleriyle mekanların karakterini ön plana çıkarıyor. Doğru malzeme seçimi ve uygun bakım koşullarıyla uzun yıllar kullanılabilen granit, modern mimaride estetik ve işlevselliği bir araya getiriyor."
       },
       {
         "type": "paragraph",
@@ -1302,7 +1302,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Son yıllarda iç mimari ve dekorasyon dünyasında öne çıkan minimalizm, gereksiz detaylardan uzak, sade ve işlevsel yaşam alanları oluşturmayı amaçlayan bir tasarım anlayışıdır. Modern sanat ve mimaride özellikle 20. yüzyılda belirginleşen bu yaklaşım, günümüzde ev dekorasyonundan mobilya tasarımına kadar geniş bir alanda etkisini sürdürüyor. Minimalist mekânlarda kullanılan her malzemenin renk, doku ve biçim açısından bütünlük oluşturması önem taşıyor. Bu noktada doğal taşlar, kendilerine özgü yüzey özellikleriyle sade tasarımlara güçlü bir estetik değer katıyor."
+        "text": "Son yıllarda iç mimari ve dekorasyon dünyasında öne çıkan minimalizm, gereksiz detaylardan uzak, sade ve işlevsel yaşam alanları oluşturmayı amaçlayan bir tasarım anlayışıdır. Modern sanat ve mimaride özellikle 20. yüzyılda belirginleşen bu yaklaşım, günümüzde ev dekorasyonundan mobilya tasarımına kadar geniş bir alanda etkisini sürdürüyor. Minimalist mekanlarda kullanılan her malzemenin renk, doku ve biçim açısından bütünlük oluşturması önem taşıyor. Bu noktada doğal taşlar, kendilerine özgü yüzey özellikleriyle sade tasarımlara güçlü bir estetik değer katıyor."
       },
       {
         "type": "paragraph",
@@ -1312,7 +1312,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Bekamar Blue Pearl, koyu zemin üzerinde dikkat çeken mineral dokusuyla minimalist yaşam alanlarında değerlendirilebilecek doğal taş seçeneklerinden biridir. Lacivert ve koyu gri tonlarının bir araya geldiği yüzey görünümü, özellikle modern mutfak tezgâhlarında, dekoratif duvar uygulamalarında ve ofis tasarımlarında güçlü bir etki oluşturabilir. Açık renkli dolaplarla birlikte kullanıldığında belirgin bir kontrast yaratırken koyu tonlu mobilyalarla tamamlandığında daha bütüncül ve sofistike bir atmosfer sunar. Blue Pearl, sade tasarımlarda doğal taşın karakterini ön plana çıkarmak isteyenler için dikkat çekici bir alternatif oluşturuyor."
+        "text": "Bekamar Blue Pearl, koyu zemin üzerinde dikkat çeken mineral dokusuyla minimalist yaşam alanlarında değerlendirilebilecek doğal taş seçeneklerinden biridir. Lacivert ve koyu gri tonlarının bir araya geldiği yüzey görünümü, özellikle modern mutfak tezgahlarında, dekoratif duvar uygulamalarında ve ofis tasarımlarında güçlü bir etki oluşturabilir. Açık renkli dolaplarla birlikte kullanıldığında belirgin bir kontrast yaratırken koyu tonlu mobilyalarla tamamlandığında daha bütüncül ve sofistike bir atmosfer sunar. Blue Pearl, sade tasarımlarda doğal taşın karakterini ön plana çıkarmak isteyenler için dikkat çekici bir alternatif oluşturuyor."
       },
       {
         "type": "heading",
@@ -1322,12 +1322,12 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "İç mimaride siyah, güçlü ve zamansız bir renk olarak farklı tasarım anlayışlarında kendine yer buluyor. Özellikle geniş ve iyi aydınlatılmış mekânlarda kullanılan koyu yüzeyler, açık renkli malzemelerle dengelendiğinde etkileyici bir görsel bütünlük oluşturabiliyor. Siyahın derinliği, doğal taşların kendine özgü damar ve mineral desenleriyle birleştiğinde dekorasyona hareket ve özgünlük kazandırıyor."
+        "text": "İç mimaride siyah, güçlü ve zamansız bir renk olarak farklı tasarım anlayışlarında kendine yer buluyor. Özellikle geniş ve iyi aydınlatılmış mekanlarda kullanılan koyu yüzeyler, açık renkli malzemelerle dengelendiğinde etkileyici bir görsel bütünlük oluşturabiliyor. Siyahın derinliği, doğal taşların kendine özgü damar ve mineral desenleriyle birleştiğinde dekorasyona hareket ve özgünlük kazandırıyor."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Bekamar Belvedere, koyu zemin üzerinde belirginleşen açık renkli damar geçişleriyle dikkat çeken doğal taş seçeneklerinden biridir. Yüzeyindeki kontrastlı desenler, sade dekorasyonlarda güçlü bir odak noktası oluştururken modern ve klasik tasarımlarla da uyum sağlayabiliyor. Özellikle mutfak adalarında, geniş tezgâh uygulamalarında ve dekoratif duvar panellerinde kullanıldığında taşın karakteristik görünümü daha belirgin hale geliyor. Ahşap, metal ve cam gibi farklı malzemelerle bir araya getirilen Belvedere yüzeyler, mekânlarda estetik açıdan dengeli ve dikkat çekici bir atmosfer oluşturabiliyor."
+        "text": "Bekamar Belvedere, koyu zemin üzerinde belirginleşen açık renkli damar geçişleriyle dikkat çeken doğal taş seçeneklerinden biridir. Yüzeyindeki kontrastlı desenler, sade dekorasyonlarda güçlü bir odak noktası oluştururken modern ve klasik tasarımlarla da uyum sağlayabiliyor. Özellikle mutfak adalarında, geniş tezgâh uygulamalarında ve dekoratif duvar panellerinde kullanıldığında taşın karakteristik görünümü daha belirgin hale geliyor. Ahşap, metal ve cam gibi farklı malzemelerle bir araya getirilen Belvedere yüzeyler, mekanlarda estetik açıdan dengeli ve dikkat çekici bir atmosfer oluşturabiliyor."
       },
       {
         "type": "paragraph",
@@ -1347,12 +1347,12 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Bekamar Star Galaxy, koyu zemin üzerinde dağılan ışıltılı mineral görünümleriyle dikkat çeken doğal taş seçenekleri arasında yer alıyor. Siyah yüzey üzerindeki parlak noktalar, yıldızlarla dolu bir gece gökyüzünü anımsatarak mekânlara hareketli ve etkileyici bir görünüm kazandırıyor. Özellikle ışığın yüzeye farklı açılardan ulaştığı ortamlarda taşın mineral dokusu daha belirgin hale geliyor. Bu özellik, Star Galaxy'yi sade tasarımlara dikkat çekici bir detay eklemek isteyenler için güçlü bir alternatif haline getiriyor."
+        "text": "Bekamar Star Galaxy, koyu zemin üzerinde dağılan ışıltılı mineral görünümleriyle dikkat çeken doğal taş seçenekleri arasında yer alıyor. Siyah yüzey üzerindeki parlak noktalar, yıldızlarla dolu bir gece gökyüzünü anımsatarak mekanlara hareketli ve etkileyici bir görünüm kazandırıyor. Özellikle ışığın yüzeye farklı açılardan ulaştığı ortamlarda taşın mineral dokusu daha belirgin hale geliyor. Bu özellik, Star Galaxy'yi sade tasarımlara dikkat çekici bir detay eklemek isteyenler için güçlü bir alternatif hâline getiriyor."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Mutfak tezgâhlarında, banyo yüzeylerinde ve dekoratif uygulamalarda değerlendirilebilen Star Galaxy, özellikle modern aydınlatma sistemleriyle birlikte kullanıldığında etkileyici bir tasarım bütünlüğü oluşturabiliyor. Açık renkli dolaplar ve sade duvar yüzeyleriyle bir araya getirildiğinde taşın koyu zemini ve ışıltılı dokusu ön plana çıkarken metalik detaylarla tamamlandığında daha çağdaş bir görünüm elde edilebiliyor. Böylece Star Galaxy, yalnızca bir yüzey malzemesi değil, aynı zamanda mekânın genel atmosferini şekillendiren dekoratif bir unsur haline geliyor."
+        "text": "Mutfak tezgahlarında, banyo yüzeylerinde ve dekoratif uygulamalarda değerlendirilebilen Star Galaxy, özellikle modern aydınlatma sistemleriyle birlikte kullanıldığında etkileyici bir tasarım bütünlüğü oluşturabiliyor. Açık renkli dolaplar ve sade duvar yüzeyleriyle bir araya getirildiğinde taşın koyu zemini ve ışıltılı dokusu ön plana çıkarken metalik detaylarla tamamlandığında daha çağdaş bir görünüm elde edilebiliyor. Böylece Star Galaxy, yalnızca bir yüzey malzemesi değil, aynı zamanda mekânın genel atmosferini şekillendiren dekoratif bir unsur hâline geliyor."
       },
       {
         "type": "heading",
@@ -1362,7 +1362,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Doğal taşlar arasında sertliği ve aşınmaya karşı direnciyle öne çıkan granit, özellikle yoğun kullanılan yaşam alanlarında tercih edilen malzemelerden biridir. Uygun şekilde seçilen ve uygulanan granit yüzeyler, mutfak tezgâhlarından zemin kaplamalarına kadar farklı kullanım alanlarında uzun ömürlü performans sunabilir. Bununla birlikte granitin dayanıklı olması, tamamen çizilmez, kırılmaz veya lekelenmez olduğu anlamına gelmez. Sert darbeler, yanlış temizlik ürünleri ve uygun olmayan kullanım koşulları, doğal taş yüzeylerde hasara neden olabilir."
+        "text": "Doğal taşlar arasında sertliği ve aşınmaya karşı direnciyle öne çıkan granit, özellikle yoğun kullanılan yaşam alanlarında tercih edilen malzemelerden biridir. Uygun şekilde seçilen ve uygulanan granit yüzeyler, mutfak tezgahlarından zemin kaplamalarına kadar farklı kullanım alanlarında uzun ömürlü performans sunabilir. Bununla birlikte granitin dayanıklı olması, tamamen çizilmez, kırılmaz veya lekelenmez olduğu anlamına gelmez. Sert darbeler, yanlış temizlik ürünleri ve uygun olmayan kullanım koşulları, doğal taş yüzeylerde hasara neden olabilir."
       },
       {
         "type": "paragraph",
@@ -1377,12 +1377,12 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Modern dekorasyon anlayışında kullanılan malzemeler, mekânın yalnızca görünümünü değil, aynı zamanda kullanım deneyimini de etkiliyor. Blue Pearl'ün sade ve güçlü duruşu, Belvedere'nin karakteristik damar yapısı ve Star Galaxy'nin ışıltılı mineral dokusu, farklı tasarım beklentilerine yönelik seçenekler sunuyor. Minimalist mutfaklardan dikkat çekici banyo tasarımlarına, modern ofislerden dekoratif yaşam alanlarına kadar granit yüzeyler, doğal dokularıyla mekânlara özgün bir kimlik kazandırıyor."
+        "text": "Modern dekorasyon anlayışında kullanılan malzemeler, mekânın yalnızca görünümünü değil, aynı zamanda kullanım deneyimini de etkiliyor. Blue Pearl'ün sade ve güçlü duruşu, Belvedere'nin karakteristik damar yapısı ve Star Galaxy'nin ışıltılı mineral dokusu, farklı tasarım beklentilerine yönelik seçenekler sunuyor. Minimalist mutfaklardan dikkat çekici banyo tasarımlarına, modern ofislerden dekoratif yaşam alanlarına kadar granit yüzeyler, doğal dokularıyla mekanlara özgün bir kimlik kazandırıyor."
       },
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Bekamar, farklı renk, desen ve yüzey özelliklerine sahip doğal taş koleksiyonuyla estetik ve işlevselliği bir araya getiren mimari çözümler sunuyor. Granitin dayanıklı yapısını modern tasarım anlayışıyla buluşturan Blue Pearl, Belvedere ve Star Galaxy gibi seçenekler, yaşam alanlarında farklı atmosferler oluşturulmasına olanak tanıyor. Doğru granit seçimiyle sade tasarımlar güçlü bir karakter kazanırken doğal taşın zamansız estetiği mekânların ayrılmaz bir parçası haline geliyor."
+        "text": "Bekamar, farklı renk, desen ve yüzey özelliklerine sahip doğal taş koleksiyonuyla estetik ve işlevselliği bir araya getiren mimari çözümler sunuyor. Granitin dayanıklı yapısını modern tasarım anlayışıyla buluşturan Blue Pearl, Belvedere ve Star Galaxy gibi seçenekler, yaşam alanlarında farklı atmosferler oluşturulmasına olanak tanıyor. Doğru granit seçimiyle sade tasarımlar güçlü bir karakter kazanırken doğal taşın zamansız estetiği mekanların ayrılmaz bir parçası hâline geliyor."
       }
     ],
     "sourcePage": 23

@@ -1,9 +1,9 @@
 {
-  "assets/images/Akdeniz Esintili Alaçatı Terası.png": {
-    "source": "assets/images/Akdeniz Esintili Alaçatı Terası.png",
+  "assets/images/Akdeniz Esintili Alaçatı Terası.webp": {
+    "source": "assets/images/Akdeniz Esintili Alaçatı Terası.webp",
     "width": 1650,
     "height": 953,
-    "sourceBytes": 3094308,
+    "sourceBytes": 478974,
     "webp": [
       {
         "path": "assets/optimized/site/akdeniz-esintili-alacati-terasi-800.webp",
@@ -33,11 +33,11 @@
       }
     ]
   },
-  "assets/images/avakadourun.png": {
-    "source": "assets/images/avakadourun.png",
+  "assets/images/avakadourun.webp": {
+    "source": "assets/images/avakadourun.webp",
     "width": 1536,
     "height": 1024,
-    "sourceBytes": 3644220,
+    "sourceBytes": 564234,
     "webp": [
       {
         "path": "assets/optimized/site/avakadourun-800.webp",
@@ -67,11 +67,11 @@
       }
     ]
   },
-  "assets/images/avakadouygulama.png": {
-    "source": "assets/images/avakadouygulama.png",
+  "assets/images/avakadouygulama.webp": {
+    "source": "assets/images/avakadouygulama.webp",
     "width": 1024,
     "height": 1536,
-    "sourceBytes": 2642002,
+    "sourceBytes": 381418,
     "webp": [
       {
         "path": "assets/optimized/site/avakadouygulama-800.webp",
@@ -101,11 +101,11 @@
       }
     ]
   },
-  "assets/images/Aydınlık Oniks Duvarlı Lüks Salon.png": {
-    "source": "assets/images/Aydınlık Oniks Duvarlı Lüks Salon.png",
+  "assets/images/Aydınlık Oniks Duvarlı Lüks Salon.webp": {
+    "source": "assets/images/Aydınlık Oniks Duvarlı Lüks Salon.webp",
     "width": 1672,
     "height": 941,
-    "sourceBytes": 2552879,
+    "sourceBytes": 382096,
     "webp": [
       {
         "path": "assets/optimized/site/aydinlik-oniks-duvarli-luks-salon-800.webp",
@@ -157,11 +157,11 @@
       }
     ]
   },
-  "assets/images/banyo.png": {
-    "source": "assets/images/banyo.png",
+  "assets/images/banyo.webp": {
+    "source": "assets/images/banyo.webp",
     "width": 1312,
     "height": 1199,
-    "sourceBytes": 2962530,
+    "sourceBytes": 478376,
     "webp": [
       {
         "path": "assets/optimized/site/banyo-800.webp",
@@ -315,11 +315,11 @@
       }
     ]
   },
-  "assets/images/carrarawhite.png": {
-    "source": "assets/images/carrarawhite.png",
+  "assets/images/carrarawhite.webp": {
+    "source": "assets/images/carrarawhite.webp",
     "width": 1536,
     "height": 1024,
-    "sourceBytes": 2335101,
+    "sourceBytes": 199230,
     "webp": [
       {
         "path": "assets/optimized/site/carrarawhite-800.webp",
@@ -349,11 +349,11 @@
       }
     ]
   },
-  "assets/images/carrarawhiteuygulama.png": {
-    "source": "assets/images/carrarawhiteuygulama.png",
+  "assets/images/carrarawhiteuygulama.webp": {
+    "source": "assets/images/carrarawhiteuygulama.webp",
     "width": 1024,
     "height": 1536,
-    "sourceBytes": 2584405,
+    "sourceBytes": 315068,
     "webp": [
       {
         "path": "assets/optimized/site/carrarawhiteuygulama-800.webp",
@@ -383,11 +383,11 @@
       }
     ]
   },
-  "assets/images/dişmekan.png": {
-    "source": "assets/images/dişmekan.png",
+  "assets/images/dişmekan.webp": {
+    "source": "assets/images/dişmekan.webp",
     "width": 1536,
     "height": 1024,
-    "sourceBytes": 3048229,
+    "sourceBytes": 456098,
     "webp": [
       {
         "path": "assets/optimized/site/dismekan-800.webp",
@@ -439,11 +439,11 @@
       }
     ]
   },
-  "assets/images/dogaltaslar.png": {
-    "source": "assets/images/dogaltaslar.png",
+  "assets/images/dogaltaslar.webp": {
+    "source": "assets/images/dogaltaslar.webp",
     "width": 1366,
     "height": 1152,
-    "sourceBytes": 3149202,
+    "sourceBytes": 473280,
     "webp": [
       {
         "path": "assets/optimized/site/dogaltaslar-800.webp",
@@ -473,11 +473,11 @@
       }
     ]
   },
-  "assets/images/Dünya Harikaları Üçlü Kolajı.png": {
-    "source": "assets/images/Dünya Harikaları Üçlü Kolajı.png",
+  "assets/images/Dünya Harikaları Üçlü Kolajı.webp": {
+    "source": "assets/images/Dünya Harikaları Üçlü Kolajı.webp",
     "width": 1650,
     "height": 953,
-    "sourceBytes": 3053855,
+    "sourceBytes": 459910,
     "webp": [
       {
         "path": "assets/optimized/site/dunya-harikalari-uclu-kolaji-800.webp",
@@ -507,11 +507,11 @@
       }
     ]
   },
-  "assets/images/elazıg_visne.png": {
-    "source": "assets/images/elazıg_visne.png",
+  "assets/images/elazıg_visne.webp": {
+    "source": "assets/images/elazıg_visne.webp",
     "width": 1536,
     "height": 1024,
-    "sourceBytes": 3760736,
+    "sourceBytes": 623968,
     "webp": [
       {
         "path": "assets/optimized/site/elazig-visne-800.webp",
@@ -541,11 +541,11 @@
       }
     ]
   },
-  "assets/images/elazıgvisne_uygulama.png": {
-    "source": "assets/images/elazıgvisne_uygulama.png",
+  "assets/images/elazıgvisne_uygulama.webp": {
+    "source": "assets/images/elazıgvisne_uygulama.webp",
     "width": 1024,
     "height": 1536,
-    "sourceBytes": 2706699,
+    "sourceBytes": 403996,
     "webp": [
       {
         "path": "assets/optimized/site/elazigvisne-uygulama-800.webp",
@@ -643,11 +643,11 @@
       }
     ]
   },
-  "assets/images/Granitin Zamansız Mimarisi.png": {
-    "source": "assets/images/Granitin Zamansız Mimarisi.png",
+  "assets/images/Granitin Zamansız Mimarisi.webp": {
+    "source": "assets/images/Granitin Zamansız Mimarisi.webp",
     "width": 1650,
     "height": 953,
-    "sourceBytes": 2519850,
+    "sourceBytes": 330792,
     "webp": [
       {
         "path": "assets/optimized/site/granitin-zamansiz-mimarisi-800.webp",
@@ -677,11 +677,11 @@
       }
     ]
   },
-  "assets/images/Granitin Zamansız Şıklığı.png": {
-    "source": "assets/images/Granitin Zamansız Şıklığı.png",
+  "assets/images/Granitin Zamansız Şıklığı.webp": {
+    "source": "assets/images/Granitin Zamansız Şıklığı.webp",
     "width": 1672,
     "height": 941,
-    "sourceBytes": 2726963,
+    "sourceBytes": 373230,
     "webp": [
       {
         "path": "assets/optimized/site/granitin-zamansiz-sikligi-800.webp",
@@ -711,11 +711,11 @@
       }
     ]
   },
-  "assets/images/Granitler Hakkında Radon Radyasyon.png": {
-    "source": "assets/images/Granitler Hakkında Radon Radyasyon.png",
+  "assets/images/Granitler Hakkında Radon Radyasyon.webp": {
+    "source": "assets/images/Granitler Hakkında Radon Radyasyon.webp",
     "width": 1650,
     "height": 953,
-    "sourceBytes": 2464549,
+    "sourceBytes": 319254,
     "webp": [
       {
         "path": "assets/optimized/site/granitler-hakkinda-radon-radyasyon-800.webp",
@@ -745,11 +745,11 @@
       }
     ]
   },
-  "assets/images/Güneşli Traverten Teras Köşesi.png": {
-    "source": "assets/images/Güneşli Traverten Teras Köşesi.png",
+  "assets/images/Güneşli Traverten Teras Köşesi.webp": {
+    "source": "assets/images/Güneşli Traverten Teras Köşesi.webp",
     "width": 1650,
     "height": 953,
-    "sourceBytes": 3315792,
+    "sourceBytes": 508008,
     "webp": [
       {
         "path": "assets/optimized/site/gunesli-traverten-teras-kosesi-800.webp",
@@ -779,11 +779,11 @@
       }
     ]
   },
-  "assets/images/Honlu Mermer ile Cilalı Mermer.png": {
-    "source": "assets/images/Honlu Mermer ile Cilalı Mermer.png",
+  "assets/images/Honlu Mermer ile Cilalı Mermer.webp": {
+    "source": "assets/images/Honlu Mermer ile Cilalı Mermer.webp",
     "width": 1650,
     "height": 953,
-    "sourceBytes": 3528386,
+    "sourceBytes": 531752,
     "webp": [
       {
         "path": "assets/optimized/site/honlu-mermer-ile-cilali-mermer-800.webp",
@@ -835,11 +835,11 @@
       }
     ]
   },
-  "assets/images/içmekan.png": {
-    "source": "assets/images/içmekan.png",
+  "assets/images/içmekan.webp": {
+    "source": "assets/images/içmekan.webp",
     "width": 1536,
     "height": 1024,
-    "sourceBytes": 2791111,
+    "sourceBytes": 416552,
     "webp": [
       {
         "path": "assets/optimized/site/icmekan-800.webp",
@@ -869,11 +869,11 @@
       }
     ]
   },
-  "assets/images/kuvarsurunler.png": {
-    "source": "assets/images/kuvarsurunler.png",
+  "assets/images/kuvarsurunler.webp": {
+    "source": "assets/images/kuvarsurunler.webp",
     "width": 1366,
     "height": 1151,
-    "sourceBytes": 2769671,
+    "sourceBytes": 363796,
     "webp": [
       {
         "path": "assets/optimized/site/kuvarsurunler-800.webp",
@@ -903,11 +903,11 @@
       }
     ]
   },
-  "assets/images/Lüks Mermer Banyoda Altın Detaylar.png": {
-    "source": "assets/images/Lüks Mermer Banyoda Altın Detaylar.png",
+  "assets/images/Lüks Mermer Banyoda Altın Detaylar.webp": {
+    "source": "assets/images/Lüks Mermer Banyoda Altın Detaylar.webp",
     "width": 1648,
     "height": 954,
-    "sourceBytes": 2287910,
+    "sourceBytes": 233590,
     "webp": [
       {
         "path": "assets/optimized/site/luks-mermer-banyoda-altin-detaylar-800.webp",
@@ -937,11 +937,11 @@
       }
     ]
   },
-  "assets/images/Mermer Masalı Lüks Yönetici Ofisi.png": {
-    "source": "assets/images/Mermer Masalı Lüks Yönetici Ofisi.png",
+  "assets/images/Mermer Masalı Lüks Yönetici Ofisi.webp": {
+    "source": "assets/images/Mermer Masalı Lüks Yönetici Ofisi.webp",
     "width": 1650,
     "height": 953,
-    "sourceBytes": 2275857,
+    "sourceBytes": 293238,
     "webp": [
       {
         "path": "assets/optimized/site/mermer-masali-luks-yonetici-ofisi-800.webp",
@@ -971,45 +971,11 @@
       }
     ]
   },
-  "assets/images/Mermer Tezgâhta Modern Mutfak Natürmortu.png": {
-    "source": "assets/images/Mermer Tezgâhta Modern Mutfak Natürmortu.png",
-    "width": 1650,
-    "height": 953,
-    "sourceBytes": 2807387,
-    "webp": [
-      {
-        "path": "assets/optimized/site/mermer-tezgahta-modern-mutfak-naturmortu-800.webp",
-        "width": 800,
-        "height": 462,
-        "bytes": 83912
-      },
-      {
-        "path": "assets/optimized/site/mermer-tezgahta-modern-mutfak-naturmortu-1600.webp",
-        "width": 1600,
-        "height": 924,
-        "bytes": 240980
-      }
-    ],
-    "avif": [
-      {
-        "path": "assets/optimized/site/mermer-tezgahta-modern-mutfak-naturmortu-800.avif",
-        "width": 800,
-        "height": 462,
-        "bytes": 30376
-      },
-      {
-        "path": "assets/optimized/site/mermer-tezgahta-modern-mutfak-naturmortu-1600.avif",
-        "width": 1600,
-        "height": 924,
-        "bytes": 86548
-      }
-    ]
-  },
-  "assets/images/Modern Mutfakta Sıcak Şıklık.png": {
-    "source": "assets/images/Modern Mutfakta Sıcak Şıklık.png",
+  "assets/images/Modern Mutfakta Sıcak Şıklık.webp": {
+    "source": "assets/images/Modern Mutfakta Sıcak Şıklık.webp",
     "width": 1254,
     "height": 1254,
-    "sourceBytes": 3231486,
+    "sourceBytes": 441406,
     "webp": [
       {
         "path": "assets/optimized/site/modern-mutfakta-sicak-siklik-800.webp",
@@ -1039,11 +1005,11 @@
       }
     ]
   },
-  "assets/images/mutfak.png": {
-    "source": "assets/images/mutfak.png",
+  "assets/images/mutfak.webp": {
+    "source": "assets/images/mutfak.webp",
     "width": 1536,
     "height": 1024,
-    "sourceBytes": 2887918,
+    "sourceBytes": 453168,
     "webp": [
       {
         "path": "assets/optimized/site/mutfak-800.webp",
@@ -1073,11 +1039,11 @@
       }
     ]
   },
-  "assets/images/onyx_uygulama.png": {
-    "source": "assets/images/onyx_uygulama.png",
+  "assets/images/onyx_uygulama.webp": {
+    "source": "assets/images/onyx_uygulama.webp",
     "width": 1382,
     "height": 1138,
-    "sourceBytes": 2745557,
+    "sourceBytes": 417368,
     "webp": [
       {
         "path": "assets/optimized/site/onyx-uygulama-800.webp",
@@ -1107,11 +1073,11 @@
       }
     ]
   },
-  "assets/images/ozelurunler.png": {
-    "source": "assets/images/ozelurunler.png",
+  "assets/images/ozelurunler.webp": {
+    "source": "assets/images/ozelurunler.webp",
     "width": 1366,
     "height": 1151,
-    "sourceBytes": 4139671,
+    "sourceBytes": 643896,
     "webp": [
       {
         "path": "assets/optimized/site/ozelurunler-800.webp",
@@ -1175,11 +1141,11 @@
       }
     ]
   },
-  "assets/images/pandawhite.png": {
-    "source": "assets/images/pandawhite.png",
+  "assets/images/pandawhite.webp": {
+    "source": "assets/images/pandawhite.webp",
     "width": 1536,
     "height": 1024,
-    "sourceBytes": 3676615,
+    "sourceBytes": 500768,
     "webp": [
       {
         "path": "assets/optimized/site/pandawhite-800.webp",
@@ -1209,11 +1175,11 @@
       }
     ]
   },
-  "assets/images/pandawhite_uygulama.png": {
-    "source": "assets/images/pandawhite_uygulama.png",
+  "assets/images/pandawhite_uygulama.webp": {
+    "source": "assets/images/pandawhite_uygulama.webp",
     "width": 1316,
     "height": 1195,
-    "sourceBytes": 2879058,
+    "sourceBytes": 421780,
     "webp": [
       {
         "path": "assets/optimized/site/pandawhite-uygulama-800.webp",
@@ -1243,11 +1209,11 @@
       }
     ]
   },
-  "assets/images/porselenurunler.png": {
-    "source": "assets/images/porselenurunler.png",
+  "assets/images/porselenurunler.webp": {
+    "source": "assets/images/porselenurunler.webp",
     "width": 1366,
     "height": 1151,
-    "sourceBytes": 3207953,
+    "sourceBytes": 479466,
     "webp": [
       {
         "path": "assets/optimized/site/porselenurunler-800.webp",
@@ -1277,11 +1243,11 @@
       }
     ]
   },
-  "assets/images/sirketimizimage-clean.png": {
-    "source": "assets/images/sirketimizimage-clean.png",
+  "assets/images/sirketimizimage-clean.webp": {
+    "source": "assets/images/sirketimizimage-clean.webp",
     "width": 954,
     "height": 1649,
-    "sourceBytes": 2498773,
+    "sourceBytes": 334060,
     "webp": [
       {
         "path": "assets/optimized/site/sirketimizimage-clean-800.webp",
@@ -1311,11 +1277,11 @@
       }
     ]
   },
-  "assets/images/sirketimizimage.png": {
-    "source": "assets/images/sirketimizimage.png",
+  "assets/images/sirketimizimage.webp": {
+    "source": "assets/images/sirketimizimage.webp",
     "width": 954,
     "height": 1648,
-    "sourceBytes": 2564187,
+    "sourceBytes": 359978,
     "webp": [
       {
         "path": "assets/optimized/site/sirketimizimage-800.webp",
@@ -1345,11 +1311,11 @@
       }
     ]
   },
-  "assets/images/Siyah Beyaz Mermerin Zarif Dansı.png": {
-    "source": "assets/images/Siyah Beyaz Mermerin Zarif Dansı.png",
+  "assets/images/Siyah Beyaz Mermerin Zarif Dansı.webp": {
+    "source": "assets/images/Siyah Beyaz Mermerin Zarif Dansı.webp",
     "width": 1650,
     "height": 953,
-    "sourceBytes": 1943345,
+    "sourceBytes": 168974,
     "webp": [
       {
         "path": "assets/optimized/site/siyah-beyaz-mermerin-zarif-dansi-800.webp",
@@ -1469,11 +1435,11 @@
       }
     ]
   },
-  "assets/images/Traverten Duvarlı Modern Salon.png": {
-    "source": "assets/images/Traverten Duvarlı Modern Salon.png",
+  "assets/images/Traverten Duvarlı Modern Salon.webp": {
+    "source": "assets/images/Traverten Duvarlı Modern Salon.webp",
     "width": 1650,
     "height": 953,
-    "sourceBytes": 2774370,
+    "sourceBytes": 416666,
     "webp": [
       {
         "path": "assets/optimized/site/traverten-duvarli-modern-salon-800.webp",
@@ -1503,11 +1469,11 @@
       }
     ]
   },
-  "assets/images/şubemerkez1.png": {
-    "source": "assets/images/şubemerkez1.png",
+  "assets/images/şubemerkez1.webp": {
+    "source": "assets/images/şubemerkez1.webp",
     "width": 1586,
     "height": 992,
-    "sourceBytes": 3632081,
+    "sourceBytes": 545948,
     "webp": [
       {
         "path": "assets/optimized/site/subemerkez1-800.webp",
@@ -1537,11 +1503,11 @@
       }
     ]
   },
-  "assets/images/şubemerkez2.png": {
-    "source": "assets/images/şubemerkez2.png",
+  "assets/images/şubemerkez2.webp": {
+    "source": "assets/images/şubemerkez2.webp",
     "width": 1586,
     "height": 992,
-    "sourceBytes": 3025312,
+    "sourceBytes": 458596,
     "webp": [
       {
         "path": "assets/optimized/site/subemerkez2-800.webp",
@@ -1568,6 +1534,40 @@
         "width": 1586,
         "height": 992,
         "bytes": 120916
+      }
+    ]
+  },
+  "assets/images/Mermer Tezgâhta Modern Mutfak Natürmortu.webp": {
+    "source": "assets/images/Mermer Tezgâhta Modern Mutfak Natürmortu.webp",
+    "sourceBytes": 401666,
+    "width": 1650,
+    "height": 953,
+    "webp": [
+      {
+        "path": "assets/optimized/site/mermer-tezgahta-modern-mutfak-naturmortu-800.webp",
+        "width": 800,
+        "height": 462,
+        "bytes": 83912
+      },
+      {
+        "path": "assets/optimized/site/mermer-tezgahta-modern-mutfak-naturmortu-1600.webp",
+        "width": 1600,
+        "height": 924,
+        "bytes": 240980
+      }
+    ],
+    "avif": [
+      {
+        "path": "assets/optimized/site/mermer-tezgahta-modern-mutfak-naturmortu-800.avif",
+        "width": 800,
+        "height": 462,
+        "bytes": 30376
+      },
+      {
+        "path": "assets/optimized/site/mermer-tezgahta-modern-mutfak-naturmortu-1600.avif",
+        "width": 1600,
+        "height": 924,
+        "bytes": 86548
       }
     ]
   }

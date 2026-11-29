@@ -1210,8 +1210,8 @@
     ]
   },
   {
-    "source": "assets/new-collection-picture/avacado.png",
-    "sourceBytes": 2180351,
+    "source": "assets/new-collection-picture/avacado.webp",
+    "sourceBytes": 228682,
     "width": 1114,
     "height": 1412,
     "webp": [
@@ -1230,8 +1230,8 @@
     ]
   },
   {
-    "source": "assets/new-collection-picture/carrara.png",
-    "sourceBytes": 2409014,
+    "source": "assets/new-collection-picture/carrara.webp",
+    "sourceBytes": 254896,
     "width": 1025,
     "height": 1534,
     "webp": [
@@ -1250,8 +1250,8 @@
     ]
   },
   {
-    "source": "assets/new-collection-picture/elazıgvisne.png",
-    "sourceBytes": 2842437,
+    "source": "assets/new-collection-picture/elazıgvisne.webp",
+    "sourceBytes": 402396,
     "width": 1122,
     "height": 1402,
     "webp": [
@@ -1270,8 +1270,8 @@
     ]
   },
   {
-    "source": "assets/new-collection-picture/onyx.png",
-    "sourceBytes": 2772368,
+    "source": "assets/new-collection-picture/onyx.webp",
+    "sourceBytes": 431200,
     "width": 1086,
     "height": 1448,
     "webp": [
@@ -1290,8 +1290,8 @@
     ]
   },
   {
-    "source": "assets/new-collection-picture/pandawhite-1.png",
-    "sourceBytes": 2181148,
+    "source": "assets/new-collection-picture/pandawhite-1.webp",
+    "sourceBytes": 202170,
     "width": 1086,
     "height": 1448,
     "webp": [
@@ -2654,10 +2654,10 @@
     ]
   },
   {
-    "source": "assets/florim-ürünler/florim görseller inceler/les bijoux/jaspe rouge.jpg",
-    "sourceBytes": 1229446,
-    "width": 1417,
-    "height": 2838,
+    "source": "assets/florim-ürünler/florim görseller inceler/les bijoux/jaspe rouge.webp",
+    "sourceBytes": 651342,
+    "width": 959,
+    "height": 1920,
     "webp": [
       {
         "path": "assets/optimized/media/jaspe-rouge-452f4033.webp",
@@ -3224,6 +3224,460 @@
         "width": 336,
         "height": 768,
         "bytes": 24810
+      }
+    ]
+  },
+  {
+    "source": "assets/avakado1.jpeg",
+    "sourceBytes": 143095,
+    "width": 1123,
+    "height": 1400,
+    "webp": [
+      {
+        "path": "assets/optimized/media/avakado1-967fd8ad-800.webp",
+        "width": 642,
+        "height": 800,
+        "bytes": 41936
+      },
+      {
+        "path": "assets/optimized/media/avakado1-967fd8ad-1400.webp",
+        "width": 1123,
+        "height": 1400,
+        "bytes": 104362
+      }
+    ]
+  },
+  {
+    "source": "assets/elazigvisne1.jpeg",
+    "sourceBytes": 292897,
+    "width": 1122,
+    "height": 1402,
+    "webp": [
+      {
+        "path": "assets/optimized/media/elazigvisne1-d055058e-800.webp",
+        "width": 640,
+        "height": 800,
+        "bytes": 105692
+      },
+      {
+        "path": "assets/optimized/media/elazigvisne1-d055058e-1402.webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 272728
+      }
+    ]
+  },
+  {
+    "source": "assets/epiq-katalog-görseli.webp",
+    "sourceBytes": 553984,
+    "width": 941,
+    "height": 1672,
+    "webp": [
+      {
+        "path": "assets/optimized/media/epiq-katalog-gorseli-aead2714-800.webp",
+        "width": 450,
+        "height": 800,
+        "bytes": 136934
+      },
+      {
+        "path": "assets/optimized/media/epiq-katalog-gorseli-aead2714-1600.webp",
+        "width": 900,
+        "height": 1600,
+        "bytes": 471010
+      }
+    ]
+  },
+  {
+    "source": "assets/florimceramichimage.jpeg",
+    "sourceBytes": 128092,
+    "width": 1024,
+    "height": 682,
+    "webp": [
+      {
+        "path": "assets/optimized/media/florimceramichimage-4703fdc3-800.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 35682
+      },
+      {
+        "path": "assets/optimized/media/florimceramichimage-4703fdc3-1024.webp",
+        "width": 1024,
+        "height": 682,
+        "bytes": 54450
+      }
+    ]
+  },
+  {
+    "source": "assets/florimgenelimage.jpeg",
+    "sourceBytes": 117845,
+    "width": 1024,
+    "height": 682,
+    "webp": [
+      {
+        "path": "assets/optimized/media/florimgenelimage-fb6cd7c9-800.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 33722
+      },
+      {
+        "path": "assets/optimized/media/florimgenelimage-fb6cd7c9-1024.webp",
+        "width": 1024,
+        "height": 682,
+        "bytes": 51530
+      }
+    ]
+  },
+  {
+    "source": "assets/florimgörsel1.webp",
+    "sourceBytes": 312684,
+    "width": 1448,
+    "height": 1086,
+    "webp": [
+      {
+        "path": "assets/optimized/media/florimgorsel1-8d71aa77-800.webp",
+        "width": 800,
+        "height": 600,
+        "bytes": 61014
+      },
+      {
+        "path": "assets/optimized/media/florimgorsel1-8d71aa77-1448.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 187424
+      }
+    ]
+  },
+  {
+    "source": "assets/florimskincatalog.png",
+    "sourceBytes": 792768,
+    "width": 696,
+    "height": 855,
+    "webp": [
+      {
+        "path": "assets/catalog/florim-skin-catalog-cover-360.webp",
+        "width": 360,
+        "height": 442,
+        "bytes": 16092
+      },
+      {
+        "path": "assets/catalog/florim-skin-catalog-cover-696.webp",
+        "width": 696,
+        "height": 855,
+        "bytes": 68908
+      }
+    ]
+  },
+  {
+    "source": "assets/florimskinimage.jpeg",
+    "sourceBytes": 287251,
+    "width": 1024,
+    "height": 682,
+    "webp": [
+      {
+        "path": "assets/optimized/media/florimskinimage-7ecb296e-800.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 113628
+      },
+      {
+        "path": "assets/optimized/media/florimskinimage-7ecb296e-1024.webp",
+        "width": 1024,
+        "height": 682,
+        "bytes": 194566
+      }
+    ]
+  },
+  {
+    "source": "assets/granitgörsel1.jpg",
+    "sourceBytes": 365827,
+    "width": 1200,
+    "height": 1766,
+    "webp": [
+      {
+        "path": "assets/optimized/media/granitgorsel1-5c7c27c4-800.webp",
+        "width": 544,
+        "height": 800,
+        "bytes": 105776
+      },
+      {
+        "path": "assets/optimized/media/granitgorsel1-5c7c27c4-1600.webp",
+        "width": 1087,
+        "height": 1600,
+        "bytes": 313152
+      }
+    ]
+  },
+  {
+    "source": "assets/images/Mermer Tezgâhta Modern Mutfak Natürmortu.webp",
+    "sourceBytes": 401666,
+    "width": 1650,
+    "height": 953,
+    "webp": [
+      {
+        "path": "assets/optimized/site/mermer-tezgahta-modern-mutfak-naturmortu-800.webp",
+        "width": 800,
+        "height": 462,
+        "bytes": 83912
+      },
+      {
+        "path": "assets/optimized/site/mermer-tezgahta-modern-mutfak-naturmortu-1600.webp",
+        "width": 1600,
+        "height": 924,
+        "bytes": 240980
+      }
+    ]
+  },
+  {
+    "source": "assets/kalebodur-katalogları/ambalaj&yükleme-örnek.png",
+    "sourceBytes": 65572,
+    "width": 768,
+    "height": 720,
+    "webp": [
+      {
+        "path": "assets/optimized/kale/catalog-covers/ambalaj&yükleme-örnek.webp",
+        "width": 700,
+        "height": 656,
+        "bytes": 6556
+      }
+    ]
+  },
+  {
+    "source": "assets/kalebodur-katalogları/büyük-ebat-porselen-catalogu-örnek.png",
+    "sourceBytes": 21284,
+    "width": 590,
+    "height": 836,
+    "webp": [
+      {
+        "path": "assets/optimized/kale/catalog-covers/büyük-ebat-porselen-catalogu-örnek.webp",
+        "width": 590,
+        "height": 836,
+        "bytes": 11258
+      }
+    ]
+  },
+  {
+    "source": "assets/kalebodur-katalogları/cephe-katalogu-örnek.png",
+    "sourceBytes": 291530,
+    "width": 589,
+    "height": 836,
+    "webp": [
+      {
+        "path": "assets/optimized/kale/catalog-covers/cephe-katalogu-örnek.webp",
+        "width": 589,
+        "height": 836,
+        "bytes": 25028
+      }
+    ]
+  },
+  {
+    "source": "assets/kalebodur-katalogları/cephe-sistemleri-katalogu-örnek.png",
+    "sourceBytes": 69734,
+    "width": 590,
+    "height": 835,
+    "webp": [
+      {
+        "path": "assets/optimized/kale/catalog-covers/cephe-sistemleri-katalogu-örnek.webp",
+        "width": 590,
+        "height": 835,
+        "bytes": 39032
+      }
+    ]
+  },
+  {
+    "source": "assets/kalebodur-katalogları/kalebodur-120x120-örnek.png",
+    "sourceBytes": 246325,
+    "width": 584,
+    "height": 814,
+    "webp": [
+      {
+        "path": "assets/optimized/kale/catalog-covers/kalebodur-120x120-örnek.webp",
+        "width": 584,
+        "height": 814,
+        "bytes": 26034
+      }
+    ]
+  },
+  {
+    "source": "assets/kalebodur-katalogları/kalebodur-120x280-örnek.png",
+    "sourceBytes": 225605,
+    "width": 583,
+    "height": 831,
+    "webp": [
+      {
+        "path": "assets/optimized/kale/catalog-covers/kalebodur-120x280-örnek.webp",
+        "width": 583,
+        "height": 831,
+        "bytes": 32714
+      }
+    ]
+  },
+  {
+    "source": "assets/kalebodur-katalogları/kalesinterflex-cephe-katalogu.png",
+    "sourceBytes": 16145,
+    "width": 592,
+    "height": 832,
+    "webp": [
+      {
+        "path": "assets/optimized/kale/catalog-covers/kalesinterflex-cephe-katalogu.webp",
+        "width": 592,
+        "height": 832,
+        "bytes": 7190
+      }
+    ]
+  },
+  {
+    "source": "assets/kalebodur-katalogları/kalesinterflex-katalogu-görsel.png",
+    "sourceBytes": 533993,
+    "width": 589,
+    "height": 834,
+    "webp": [
+      {
+        "path": "assets/optimized/kale/catalog-covers/kalesinterflex-katalogu-görsel.webp",
+        "width": 589,
+        "height": 834,
+        "bytes": 68620
+      }
+    ]
+  },
+  {
+    "source": "assets/kalebodur-katalogları/panorama-örnek.png",
+    "sourceBytes": 311030,
+    "width": 586,
+    "height": 831,
+    "webp": [
+      {
+        "path": "assets/optimized/kale/catalog-covers/panorama-örnek.webp",
+        "width": 586,
+        "height": 831,
+        "bytes": 37616
+      }
+    ]
+  },
+  {
+    "source": "assets/kalebodur-katalogları/vıntech.png",
+    "sourceBytes": 520511,
+    "width": 784,
+    "height": 885,
+    "webp": [
+      {
+        "path": "assets/optimized/media/vintech-5c778c8e-800.webp",
+        "width": 709,
+        "height": 800,
+        "bytes": 50178
+      },
+      {
+        "path": "assets/optimized/media/vintech-5c778c8e-885.webp",
+        "width": 784,
+        "height": 885,
+        "bytes": 58522
+      }
+    ]
+  },
+  {
+    "source": "assets/kerakollözelkatalog.png",
+    "sourceBytes": 35820,
+    "width": 273,
+    "height": 343,
+    "webp": [
+      {
+        "path": "assets/optimized/media/kerakollozelkatalog-7a1dd528-343.webp",
+        "width": 273,
+        "height": 343,
+        "bytes": 4834
+      }
+    ]
+  },
+  {
+    "source": "assets/mermergörsel1.jpg",
+    "sourceBytes": 118949,
+    "width": 800,
+    "height": 800,
+    "webp": [
+      {
+        "path": "assets/optimized/media/mermergorsel1-cb0e05c8-800.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 113022
+      }
+    ]
+  },
+  {
+    "source": "assets/onyxgörsel1.jpg",
+    "sourceBytes": 79656,
+    "width": 736,
+    "height": 1104,
+    "webp": [
+      {
+        "path": "assets/optimized/media/onyxgorsel1-592015d2-800.webp",
+        "width": 533,
+        "height": 800,
+        "bytes": 41966
+      },
+      {
+        "path": "assets/optimized/media/onyxgorsel1-592015d2-1104.webp",
+        "width": 736,
+        "height": 1104,
+        "bytes": 70478
+      }
+    ]
+  },
+  {
+    "source": "assets/quarzitegörsel1.jpg",
+    "sourceBytes": 184838,
+    "width": 1200,
+    "height": 1489,
+    "webp": [
+      {
+        "path": "assets/optimized/media/quarzitegorsel1-f3c639c6-800.webp",
+        "width": 645,
+        "height": 800,
+        "bytes": 61350
+      },
+      {
+        "path": "assets/optimized/media/quarzitegorsel1-f3c639c6-1489.webp",
+        "width": 1200,
+        "height": 1489,
+        "bytes": 145986
+      }
+    ]
+  },
+  {
+    "source": "assets/travertengörsel1.jpg",
+    "sourceBytes": 103752,
+    "width": 736,
+    "height": 984,
+    "webp": [
+      {
+        "path": "assets/optimized/media/travertengorsel1-4361b3f3-800.webp",
+        "width": 598,
+        "height": 800,
+        "bytes": 68418
+      },
+      {
+        "path": "assets/optimized/media/travertengorsel1-4361b3f3-984.webp",
+        "width": 736,
+        "height": 984,
+        "bytes": 101768
+      }
+    ]
+  },
+  {
+    "source": "assets/çimstonegörsel1.jpg",
+    "sourceBytes": 313312,
+    "width": 1920,
+    "height": 1080,
+    "webp": [
+      {
+        "path": "assets/optimized/media/cimstonegorsel1-f937752b-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 44272
+      },
+      {
+        "path": "assets/optimized/media/cimstonegorsel1-f937752b-1600.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 136218
       }
     ]
   }

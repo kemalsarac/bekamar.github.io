@@ -13,9 +13,9 @@ METHOD = 6
 
 SOURCES = {
     "rinascenza-award": ROOT / "assets" / "rinescanza_odul.webp",
-    "formatech": ROOT / "assets" / "formatech.jpg",
+    "formatech": ROOT / "assets" / "formatech.webp",
     "sensietna": ROOT / "assets" / "sensietna.jpg",
-    "segnature-cedit": ROOT / "assets" / "Segnature – CEDIT.jpg",
+    "segnature-cedit": ROOT / "assets" / "Segnature – CEDIT.webp",
     "sensi": ROOT / "assets" / "sensi.webp",
     # Keep the additional award-related source optimized even though it is not
     # currently one of the six displayed cards.

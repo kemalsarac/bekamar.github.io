@@ -58,7 +58,7 @@
 .florim-faq__items summary{position:relative;padding:19px 42px 19px 0;cursor:pointer;list-style:none;font:400 clamp(20px,2.3vw,28px)/1.15 var(--serif)}
 .florim-faq__items summary::-webkit-details-marker{display:none}
 .florim-faq__items summary::after{content:'+';position:absolute;right:4px;top:15px;color:#92764f;font:300 22px var(--sans)}
-.florim-faq__items details[open] summary::after{content:'âˆ’'}
+.florim-faq__items details[open] summary::after{content:'−'}
 .florim-faq__items details p{max-width:720px;margin:0;padding:0 35px 20px 0;color:#625e57;font:400 13px/1.85 var(--sans)}
 .florim-faq__items a{color:#715d40}
 .florim-closing{grid-template-columns:minmax(0,1fr) auto;align-items:center}
@@ -253,6 +253,21 @@
 .florim-page .tone-product-card{display:block;min-width:0;color:#292723;text-decoration:none}
 .florim-page .tone-product-card__image{position:relative;display:block;width:100%;margin:0;overflow:hidden;aspect-ratio:4/3;background:#dedbd4}
 .florim-page .tone-product-card__image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.florim-page :is(.tone-product-card__image,.tone-detail__image-button,.tone-lightbox picture)
+  img:is([src$="/breche-capraia-6cf2d1d3.webp"],[src$="/ombre-de-caravage-b06af1f0.webp"]){
+  width:auto;
+  max-width:100%;
+  height:100%;
+  aspect-ratio:5/11;
+  margin-inline:auto;
+  object-fit:cover;
+}
+.florim-page :is(.tone-detail__image-button,.tone-lightbox picture)
+  img:is([src$="/breche-capraia-6cf2d1d3.webp"],[src$="/ombre-de-caravage-b06af1f0.webp"]){
+  width:min(100%,30vh);
+  height:auto;
+  max-height:none;
+}
 .florim-page .tone-product-card:hover .tone-product-card__image img,.florim-page .tone-product-card:focus-visible .tone-product-card__image img{transform:scale(1.025)}
 .florim-page .tone-product-card::after{display:none}
 .florim-page .tone-product-card__meta{display:flex;width:100%;align-items:flex-start;justify-content:space-between;gap:12px;margin:0;padding:12px 2px 0}

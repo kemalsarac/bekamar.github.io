@@ -6,39 +6,39 @@ const siteImages = window.BekamarSiteImages;
 const bg = o => o.img ? `${siteImages ? siteImages.background(o.img) : `url("${o.img}")`} center/cover` : o.bg;
 
 const stones = [
-  { name:'Elazığ Vişne', note:'Derin zemini ve ince damarlarıyla dramatik bir sahne kurar.', img:'assets/images/elazıg_visne.png', applicationImg:'assets/optimized/site/new-elazig-visne-1402.webp', bg:stone(70,'#2b2a28','rgba(220,210,190,.35)','#555049') },
-  { name:'Panda White', lang:'en', note:'Sıcak tonları ve doğal gözenekli dokusuyla ferah mekânlar yaratır.', img:'assets/images/pandawhite.png', applicationImg:'assets/optimized/site/new-pandawhite-1448.webp', bg:stone(95,'#d8c7a8','rgba(150,120,80,.4)','#b49c78') },
-  { name:'Carrara', note:'Yumuşak geçişleriyle sakin ve zarif yüzeyler sunar.', img:'assets/images/carrarawhite.png', applicationImg:'assets/optimized/site/new-carrara-1534.webp', bg:stone(120,'#e0d5c3','rgba(130,110,85,.3)','#bfae94') },
-  { name:'Avakado', note:'Işığı geçiren yoğun dokusuyla özel projelere değer katar.', img:'assets/images/avakadourun.png', applicationImg:'assets/optimized/site/new-avacado-1412.webp', bg:stone(50,'#46564b','rgba(210,225,205,.35)','#2c382f') },
-  { name:'Bal Onyx', note:'Zamansız zarafetiyle mekânlara benzersiz bir karakter kazandırır.', img:'assets/images/bal-onyx_536_485.jpg', applicationImg:'assets/optimized/site/new-onyx-1448.webp', bg:stone(65,'#d9c9b0','rgba(110,80,50,.55)','#a89478') }
+  { name:'Elazığ Vişne', note:'Derin zemini ve ince damarlarıyla dramatik bir sahne kurar.', img:'assets/images/elazıg_visne.webp', applicationImg:'assets/optimized/media/elazigvisne1-d055058e-1402.webp', bg:stone(70,'#2b2a28','rgba(220,210,190,.35)','#555049') },
+  { name:'Panda White', lang:'en', note:'Sıcak tonları ve doğal gözenekli dokusuyla ferah mekânlar yaratır.', img:'assets/images/pandawhite.webp', applicationImg:'assets/optimized/site/new-pandawhite-1448.webp', bg:stone(95,'#d8c7a8','rgba(150,120,80,.4)','#b49c78') },
+  { name:'Carrara', note:'Yumuşak geçişleriyle sakin ve zarif yüzeyler sunar.', img:'assets/images/carrarawhite.webp', applicationImg:'assets/optimized/site/new-carrara-1534.webp', bg:stone(120,'#e0d5c3','rgba(130,110,85,.3)','#bfae94') },
+  { name:'Avakado', note:'Işığı geçiren yoğun dokusuyla özel projelere değer katar.', img:'assets/images/avakadourun.webp', applicationImg:'assets/optimized/media/avakado1-967fd8ad-1400.webp', bg:stone(50,'#46564b','rgba(210,225,205,.35)','#2c382f') },
+  { name:'Bal Onyx', note:'Zamansız zarafetiyle mekanlara benzersiz bir karakter kazandırır.', img:'assets/images/bal-onyx_536_485.jpg', applicationImg:'assets/optimized/site/new-onyx-1448.webp', bg:stone(65,'#d9c9b0','rgba(110,80,50,.55)','#a89478') }
 ];
 const cats = [
   ['Doğal Taşlar','Mermer, Traverten, Granit ve daha fazlası',0], ['Porselen Yüzeyler','Estetik ve dayanıklılığı buluşturan modern çözümler',3],
   ['Kuvars Yüzeyler','Yüksek performanslı, uzun ömürlü yüzeyler',2], ['Özel Ürünler','Mimari projeler için özel çözümler',4]
 ];
 const catImages = [
-  'assets/images/dogaltaslar.png',
-  'assets/images/porselenurunler.png',
-  'assets/images/kuvarsurunler.png',
-  'assets/images/ozelurunler.png'
+  'assets/images/dogaltaslar.webp',
+  'assets/images/porselenurunler.webp',
+  'assets/images/kuvarsurunler.webp',
+  'assets/images/ozelurunler.webp'
 ];
 const apps = [
   ['Mutfak','linear-gradient(180deg,#5a4d40,#2c2723)'], ['Banyo',stone(100,'#cbbba2','rgba(90,70,50,.4)','#8c7b62')],
   ['İç Mekân','linear-gradient(200deg,#a58a68,#2a231d)'], ['Dış Mekân','linear-gradient(180deg,#d8cdbb,#4d5c66 70%,#1f2a31)']
 ].map(([t, g]) => ({ t, img:'', bg:g }));
-apps[0].img = 'assets/images/mutfak.png';
-apps[1].img = 'assets/images/banyo.png';
-apps[2].img = 'assets/images/içmekan.png';
-apps[3].img = 'assets/images/dişmekan.png';
+apps[0].img = 'assets/images/mutfak.webp';
+apps[1].img = 'assets/images/banyo.webp';
+apps[2].img = 'assets/images/içmekan.webp';
+apps[3].img = 'assets/images/dişmekan.webp';
 const art = {
   pjC:{img:'',bg:stone(100,'#d6c9b3','rgba(110,90,65,.4)','#a8967a')},
-  story:{img:'assets/images/\u015fubemerkez2.png',bg:''}
+  story:{img:'assets/images/\u015fubemerkez2.webp',bg:''}
 };
 const brandLogos = [
   { name:'FLORIM', src:'assets/images/florim-logo.png' },
   { name:'CALISCO', src:'assets/optimized/site/calisco-transparent-800.webp' },
-  { name:'ÇİMSTONE', src:'assets/images/cimstone-logo.png' },
-  { name:'T-ONE', src:'assets/images/t-one-brand.png' }
+  { name:'ÇİMSTONE', src:'assets/optimized/media/cimstone-logo-b063f144-600.webp' },
+  { name:'KALE' }
 ];
 const branchNames = ['Şube 01 — [ŞEHİR]','Şube 02 — [ŞEHİR]','Şube 03 — [ŞEHİR]'];
 
@@ -49,7 +49,7 @@ const el = (tag, props = {}, html = '') => Object.assign(document.createElement(
 /* Categories */
 $('urunler').append(...cats.map(([t, d], i) => {
   const imageMarkup = siteImages ? siteImages.markup(catImages[i], {className:'cat__sw', alt:'', sizes:'(max-width:680px) 46vw, 100px', loading:'lazy'}) : `<img class="cat__sw" src="${catImages[i]}" alt="" loading="lazy" decoding="async">`;
-  const categoryTargets = ['dogal-taslar/index.html', 'porselen-yuzeyler/index.html', 'kuvars-yuzeyler/index.html', 't-one/index.html'];
+  const categoryTargets = ['dogal-taslar/index.html', 'porselen-yuzeyler/index.html', 'kuvars-yuzeyler/index.html', 'kale/'];
   const actionLabel = i === 3 ? 'YAKINDA' : 'KEŞFET';
   const a = el('a', { className:'cat', href:categoryTargets[i] }, `${imageMarkup}<div><h3 class="serif">${t}</h3><p class="body">${d}</p><span class="cat__action">${actionLabel}</span></div>`);
   return a;
@@ -89,7 +89,7 @@ $('apps').append(...apps.map(a => {
 
 /* Brands and projects */
 $('brands').append(...brandLogos.map(({ name, src }) => {
-  const destinations = { FLORIM:'florim/index.html', CALISCO:'calisco/index.html', 'ÇİMSTONE':'cimstone/index.html', 'T-ONE':'t-one/index.html' };
+  const destinations = { FLORIM:'florim/index.html', CALISCO:'calisco/index.html', 'ÇİMSTONE':'cimstone/index.html', KALE:'kale/' };
   const item = el('a', { className:'brands__logo', href:destinations[name], ariaLabel:`${name} marka detay sayfası` });
   if (src) item.append(el('img', { src:siteImages ? siteImages.path(src) : src, alt:name, width:120, height:48, className:`brands__logo-image brands__logo-image--${name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, loading:'lazy', decoding:'async' }));
   else item.append(el('span', { className:`brands__wordmark brands__wordmark--${name.toLowerCase()}`, textContent:name }));

@@ -23,7 +23,7 @@ def save_variant(image: Image.Image, target: Path, fmt: str) -> None:
 def main() -> None:
     if not features.check('webp'): raise SystemExit('Pillow WebP encoder required')
     avif=features.check('avif')
-    sources=sorted(p for p in SOURCE.iterdir() if p.is_file() and p.suffix.lower() in {'.png','.jpg','.jpeg'} and p.stat().st_size>=MIN_BYTES)
+    sources=sorted(p for p in SOURCE.iterdir() if p.is_file() and p.suffix.lower() in {'.png','.jpg','.jpeg','.webp'} and p.stat().st_size>=MIN_BYTES)
     stems={}
     for p in sources: stems.setdefault(slugify(p.stem),[]).append(p)
     manifest={}

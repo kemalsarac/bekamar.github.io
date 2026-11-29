@@ -20,7 +20,7 @@
     ]
   },
   "formatech": {
-    "source": "assets/formatech.jpg",
+    "source": "assets/formatech.webp",
     "width": 3840,
     "height": 2532,
     "sourceBytes": 1210237,
@@ -60,7 +60,7 @@
     ]
   },
   "segnature-cedit": {
-    "source": "assets/Segnature – CEDIT.jpg",
+    "source": "assets/Segnature – CEDIT.webp",
     "width": 3840,
     "height": 2559,
     "sourceBytes": 1138052,

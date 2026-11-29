@@ -1,6 +1,4 @@
 .natural-stones-page{--natural-ink:#171715;--natural-paper:#efede7;--natural-gold:#c3a777;background:var(--natural-ink);color:var(--natural-paper);font-family:var(--sans,'Manrope',Arial,sans-serif)}
-.natural-stones-page .site-header{background:#171715;color:var(--natural-paper)}
-.natural-stones-page .site-header .nav a{color:#eee}
 .natural-editorial{overflow:hidden}
 .natural-intro{position:relative;display:flex;min-height:min(690px,76vh);flex-direction:column;justify-content:center;padding:100px clamp(24px,12vw,180px) 90px;background:radial-gradient(ellipse at 78% 52%,rgba(195,167,119,.11),transparent 35%),#171715;animation:natural-rise .9s both}
 .natural-stones-page .eyebrow{margin:0;color:var(--natural-gold);font-size:10px;letter-spacing:.2em}

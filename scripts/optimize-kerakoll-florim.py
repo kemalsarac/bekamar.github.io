@@ -51,7 +51,8 @@ def main() -> None:
         with urllib.request.urlopen(request, timeout=40) as response:
             source = response.read()
         with Image.open(BytesIO(source)) as original:
-            image = ImageOps.exif_transpose(original).convert("RGB")
+            mode = "RGBA" if "A" in original.getbands() or "transparency" in original.info else "RGB"
+            image = ImageOps.exif_transpose(original).convert(mode)
             width, height = image.size
             variants = []
             for edge in (800, 1600):

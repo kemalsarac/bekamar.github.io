@@ -2,7 +2,7 @@
   "products": [
     {
       "name": "Alaska White_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Alaska White_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/alaska-white-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/alaska-white-162x323cm-12mm-1200.webp",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Black Swan_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Black Swan_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/black-swan-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/black-swan-162x323cm-12mm-1200.webp",
@@ -38,7 +38,7 @@
     },
     {
       "name": "Borgogna Stone Bone_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Borgogna Stone Bone_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/borgogna-stone-bone-162x323cm-12mm-1600.webp",
       "width": 7913,
       "height": 18307,
       "thumbnail": "assets/optimized/tone/products/borgogna-stone-bone-162x323cm-12mm-1200.webp",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Borgogna Stone Natural_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Borgogna Stone Natural_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/borgogna-stone-natural-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/borgogna-stone-natural-162x323cm-12mm-1200.webp",
@@ -74,7 +74,7 @@
     },
     {
       "name": "Bronze Line_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Bronze Line_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/bronze-line-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/bronze-line-162x323cm-12mm-1200.webp",
@@ -92,7 +92,7 @@
     },
     {
       "name": "Calacatta Caldia_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Calacatta Caldia_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/calacatta-caldia-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/calacatta-caldia-162x323cm-12mm-1200.webp",
@@ -110,7 +110,7 @@
     },
     {
       "name": "Calacatta Extra Vein_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Calacatta Extra Vein_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/calacatta-extra-vein-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/calacatta-extra-vein-162x323cm-12mm-1200.webp",
@@ -128,7 +128,7 @@
     },
     {
       "name": "Calacatta Gold_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Calacatta Gold_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/calacatta-gold-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/calacatta-gold-162x323cm-12mm-1200.webp",
@@ -146,7 +146,7 @@
     },
     {
       "name": "Calacatta Oro Vein_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Calacatta Oro Vein_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/calacatta-oro-vein-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/calacatta-oro-vein-162x323cm-12mm-1200.webp",
@@ -164,7 +164,7 @@
     },
     {
       "name": "Calacatta Unique_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Calacatta Unique_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/calacatta-unique-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/calacatta-unique-162x323cm-12mm-1200.webp",
@@ -182,7 +182,7 @@
     },
     {
       "name": "Calacatta Viola_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Calacatta Viola_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/calacatta-viola-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/calacatta-viola-162x323cm-12mm-1200.webp",
@@ -200,7 +200,7 @@
     },
     {
       "name": "Calcario Collection Greige_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Calcario Collection Greige_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/calcario-collection-greige-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/calcario-collection-greige-162x323cm-12mm-1200.webp",
@@ -218,7 +218,7 @@
     },
     {
       "name": "Calcario Collection Light Greige_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Calcario Collection Light Greige_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/calcario-collection-light-greige-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/calcario-collection-light-greige-162x323cm-12mm-1200.webp",
@@ -236,7 +236,7 @@
     },
     {
       "name": "Cityscape 2.0_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Cityscape 2.0_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/cityscape-2-0-162x323cm-12mm-1600.webp",
       "width": 9449,
       "height": 18898,
       "thumbnail": "assets/optimized/tone/products/cityscape-2-0-162x323cm-12mm-1200.webp",
@@ -254,7 +254,7 @@
     },
     {
       "name": "Constantinople Vein_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Constantinople Vein_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/constantinople-vein-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/constantinople-vein-162x323cm-12mm-1200.webp",
@@ -272,7 +272,7 @@
     },
     {
       "name": "Crystallus_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Crystallus_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/crystallus-162x323cm-12mm-portrait-1600.webp",
       "width": 800,
       "height": 1600,
       "thumbnail": "assets/optimized/tone/products/crystallus-162x323cm-12mm-portrait-1200.webp",
@@ -291,7 +291,7 @@
     },
     {
       "name": "Denise_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Denise_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/denise-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/denise-162x323cm-12mm-1200.webp",
@@ -309,7 +309,7 @@
     },
     {
       "name": "Dreamy Red Vein_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Dreamy Red Vein_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/dreamy-red-vein-162x323cm-12mm-1600.webp",
       "width": 9449,
       "height": 18898,
       "thumbnail": "assets/optimized/tone/products/dreamy-red-vein-162x323cm-12mm-1200.webp",
@@ -327,7 +327,7 @@
     },
     {
       "name": "Earth Rapolano Ivory_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Earth Rapolano Ivory_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/earth-rapolano-ivory-162x323cm-12mm-1600.webp",
       "width": 3937,
       "height": 11811,
       "thumbnail": "assets/optimized/tone/products/earth-rapolano-ivory-162x323cm-12mm-1200.webp",
@@ -345,7 +345,7 @@
     },
     {
       "name": "Earth Rapolano Silver_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Earth Rapolano Silver_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/earth-rapolano-silver-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/earth-rapolano-silver-162x323cm-12mm-1200.webp",
@@ -363,7 +363,7 @@
     },
     {
       "name": "Earth Travertine Ivory_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Earth Travertine Ivory_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/earth-travertine-ivory-162x323cm-12mm-1600.webp",
       "width": 3937,
       "height": 11811,
       "thumbnail": "assets/optimized/tone/products/earth-travertine-ivory-162x323cm-12mm-1200.webp",
@@ -381,7 +381,7 @@
     },
     {
       "name": "Earth Travertine Silver_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Earth Travertine Silver_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/earth-travertine-silver-162x323cm-12mm-1600.webp",
       "width": 3937,
       "height": 11811,
       "thumbnail": "assets/optimized/tone/products/earth-travertine-silver-162x323cm-12mm-1200.webp",
@@ -399,7 +399,7 @@
     },
     {
       "name": "Fiori Di Bosco_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Fiori Di Bosco_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/fiori-di-bosco-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/fiori-di-bosco-162x323cm-12mm-1200.webp",
@@ -417,7 +417,7 @@
     },
     {
       "name": "Florence_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Florence_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/florence-162x323cm-12mm-1600.webp",
       "width": 787,
       "height": 1575,
       "thumbnail": "assets/optimized/tone/products/florence-162x323cm-12mm-1200.webp",
@@ -435,7 +435,7 @@
     },
     {
       "name": "Golden Hour_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Golden Hour_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/golden-hour-162x323cm-12mm-1600.webp",
       "width": 787,
       "height": 1575,
       "thumbnail": "assets/optimized/tone/products/golden-hour-162x323cm-12mm-1200.webp",
@@ -453,7 +453,7 @@
     },
     {
       "name": "Highway Bone_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Highway Bone_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/highway-bone-162x323cm-12mm-1600.webp",
       "width": 7087,
       "height": 14173,
       "thumbnail": "assets/optimized/tone/products/highway-bone-162x323cm-12mm-1200.webp",
@@ -471,7 +471,7 @@
     },
     {
       "name": "Hollywood Brown_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Hollywood Brown_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/hollywood-brown-162x323cm-12mm-1600.webp",
       "width": 787,
       "height": 2362,
       "thumbnail": "assets/optimized/tone/products/hollywood-brown-162x323cm-12mm-1200.webp",
@@ -489,7 +489,7 @@
     },
     {
       "name": "Imperiale Brown_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Imperiale Brown_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/imperiale-brown-162x323cm-12mm-1600.webp",
       "width": 9449,
       "height": 18898,
       "thumbnail": "assets/optimized/tone/products/imperiale-brown-162x323cm-12mm-1200.webp",
@@ -507,7 +507,7 @@
     },
     {
       "name": "Industrial_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Industrial_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/industrial-162x323cm-12mm-1600.webp",
       "width": 3798,
       "height": 9068,
       "thumbnail": "assets/optimized/tone/products/industrial-162x323cm-12mm-1200.webp",
@@ -525,7 +525,7 @@
     },
     {
       "name": "Innovation Black_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Innovation Black_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/innovation-black-162x323cm-12mm-1600.webp",
       "width": 3937,
       "height": 11811,
       "thumbnail": "assets/optimized/tone/products/innovation-black-162x323cm-12mm-1200.webp",
@@ -543,7 +543,7 @@
     },
     {
       "name": "Innovation Extra White_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Innovation Extra White_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/innovation-extra-white-162x323cm-12mm-1600.webp",
       "width": 3937,
       "height": 7875,
       "thumbnail": "assets/optimized/tone/products/innovation-extra-white-162x323cm-12mm-1200.webp",
@@ -561,7 +561,7 @@
     },
     {
       "name": "Innovation Mega Black_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Innovation Mega Black_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/innovation-mega-black-162x323cm-12mm-1600.webp",
       "width": 3937,
       "height": 11811,
       "thumbnail": "assets/optimized/tone/products/innovation-mega-black-162x323cm-12mm-1200.webp",
@@ -579,7 +579,7 @@
     },
     {
       "name": "Innovation White_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Innovation White_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/innovation-white-162x323cm-12mm-1600.webp",
       "width": 3937,
       "height": 7875,
       "thumbnail": "assets/optimized/tone/products/innovation-white-162x323cm-12mm-1200.webp",
@@ -597,7 +597,7 @@
     },
     {
       "name": "Intonaco Anthracite_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Intonaco Anthracite_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/intonaco-anthracite-162x323cm-12mm-1600.webp",
       "width": 7087,
       "height": 16535,
       "thumbnail": "assets/optimized/tone/products/intonaco-anthracite-162x323cm-12mm-1200.webp",
@@ -615,7 +615,7 @@
     },
     {
       "name": "Intonaco Beige_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Intonaco Beige_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/intonaco-beige-162x323cm-12mm-1600.webp",
       "width": 7087,
       "height": 16535,
       "thumbnail": "assets/optimized/tone/products/intonaco-beige-162x323cm-12mm-1200.webp",
@@ -633,7 +633,7 @@
     },
     {
       "name": "Intonaco Grey_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Intonaco Grey_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/intonaco-grey-162x323cm-12mm-1600.webp",
       "width": 7087,
       "height": 16535,
       "thumbnail": "assets/optimized/tone/products/intonaco-grey-162x323cm-12mm-1200.webp",
@@ -651,7 +651,7 @@
     },
     {
       "name": "Intonaco Light Grey_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Intonaco Light Grey_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/intonaco-light-grey-162x323cm-12mm-1600.webp",
       "width": 1714,
       "height": 4000,
       "thumbnail": "assets/optimized/tone/products/intonaco-light-grey-162x323cm-12mm-1200.webp",
@@ -669,7 +669,7 @@
     },
     {
       "name": "Intonaco White_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Intonaco White_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/intonaco-white-162x323cm-12mm-1600.webp",
       "width": 7087,
       "height": 16535,
       "thumbnail": "assets/optimized/tone/products/intonaco-white-162x323cm-12mm-1200.webp",
@@ -687,7 +687,7 @@
     },
     {
       "name": "Luxury Cement Cemento_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Luxury Cement Cemento_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/luxury-cement-cemento-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/luxury-cement-cemento-162x323cm-12mm-1200.webp",
@@ -705,7 +705,7 @@
     },
     {
       "name": "Luxury Cement White_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Luxury Cement White_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/luxury-cement-white-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/luxury-cement-white-162x323cm-12mm-1200.webp",
@@ -723,7 +723,7 @@
     },
     {
       "name": "Marble Statuario_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Marble Statuario_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/marble-statuario-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/marble-statuario-162x323cm-12mm-1200.webp",
@@ -741,7 +741,7 @@
     },
     {
       "name": "Massive_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Massive_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/massive-162x323cm-12mm-1600.webp",
       "width": 9449,
       "height": 18898,
       "thumbnail": "assets/optimized/tone/products/massive-162x323cm-12mm-1200.webp",
@@ -759,7 +759,7 @@
     },
     {
       "name": "Mayfair Vein_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Mayfair Vein_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/mayfair-vein-162x323cm-12mm-1600.webp",
       "width": 9449,
       "height": 18898,
       "thumbnail": "assets/optimized/tone/products/mayfair-vein-162x323cm-12mm-1200.webp",
@@ -777,7 +777,7 @@
     },
     {
       "name": "Metallic-Anthracite_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Metallic-Anthracite_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/metallic-anthracite-162x323cm-12mm-1600.webp",
       "width": 3937,
       "height": 11811,
       "thumbnail": "assets/optimized/tone/products/metallic-anthracite-162x323cm-12mm-1200.webp",
@@ -795,7 +795,7 @@
     },
     {
       "name": "Olimpo_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Olimpo_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/olimpo-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/olimpo-162x323cm-12mm-1200.webp",
@@ -813,7 +813,7 @@
     },
     {
       "name": "Palissandro_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Palissandro_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/palissandro-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/palissandro-162x323cm-12mm-1200.webp",
@@ -831,7 +831,7 @@
     },
     {
       "name": "Patagonia Flower_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Patagonia Flower_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/patagonia-flower-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/patagonia-flower-162x323cm-12mm-1200.webp",
@@ -849,7 +849,7 @@
     },
     {
       "name": "Patagonia_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Patagonia_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/patagonia-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/patagonia-162x323cm-12mm-1200.webp",
@@ -867,7 +867,7 @@
     },
     {
       "name": "Pietra Nero_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Pietra Nero_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/pietra-nero-162x323cm-12mm-1600.webp",
       "width": 3937,
       "height": 11811,
       "thumbnail": "assets/optimized/tone/products/pietra-nero-162x323cm-12mm-1200.webp",
@@ -885,7 +885,7 @@
     },
     {
       "name": "Port Laurent_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Port Laurent_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/port-laurent-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/port-laurent-162x323cm-12mm-1200.webp",
@@ -903,7 +903,7 @@
     },
     {
       "name": "Quarzite J_adore_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Quarzite J_adore_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/quarzite-j-adore-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/quarzite-j-adore-162x323cm-12mm-1200.webp",
@@ -921,7 +921,7 @@
     },
     {
       "name": "Reve Travertine_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Reve Travertine_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/reve-travertine-162x323cm-12mm-1600.webp",
       "width": 9449,
       "height": 18898,
       "thumbnail": "assets/optimized/tone/products/reve-travertine-162x323cm-12mm-1200.webp",
@@ -939,7 +939,7 @@
     },
     {
       "name": "Rosso Lepanto_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Rosso Lepanto_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/rosso-lepanto-162x323cm-12mm-1600.webp",
       "width": 10512,
       "height": 21142,
       "thumbnail": "assets/optimized/tone/products/rosso-lepanto-162x323cm-12mm-1200.webp",
@@ -957,7 +957,7 @@
     },
     {
       "name": "Sarrancolin_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Sarrancolin_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/sarrancolin-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/sarrancolin-162x323cm-12mm-1200.webp",
@@ -975,7 +975,7 @@
     },
     {
       "name": "Silver Roots_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Silver Roots_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/silver-roots-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/silver-roots-162x323cm-12mm-1200.webp",
@@ -993,7 +993,7 @@
     },
     {
       "name": "Taj Mahal_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Taj Mahal_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/taj-mahal-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12598,
       "thumbnail": "assets/optimized/tone/products/taj-mahal-162x323cm-12mm-1200.webp",
@@ -1011,7 +1011,7 @@
     },
     {
       "name": "Terra Rossa_162x323cm_12mm",
-      "source": "assets/Vesikalıklar/Terra Rossa_162x323cm_12mm.jpg",
+      "source": "assets/optimized/tone/products/terra-rossa-162x323cm-12mm-1600.webp",
       "width": 6299,
       "height": 12599,
       "thumbnail": "assets/optimized/tone/products/terra-rossa-162x323cm-12mm-1200.webp",
@@ -1031,7 +1031,7 @@
   "applications": [
     {
       "name": "Black-Swan",
-      "source": "assets/MekanGörselleri/Black-Swan.jpg",
+      "source": "assets/optimized/tone/applications/black-swan-1600.webp",
       "width": 1458,
       "height": 1667,
       "thumbnail": "assets/optimized/tone/applications/black-swan-1200.webp",
@@ -1049,7 +1049,7 @@
     },
     {
       "name": "Borgogna-Stone-Bone",
-      "source": "assets/MekanGörselleri/Borgogna-Stone-Bone.jpg",
+      "source": "assets/optimized/tone/applications/borgogna-stone-bone-1600.webp",
       "width": 3333,
       "height": 4000,
       "thumbnail": "assets/optimized/tone/applications/borgogna-stone-bone-1200.webp",
@@ -1067,7 +1067,7 @@
     },
     {
       "name": "Bronze Line-Metallic-Anthracite",
-      "source": "assets/MekanGörselleri/Bronze Line-Metallic-Anthracite.jpg",
+      "source": "assets/optimized/tone/applications/bronze-line-metallic-anthracite-1600.webp",
       "width": 1167,
       "height": 1167,
       "thumbnail": "assets/optimized/tone/applications/bronze-line-metallic-anthracite-1200.webp",
@@ -1085,7 +1085,7 @@
     },
     {
       "name": "Calacatta-Caldia",
-      "source": "assets/MekanGörselleri/Calacatta-Caldia.jpg",
+      "source": "assets/optimized/tone/applications/calacatta-caldia-1600.webp",
       "width": 5500,
       "height": 5500,
       "thumbnail": "assets/optimized/tone/applications/calacatta-caldia-1200.webp",
@@ -1103,7 +1103,7 @@
     },
     {
       "name": "Calacatta-Gold-v2",
-      "source": "assets/MekanGörselleri/Calacatta-Gold-v2.jpg",
+      "source": "assets/optimized/tone/applications/calacatta-gold-v2-1600.webp",
       "width": 5209,
       "height": 5906,
       "thumbnail": "assets/optimized/tone/applications/calacatta-gold-v2-1200.webp",
@@ -1121,7 +1121,7 @@
     },
     {
       "name": "Calacatta-Gold",
-      "source": "assets/MekanGörselleri/Calacatta-Gold.jpg",
+      "source": "assets/optimized/tone/applications/calacatta-gold-1600.webp",
       "width": 1440,
       "height": 1920,
       "thumbnail": "assets/optimized/tone/applications/calacatta-gold-1200.webp",
@@ -1139,7 +1139,7 @@
     },
     {
       "name": "Calacatta-Unique",
-      "source": "assets/MekanGörselleri/Calacatta-Unique.jpg",
+      "source": "assets/optimized/tone/applications/calacatta-unique-1600.webp",
       "width": 1333,
       "height": 1667,
       "thumbnail": "assets/optimized/tone/applications/calacatta-unique-1200.webp",
@@ -1157,7 +1157,7 @@
     },
     {
       "name": "Constantinople-Vein-v2",
-      "source": "assets/MekanGörselleri/Constantinople-Vein-v2.jpg",
+      "source": "assets/optimized/tone/applications/constantinople-vein-v2-1600.webp",
       "width": 3682,
       "height": 4500,
       "thumbnail": "assets/optimized/tone/applications/constantinople-vein-v2-1200.webp",
@@ -1175,7 +1175,7 @@
     },
     {
       "name": "Constantinople-Vein",
-      "source": "assets/MekanGörselleri/Constantinople-Vein.jpg",
+      "source": "assets/optimized/tone/applications/constantinople-vein-1600.webp",
       "width": 7013,
       "height": 5698,
       "thumbnail": "assets/optimized/tone/applications/constantinople-vein-1200.webp",
@@ -1193,7 +1193,7 @@
     },
     {
       "name": "Dreamy-Red-Vein",
-      "source": "assets/MekanGörselleri/Dreamy-Red-Vein.jpg",
+      "source": "assets/optimized/tone/applications/dreamy-red-vein-1600.webp",
       "width": 3200,
       "height": 4000,
       "thumbnail": "assets/optimized/tone/applications/dreamy-red-vein-1200.webp",
@@ -1211,7 +1211,7 @@
     },
     {
       "name": "Earth-Rapolano-Ivory",
-      "source": "assets/MekanGörselleri/Earth-Rapolano-Ivory.jpg",
+      "source": "assets/optimized/tone/applications/earth-rapolano-ivory-1600.webp",
       "width": 1250,
       "height": 1667,
       "thumbnail": "assets/optimized/tone/applications/earth-rapolano-ivory-1200.webp",
@@ -1229,7 +1229,7 @@
     },
     {
       "name": "Earth-Travertine-Silver-v2",
-      "source": "assets/MekanGörselleri/Earth-Travertine-Silver-v2.jpg",
+      "source": "assets/optimized/tone/applications/earth-travertine-silver-v2-1600.webp",
       "width": 3325,
       "height": 3500,
       "thumbnail": "assets/optimized/tone/applications/earth-travertine-silver-v2-1200.webp",
@@ -1247,7 +1247,7 @@
     },
     {
       "name": "Earth-Travertine-Silver",
-      "source": "assets/MekanGörselleri/Earth-Travertine-Silver.jpg",
+      "source": "assets/optimized/tone/applications/earth-travertine-silver-1600.webp",
       "width": 4750,
       "height": 5000,
       "thumbnail": "assets/optimized/tone/applications/earth-travertine-silver-1200.webp",
@@ -1265,7 +1265,7 @@
     },
     {
       "name": "Fiori-Di-Bosco",
-      "source": "assets/MekanGörselleri/Fiori-Di-Bosco.jpg",
+      "source": "assets/optimized/tone/applications/fiori-di-bosco-1600.webp",
       "width": 5000,
       "height": 4761,
       "thumbnail": "assets/optimized/tone/applications/fiori-di-bosco-1200.webp",
@@ -1283,7 +1283,7 @@
     },
     {
       "name": "Florence",
-      "source": "assets/MekanGörselleri/Florence.jpg",
+      "source": "assets/optimized/tone/applications/florence-1600.webp",
       "width": 4500,
       "height": 6000,
       "thumbnail": "assets/optimized/tone/applications/florence-1200.webp",
@@ -1301,7 +1301,7 @@
     },
     {
       "name": "Hollywood-Brown",
-      "source": "assets/MekanGörselleri/Hollywood-Brown.jpg",
+      "source": "assets/optimized/tone/applications/hollywood-brown-1600.webp",
       "width": 1583,
       "height": 1583,
       "thumbnail": "assets/optimized/tone/applications/hollywood-brown-1200.webp",
@@ -1319,7 +1319,7 @@
     },
     {
       "name": "Intonaco-White",
-      "source": "assets/MekanGörselleri/Intonaco-White.jpg",
+      "source": "assets/optimized/tone/applications/intonaco-white-1600.webp",
       "width": 4000,
       "height": 2813,
       "thumbnail": "assets/optimized/tone/applications/intonaco-white-1200.webp",
@@ -1337,7 +1337,7 @@
     },
     {
       "name": "Luxury-Cement",
-      "source": "assets/MekanGörselleri/Luxury-Cement.jpg",
+      "source": "assets/optimized/tone/applications/luxury-cement-1600.webp",
       "width": 480,
       "height": 640,
       "thumbnail": "assets/optimized/tone/applications/luxury-cement-1200.webp",
@@ -1355,7 +1355,7 @@
     },
     {
       "name": "Marble-Statuario",
-      "source": "assets/MekanGörselleri/Marble-Statuario.jpg",
+      "source": "assets/optimized/tone/applications/marble-statuario-1600.webp",
       "width": 5500,
       "height": 4125,
       "thumbnail": "assets/optimized/tone/applications/marble-statuario-1200.webp",
@@ -1373,7 +1373,7 @@
     },
     {
       "name": "Mayfair-Vein",
-      "source": "assets/MekanGörselleri/Mayfair-Vein.jpg",
+      "source": "assets/optimized/tone/applications/mayfair-vein-1600.webp",
       "width": 4100,
       "height": 4100,
       "thumbnail": "assets/optimized/tone/applications/mayfair-vein-1200.webp",
@@ -1391,7 +1391,7 @@
     },
     {
       "name": "Olimpo",
-      "source": "assets/MekanGörselleri/Olimpo.jpg",
+      "source": "assets/optimized/tone/applications/olimpo-1600.webp",
       "width": 1250,
       "height": 1667,
       "thumbnail": "assets/optimized/tone/applications/olimpo-1200.webp",
@@ -1409,7 +1409,7 @@
     },
     {
       "name": "Palissandro-v2",
-      "source": "assets/MekanGörselleri/Palissandro-v2.jpg",
+      "source": "assets/optimized/tone/applications/palissandro-v2-1600.webp",
       "width": 3975,
       "height": 5300,
       "thumbnail": "assets/optimized/tone/applications/palissandro-v2-1200.webp",
@@ -1427,7 +1427,7 @@
     },
     {
       "name": "Palissandro-v3",
-      "source": "assets/MekanGörselleri/Palissandro-v3.jpg",
+      "source": "assets/optimized/tone/applications/palissandro-v3-1600.webp",
       "width": 3600,
       "height": 4500,
       "thumbnail": "assets/optimized/tone/applications/palissandro-v3-1200.webp",
@@ -1445,7 +1445,7 @@
     },
     {
       "name": "Palissandro",
-      "source": "assets/MekanGörselleri/Palissandro.jpg",
+      "source": "assets/optimized/tone/applications/palissandro-1600.webp",
       "width": 1143,
       "height": 1333,
       "thumbnail": "assets/optimized/tone/applications/palissandro-1200.webp",
@@ -1463,7 +1463,7 @@
     },
     {
       "name": "Pietra-Nero",
-      "source": "assets/MekanGörselleri/Pietra-Nero.jpg",
+      "source": "assets/optimized/tone/applications/pietra-nero-1600.webp",
       "width": 5000,
       "height": 3750,
       "thumbnail": "assets/optimized/tone/applications/pietra-nero-1200.webp",
@@ -1481,7 +1481,7 @@
     },
     {
       "name": "Port-Laurent",
-      "source": "assets/MekanGörselleri/Port-Laurent.jpg",
+      "source": "assets/optimized/tone/applications/port-laurent-1600.webp",
       "width": 1278,
       "height": 1500,
       "thumbnail": "assets/optimized/tone/applications/port-laurent-1200.webp",
@@ -1499,7 +1499,7 @@
     },
     {
       "name": "Rosso-Lepanto",
-      "source": "assets/MekanGörselleri/Rosso-Lepanto.jpg",
+      "source": "assets/optimized/tone/applications/rosso-lepanto-1600.webp",
       "width": 4500,
       "height": 6000,
       "thumbnail": "assets/optimized/tone/applications/rosso-lepanto-1200.webp",
@@ -1517,7 +1517,7 @@
     },
     {
       "name": "Sarrancolin",
-      "source": "assets/MekanGörselleri/Sarrancolin.jpg",
+      "source": "assets/optimized/tone/applications/sarrancolin-1600.webp",
       "width": 1125,
       "height": 1500,
       "thumbnail": "assets/optimized/tone/applications/sarrancolin-1200.webp",
@@ -1535,7 +1535,7 @@
     },
     {
       "name": "Silver-Roots",
-      "source": "assets/MekanGörselleri/Silver-Roots.jpg",
+      "source": "assets/optimized/tone/applications/silver-roots-1600.webp",
       "width": 2000,
       "height": 1500,
       "thumbnail": "assets/optimized/tone/applications/silver-roots-1200.webp",
@@ -1553,7 +1553,7 @@
     },
     {
       "name": "Taj-Mahal",
-      "source": "assets/MekanGörselleri/Taj-Mahal.jpg",
+      "source": "assets/optimized/tone/applications/taj-mahal-1600.webp",
       "width": 6500,
       "height": 4875,
       "thumbnail": "assets/optimized/tone/applications/taj-mahal-1200.webp",
@@ -1571,7 +1571,7 @@
     },
     {
       "name": "Terra-Rosa",
-      "source": "assets/MekanGörselleri/Terra-Rosa.jpg",
+      "source": "assets/optimized/tone/applications/terra-rosa-1600.webp",
       "width": 3500,
       "height": 4000,
       "thumbnail": "assets/optimized/tone/applications/terra-rosa-1200.webp",

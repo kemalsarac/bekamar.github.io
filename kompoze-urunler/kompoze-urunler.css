@@ -1,5 +1,5 @@
 .composite-page{--composite-ink:#171715;--composite-paper:#efede7;--composite-gold:#c3a777;background:var(--composite-ink);color:var(--composite-paper);font-family:var(--sans,'Manrope',Arial,sans-serif)}
-.composite-page .site-header{background:#171715;color:var(--composite-paper)}.composite-page .site-header .nav a{color:#eee}.composite-editorial{overflow:hidden}
+.composite-editorial{overflow:hidden}
 .composite-editorial .eyebrow{margin:0;color:var(--composite-gold);font-size:10px;letter-spacing:.2em}
 .composite-intro{position:relative;display:flex;min-height:min(680px,76vh);flex-direction:column;justify-content:center;padding:100px clamp(24px,12vw,180px) 90px;background:radial-gradient(ellipse at 78% 52%,rgba(195,167,119,.11),transparent 35%),#171715;animation:composite-rise .9s both}
 .composite-intro h1{max-width:1000px;margin:30px 0 24px;font:400 clamp(58px,9.7vw,138px)/.83 var(--serif,Georgia,serif);letter-spacing:-.045em}.composite-intro h1 em,.composite-outro>p:not(.eyebrow) em{color:#b7a88f;font-weight:400}
