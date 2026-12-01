@@ -17,3 +17,41 @@ __pycache__/
 .edge-cdp-final/
 __pycache__/
 *.pyc
+
+# Temporary files
+.tmp/
+.tmp-*/
+temp/
+tmp/
+
+# Browser and test files
+.edge-cdp*/
+.playwright/
+playwright-report/
+test-results/
+lighthouse-reports/
+
+# Reports
+/reports/
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+
+# Backups
+*.bak
+*.backup
+*.old
+
