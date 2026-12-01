@@ -6,11 +6,12 @@ if (navRoot && megaMenu) {
   const assetPrefix = document.body.dataset.assetPrefix || '';
   const companyPath = document.body.dataset.companyPath || assetPrefix + 'sirketimiz/index.html';
   const optimizedImage = name => assetPrefix + 'assets/optimized/' + name + '.webp';
-  const page = (label, path, photo, imageAlt, description) => ({
-    label, href: assetPrefix + path, image: optimizedImage(photo), imageAlt, description
+  const navigationImage = name => assetPrefix + 'assets/optimized/navigation/' + name;
+  const page = (label, path, image, imageAlt, description) => ({
+    label, href: assetPrefix + path, image, imageAlt, description
   });
   const company = {
-    ...page('Şirketimiz', 'sirketimiz/index.html', 'site/sirketimizimage-clean-800', 'Traverten kemerli mimari mekân',
+    ...page('Şirketimiz', 'sirketimiz/index.html', optimizedImage('site/sirketimizimage-clean-800'), 'Traverten kemerli mimari mekan',
       'BEKAMAR’ın doğal taş ve mimari yüzey alanındaki çalışmalarını tanıyın.'),
     href: companyPath
   };
@@ -25,34 +26,34 @@ if (navRoot && megaMenu) {
       ...company, label: 'Kurumsal', title: 'BEKAMAR', action: 'Şirketimizi Tanıyın',
       items: [
         company,
-        page('Birimlerimiz', 'birimlerimiz/index.html', 'site/subemerkez1-800', 'BEKAMAR depo ve sevkiyat alanı',
+        page('Birimlerimiz', 'birimlerimiz/index.html', optimizedImage('site/subemerkez1-800'), 'BEKAMAR depo ve sevkiyat alanı',
           'BEKAMAR’ın birimlerini ve ilgili ekiplerin iletişim bilgilerini inceleyin.'),
-        page('Şubelerimiz', 'subelerimiz/index.html', 'site/subemerkez2-800', 'BEKAMAR merkez şubesi ve stok sahası',
+        page('Şubelerimiz', 'subelerimiz/index.html', optimizedImage('site/subemerkez2-800'), 'BEKAMAR merkez şubesi ve stok sahası',
           'Şubelerimizin konumlarını ve iletişim bilgilerini bulun.'),
-        page('Haberler', 'haberler/index.html', 'site/dogaltaslar-800', 'Doğal taşın damar dokusu',
+        page('Haberler', 'haberler/index.html', optimizedImage('site/dogaltaslar-800'), 'Doğal taşın damar dokusu',
           'BEKAMAR’dan güncel haberleri ve duyuruları okuyun.')
       ]
     },
     natural: {
-      ...page('Doğal Taşlar', 'dogal-taslar/index.html', 'site/dogaltaslar-800', 'Doğal taş plakasının damarları',
+      ...page('Doğal Taşlar', 'dogal-taslar/index.html', optimizedImage('site/dogaltaslar-800'), 'Doğal taş plakasının damarları',
         'Renkleri, damar yapıları ve dokularıyla doğal taş koleksiyonlarını keşfedin.'),
       action: 'Koleksiyonu İncele', itemAction: 'Koleksiyonu İncele',
       items: [
-        page('Quartzite (Kuvarsit)', 'dogal-taslar/index.html#quartzite', 'natural-stones/quartzite-640', 'Kuvarsit doğal taş uygulaması',
+        page('Quartzite', 'dogal-taslar/index.html#quartzite', navigationImage('quarzite.webp'), 'Kuvarsit doğal taş uygulaması',
           'Belirgin damarları ve sert yapısıyla öne çıkan kuvarsit yüzeyleri keşfedin.'),
-        page('Granit', 'granit/index.html', 'site/granitin-zamansiz-mimarisi-800', 'Granit yüzey uygulaması',
+        page('Granit', 'granit/index.html', optimizedImage('site/granitin-zamansiz-mimarisi-800'), 'Granit yüzey uygulaması',
           'Belirgin mineral dokularıyla granit koleksiyonunu inceleyin.'),
-        page('Mermer', 'mermer/index.html', 'site/mermer-tezgahta-modern-mutfak-naturmortu-800', 'Mermer mutfak tezgâhı',
+        page('Mermer', 'mermer/index.html', navigationImage('mermer.webp'), 'Mermer koleksiyonu',
           'Doğal damar ve renk çeşitliliğiyle mermer yüzeyleri keşfedin.'),
-        page('Onyx', 'onyx/index.html', 'site/iranian-blue-onyx-502-290-502', 'Mavi oniks dokusu',
+        page('Onyx', 'onyx/index.html', navigationImage('onyx.webp'), 'Oniks koleksiyonu',
           'Yarı saydam yapısı ve katmanlı damarlarıyla oniks seçkisini inceleyin.'),
-        page('Traverten', 'traverten/index.html', 'site/traverten-duvarli-modern-salon-800', 'Traverten kaplamalı oturma alanı',
+        page('Traverten', 'traverten/index.html', optimizedImage('site/traverten-duvarli-modern-salon-800'), 'Traverten kaplamalı oturma alanı',
           'Gözenekli dokusu ve sıcak tonlarıyla traverten koleksiyonunu keşfedin.')
       ]
     },
     engineered: {
-      ...page('Markalarımız', 'kompoze-urunler/index.html', 'site/porselenurunler-800', 'Damar desenli porselen yüzey',
-        'Mimari projeler, tezgâhlar ve iç mekânlar için porselen ve kuvars yüzeyleri keşfedin.'),
+      ...page('Markalarımız', 'kompoze-urunler/index.html', optimizedImage('site/porselenurunler-800'), 'Damar desenli porselen yüzey',
+        'Mimari projeler, tezgahlar ve iç mekanlar için porselen ve kuvars yüzeyleri keşfedin.'),
       action: 'Koleksiyonu İncele', itemAction: 'Koleksiyonu İncele',
       items: [
         {
@@ -61,8 +62,8 @@ if (navRoot && megaMenu) {
           imageAlt: 'T-ONE Calacatta Gold porselen mutfak uygulaması',
           children: [
             { label: 'T-ONE', href: `${assetPrefix}kale/#t-one`, image: `${assetPrefix}assets/optimized/tone/applications/calacatta-gold-v2-800.webp`, imageAlt: 'T-ONE Calacatta Gold mutfak adası' },
-            { label: 'Kalesinterflex', href: `${assetPrefix}kale/#kalesinterflex`, image: `${assetPrefix}assets/optimized/tone/applications/pietra-nero-800.webp`, imageAlt: 'Koyu taş dokulu porselen uygulaması' },
-            { label: 'Kalebodur', href: `${assetPrefix}kale/#kalebodur`, image: `${assetPrefix}assets/optimized/tone/applications/taj-mahal-800.webp`, imageAlt: 'Bej taş tonlarında yüzey uygulaması' }
+            { label: 'Kalesinterflex', href: `${assetPrefix}kale/#kalesinterflex`, image: navigationImage('kalesinterflex.webp'), imageAlt: 'Kalesinterflex koleksiyonu' },
+            { label: 'Kalebodur', href: `${assetPrefix}kale/#kalebodur`, image: navigationImage('kalebodur.webp'), imageAlt: 'Kalebodur koleksiyonu' }
           ]
         },
         {
@@ -89,13 +90,13 @@ if (navRoot && megaMenu) {
         },
         {
           label: 'Calisco', href: `${assetPrefix}calisco/index.html`,
-          image: `${assetPrefix}assets/optimized/calisco/products/admira-2101-502.webp`,
-          imageAlt: 'Calisco kuvars yüzey koleksiyonundan Admira',
+          image: navigationImage('calisco.webp'),
+          imageAlt: 'Calisco kuvars yüzey koleksiyonu',
           children: [
             {
               label: 'Calisco', href: `${assetPrefix}calisco/index.html`,
-              image: `${assetPrefix}assets/optimized/calisco/products/admira-2101-502.webp`,
-              imageAlt: 'Calisco kuvars yüzey koleksiyonundan Admira'
+              image: navigationImage('calisco.webp'),
+              imageAlt: 'Calisco kuvars yüzey koleksiyonu'
             },
             {
               label: 'Calia', href: `${assetPrefix}calisco/index.html#koleksiyon`,
@@ -106,13 +107,13 @@ if (navRoot && megaMenu) {
         },
         {
           label: 'Çimstone', href: `${assetPrefix}cimstone/index.html`,
-          image: `${assetPrefix}assets/optimized/cimstone/products/100-hierapolis-502.webp`,
-          imageAlt: 'Çimstone kuvars yüzey koleksiyonundan Hierapolis',
+          image: navigationImage('cimstone.webp'),
+          imageAlt: 'Çimstone kuvars yüzey koleksiyonu',
           children: [
             {
               label: 'ÇİMSTONE', featureKey: 'Çimstone', href: `${assetPrefix}cimstone/index.html?grup=cimstone#koleksiyon`,
-              image: `${assetPrefix}assets/optimized/cimstone/products/100-hierapolis-502.webp`,
-              imageAlt: 'Çimstone kuvars yüzey koleksiyonundan Hierapolis'
+              image: navigationImage('cimstone.webp'),
+              imageAlt: 'Çimstone kuvars yüzey koleksiyonu'
             },
             {
               label: 'EPIQ', href: `${assetPrefix}cimstone/index.html?grup=epiq#koleksiyon`,
@@ -132,7 +133,7 @@ if (navRoot && megaMenu) {
       ...catalogs, label: 'Medya', title: 'BEKAMAR Medya', action: 'Katalogları İncele',
       items: [
         { ...catalogs, action: 'Katalogları İncele' },
-        page('Şube Fotoğrafları', 'sirketimiz/index.html#branchGallery', 'site/subemerkez1-800', 'BEKAMAR şube ve depo alanı',
+        page('Şube Fotoğrafları', 'sirketimiz/index.html#branchGallery', optimizedImage('site/subemerkez1-800'), 'BEKAMAR şube ve depo alanı',
           'Şubelerimizin stok ve sergileme alanlarını fotoğraflarla keşfedin.'),
         { label: 'Video Galeri', unavailable: true, description: 'Video galerisi yakında erişime açılacak.' }
       ]
@@ -154,8 +155,8 @@ if (navRoot && megaMenu) {
     ['optimized/media/751290-cement-light-gray-matte-1024x768-1-28f2d1aa-768.webp', 'Cement Light Gray', '12mm-cement-light-gray-matte-florim-001']
   ];
   const brandFeatures = {
-    KALE: { description: 'Tezgâh, duvar ve zemin için porselen yüzey ve karo koleksiyonlarını keşfedin.', collection: 'kale/#koleksiyon', technical: 'kale/#koleksiyon', specs: { surface: 'Porselen ve seramik', use: 'Tezgâh, duvar ve zemin' } },
-    'T-ONE': { description: 'Mutfak adaları ve çalışma tezgahları için taş dokulu porselen yüzeyler.', technical: 'assets/catalog/2026-T-One-Katalog.pdf', specs: { surface: 'Porselen', use: 'Mutfak tezgâhı ve ada' } },
+    KALE: { description: 'Tezgah, duvar ve zemin için porselen yüzey ve karo koleksiyonlarını keşfedin.', collection: 'kale/#koleksiyon', technical: 'kale/#koleksiyon', specs: { surface: 'Porselen ve seramik', use: 'Tezgah, duvar ve zemin' } },
+    'T-ONE': { description: 'Mutfak adaları ve çalışma tezgahları için taş dokulu porselen yüzeyler.', technical: 'assets/catalog/2026-T-One-Katalog.pdf', specs: { surface: 'Porselen', use: 'Mutfak tezgahı ve ada' } },
     Kalesinterflex: { description: 'Mimari projeler için ince porselen plaka koleksiyonları.', technical: 'kale/#kalesinterflex', specs: { surface: 'İnce porselen plaka' } },
     Kalebodur: { description: 'Mekanları tamamlayan seramik ve porselen karo koleksiyonları.', technical: 'kale/#kalebodur', specs: { surface: 'Seramik ve porselen karo' } },
     Florim: { description: 'Farklı kalınlıklarda porselen yüzeyleri ve mimari koleksiyonları keşfedin.', collection: 'florim/index.html#koleksiyon', technical: 'florim/index.html#kataloglar', specs: { surface: 'Porselen' } },
@@ -185,7 +186,7 @@ if (navRoot && megaMenu) {
       image: `${assetPrefix}assets/optimized/tone/applications/taj-mahal-800.webp`, imageAlt: 'Temsili açık taş tonlarında mutfak uygulaması',
       technical: 'assets/catalog/calisco-digital-katalog.pdf'
     },
-    Çimstone: { description: 'Mutfak tezgahları ve mimari uygulamalar için kuvars yüzey koleksiyonları.', collection: 'cimstone/index.html#koleksiyon', technical: 'cimstone/index.html#cimstone-catalog-title', textures: cimstoneTextures, specs: { surface: 'Kuvars', use: 'Mutfak tezgâhı' } },
+    Çimstone: { description: 'Mutfak tezgahları ve mimari uygulamalar için kuvars yüzey koleksiyonları.', collection: 'cimstone/index.html#koleksiyon', technical: 'cimstone/index.html#cimstone-catalog-title', textures: cimstoneTextures, specs: { surface: 'Kuvars', use: 'Mutfak tezgahı' } },
     EPIQ: { title: 'Çimstone EPIQ', description: 'EPIQ ve Çimstone yüzeyleri için koleksiyon arşivine göz atın.', technical: 'cimstone/index.html#cimstone-catalog-title' },
     'Özel Seriler': { description: 'Florim’in tasarım iş birliklerini ve öne çıkan özel koleksiyonlarını keşfedin.' }
   };

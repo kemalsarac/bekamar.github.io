@@ -40,9 +40,11 @@ def collaboration_main(manifest, grouts):
         )
 
     template = Template((HERE / 'kerakoll-detail.html').read_text(encoding='utf-8'))
+    # The editable fragment lives one directory above the generated page.
+    template = Template(template.template.replace('="../../assets/', '="../../../assets/'))
     return template.substitute(
         logos=image(manifest, 'kerakoll-hero', 'Kerakoll × Florim marka logoları', '',
-                    css_class='series-editorial__logos'),
+                    eager=True, css_class='series-editorial__logos'),
         hero=image(manifest, 'kerakoll-project', 'Kerakoll × Florim iş birliğinin renk ve malzeme sunumu',
                    '(max-width: 700px) 90vw, 544px', eager=True),
         colour_story=image(manifest, 'kerakoll-colour-story', 'SensiColore yüzeyleri ve Fugabella Color derz örnekleri',

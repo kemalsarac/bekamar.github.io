@@ -1,0 +1,9 @@
+Bekamar | Kaynak ar?ivi ve yay?n paketi plan?
+
+Bu plan yaln?zca haz?rl?k i?indir. Hi?bir kaynak ta??nmad? veya silinmedi.
+
+1. media-cleanup-candidates.csv i?indeki SOURCE_ARCHIVE ve BUILD_INPUT sat?rlar?n? proje d???ndaki ar?iv i?in envanter olarak kullan. G?reli yollar, SHA-256 ?zetleri ve ?retim arac? s?r?mleri korunmal?. Yedekten deneme geri y?klemesi yap?lmal?.
+2. ?retim girdilerini ?retim i?lemine salt okunur olarak ba?la. ?retilen WebP/AVIF, katalog JSON ve sayfalar? ayr? bir yay?n klas?r?ne kopyala. Depodaki kaynak dosyalar mevcut konumlar?nda dursun.
+3. Yay?n dosyalar? listesine t?m HTML rotalar?n?, CSS/JS, dinamik katalog JSON verilerini, taray?c? format alternatiflerini, y?ksek ??z?n?rl?kl? yak?nla?t?rma dosyalar?n? ve mevcut PDF/video hedeflerini ekle. Harici canonical URL?lerin yerel yol kar??l?klar?n? da kontrol et.
+4. MANIFEST_REVIEW ve NO_REFERENCE_FOUND sat?rlar?n? ayr? do?rula. JavaScript katalog sekmeleri, filtreler, navigasyon ve yak?nla?t?rma etkile?imleri test edilmeden bu dosyalar? kesin olarak gereksiz sayma.
+5. Ge?ici yay?n klas?r?n? yerel HTTP sunucusunda t?m rotalar, masa?st? ve mobil, katalog PDF ba?lant?lar? ve dinamik medya istekleriyle do?rula. Yaln?zca bu do?rulamadan sonra ve onayla ar?iv ta??ma i?lemini de?erlendir.

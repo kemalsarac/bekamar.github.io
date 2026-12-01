@@ -4,11 +4,12 @@ from hashlib import sha256
 from html import escape
 from io import BytesIO
 import json
+from math import log10
 from pathlib import Path
 import re
 import unicodedata
 
-from PIL import Image, ImageOps
+from PIL import Image, ImageChops, ImageOps, ImageStat
 
 ROOT = Path(__file__).resolve().parents[1]
 KALE = ROOT / "kale"
@@ -80,19 +81,32 @@ def optimize(products, matched):
     return list(shared.values())
 
 
-def plate_preview(media):
+CARD_IMAGE_SIZES = "auto, (max-width: 700px) 46vw, (max-width: 1100px) 30vw, 22vw"
+
+
+def plate_preview(media, *, width_limit=720, fallback=None):
     source = ROOT / media["path"]
     with Image.open(source) as image:
-        image.thumbnail((720, 1440), Image.Resampling.LANCZOS)
+        image.thumbnail((width_limit, width_limit * 2), Image.Resampling.LANCZOS)
         buffer = BytesIO()
-        settings = {"quality": 84, "method": 6}
+        settings = {"quality": 90 if width_limit == 400 else 84, "method": 6}
         if image.info.get("icc_profile"):
             settings["icc_profile"] = image.info["icc_profile"]
         image.save(buffer, format="WEBP", **settings)
         data = buffer.getvalue()
+        if fallback is not None:
+            if image.width >= fallback["width"] or len(data) > (ROOT / fallback["path"]).stat().st_size * .88:
+                return fallback
+            buffer.seek(0)
+            with Image.open(buffer) as decoded:
+                differences = ImageStat.Stat(ImageChops.difference(image.convert("RGB"), decoded.convert("RGB")))
+            mse = sum(channel ** 2 for channel in differences.rms) / 3
+            if (mse and 10 * log10(255 ** 2 / mse) < 38) or max(differences.mean) > 2.5:
+                return fallback
         if len(data) >= source.stat().st_size:
             return media
-        preview = CATALOG.parent / "previews" / source.name
+        folder = "previews-small" if width_limit == 400 else "previews"
+        preview = CATALOG.parent / folder / source.name
         preview.parent.mkdir(parents=True, exist_ok=True)
         preview.write_bytes(data)
         return {"path": preview.relative_to(ROOT).as_posix(), "width": image.width, "height": image.height}
@@ -102,12 +116,20 @@ def image_markup(item, prefix, *, eager=False, preview=False):
     media = item.get("media")
     if not media:
         return '<span class="kale-tone-card__placeholder">Plaka görseli mevcut değil</span>'
+    responsive = ""
     if preview:
-        media = plate_preview(media)
+        plate = media
+        media = plate_preview(plate)
+        small = plate_preview(plate, width_limit=400, fallback=media)
+        if small["width"] < media["width"]:
+            responsive = (
+                f' srcset="{escape(prefix + small["path"])} {small["width"]}w, '
+                f'{escape(prefix + media["path"])} {media["width"]}w" sizes="{CARD_IMAGE_SIZES}"'
+            )
     return (f'<img src="{escape(prefix + media["path"])}" '
             f'width="{media["width"]}" height="{media["height"]}" '
             f'alt="{escape(item["name"] + " plaka görseli") if eager else ""}" '
-            f'loading="{"eager" if eager else "lazy"}" decoding="async">')
+            f'loading="{"eager" if eager else "lazy"}" decoding="async"{responsive}>')
 
 
 def card(item):
@@ -169,7 +191,7 @@ def detail(item, base, header, footer, fonts):
       </dl>
       <div class="kale-tone-detail__actions">
         <a class="btn btn--dark" href="../../../bize-ulasin/index.html">Bekamar’dan bilgi alın</a>
-        <a class="btn btn--dark" href="{escape(item["sourceUrl"])}">Resmi KALE ürün kaydı ↗</a>
+        <a class="btn btn--dark" href="{escape(item["sourceUrl"])}">Resmî KALE ürün kaydı ↗</a>
       </div>
     </div>
   </div>

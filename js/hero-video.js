@@ -8,6 +8,7 @@
   const loadVideo = video => {
     if (video.dataset.loaded) return;
     video.dataset.loaded = 'true';
+    video.querySelectorAll('source[data-src]').forEach(source => { source.src = source.dataset.src; });
     video.preload = 'auto';
     video.load();
     video.play().then(() => {
@@ -16,14 +17,20 @@
       // Keep the hero background visible if playback cannot start.
     });
   };
-  if (!('IntersectionObserver' in window)) {
-    videos.forEach(video => setTimeout(() => loadVideo(video), 120));
-    return;
-  }
-  const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+  const observer = 'IntersectionObserver' in window ? new IntersectionObserver(entries => entries.forEach(entry => {
     if (!entry.isIntersecting) return;
     observer.unobserve(entry.target);
     loadVideo(entry.target);
-  }), {rootMargin: '120px'});
-  videos.forEach(video => observer.observe(video));
+  }), {rootMargin: '120px'}) : null;
+  videos.forEach(video => {
+    const start = () => {
+      if (observer) observer.observe(video);
+      else setTimeout(() => loadVideo(video), 120);
+    };
+    if (video.hasAttribute('data-hero-after-load') && document.readyState !== 'complete') {
+      window.addEventListener('load', start, { once: true });
+    } else {
+      start();
+    }
+  });
 })();

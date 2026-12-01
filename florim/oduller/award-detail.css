@@ -124,8 +124,9 @@
 .series-document__actions{grid-column:2;grid-row:2/4;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:18px}
 .series-document__actions a{display:inline-flex;align-items:center;gap:10px;padding:0 0 7px;border-bottom:1px solid rgba(41,39,35,.34);color:#514b42;text-decoration:none;font:600 9px/1.4 var(--sans,Arial,sans-serif);letter-spacing:.08em;text-transform:uppercase}
 .series-document__actions a:hover{border-color:var(--award-gold);color:var(--award-gold)}
-.series-document iframe{display:block;width:100%;height:clamp(480px,75vh,850px);border:1px solid rgba(41,39,35,.18);background:#e8e4dc}
-@media(max-width:680px){.series-document{padding:48px 0}.series-document__heading{grid-template-columns:1fr;gap:12px}.series-document__heading>.eyebrow,.series-document__heading>p:not(.eyebrow),.series-document__actions{grid-column:1;grid-row:auto}.series-document__actions{justify-content:flex-start;margin-top:7px}.series-document iframe{height:68vh;min-height:440px}}
+.series-document :is(iframe,.series-document__preview){display:block;width:100%;height:clamp(480px,75vh,850px);border:1px solid rgba(41,39,35,.18);background:#e8e4dc}
+.series-document .series-document__preview{display:grid;place-items:center;color:#272523;text-align:center;text-underline-offset:.25em}
+@media(max-width:680px){.series-document{padding:48px 0}.series-document__heading{grid-template-columns:1fr;gap:12px}.series-document__heading>.eyebrow,.series-document__heading>p:not(.eyebrow),.series-document__actions{grid-column:1;grid-row:auto}.series-document__actions{justify-content:flex-start;margin-top:7px}.series-document :is(iframe,.series-document__preview){height:68vh;min-height:440px}}
 
 
 /* Special-series catalog feature: editorial cover preview with direct PDF access. */

@@ -66,10 +66,11 @@ def detail(url, listed_series):
     usage = re.search(r'<ul class=["\']?features-table-usage["\']?>(.*?)</ul>', markup, re.S)
     if usage:
         tech["Kullanım yerleri"] = [clean(tag) for tag in re.findall(r"<span>(.*?)</span>", usage[1])]
+    plain_a = str.maketrans("aA", "aA")
     if "Bünye" in tech:
-        tech["Bünye"] = tech["Bünye"].replace("Tezgahı", "Tezgâhı").replace("Mekan", "Mekân")
+        tech["Bünye"] = tech["Bünye"].translate(plain_a)
     if "Kullanım yerleri" in tech:
-        tech["Kullanım yerleri"] = [place.replace("Mekan", "Mekân") for place in tech["Kullanım yerleri"]]
+        tech["Kullanım yerleri"] = [place.translate(plain_a) for place in tech["Kullanım yerleri"]]
 
     def quantity(key, unit):
         value = product.get(key) or {}

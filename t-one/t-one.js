@@ -68,7 +68,7 @@
   const brandIntro = document.querySelector('[data-brand-intro]');
   const brandButtons = [...document.querySelectorAll('[data-brand]')];
   const brandCopy = {
-    'T-One': '<p class="eyebrow">T-ONE / PORSELEN TEZGÂH</p><p>T-ONE porselen tezgâhlar&#305; Kalebodur porselen plakadan &#252;retilir. &#220;retici dok&#252;man&#305;nda 12 mm nominal kal&#305;nl&#305;k ve 160 &#215; 320 cm rektifiyeli ebat belirtilir; projede g&#252;ncel &#252;r&#252;n belgesini kontrol edin.</p>',
+    'T-One': '<p class="eyebrow">T-ONE / PORSELEN TEZGAH</p><p>T-ONE porselen tezgahlar&#305; Kalebodur porselen plakadan &#252;retilir. &#220;retici dok&#252;man&#305;nda 12 mm nominal kal&#305;nl&#305;k ve 160 &#215; 320 cm rektifiyeli ebat belirtilir; projede g&#252;ncel &#252;r&#252;n belgesini kontrol edin.</p>',
     'Kale': '<p class="eyebrow">KALE / BANYO &#220;R&#220;NLER&#304;</p><p>Kale; lavabo, klozet, armat&#252;r, du&#351; sistemi, banyo mobilyas&#305; ve tamamlay&#305;c&#305; &#252;r&#252;n gruplar&#305; sunar. A&#351;a&#287;&#305;daki se&#231;kide &#252;r&#252;n kodu ve &#252;retici sayfas&#305;nda do&#287;rulanabilen bilgiler g&#246;sterilir.</p>',
     'Kalebodur': '<p class="eyebrow">KALEBODUR / SERAM&#304;K VE PORSELEN</p><p>Kalebodur &#252;r&#252;n gam&#305;nda karo ve b&#252;y&#252;k ebatl&#305; porselen y&#252;zeyler bulunur. &#220;retici marka sayfas&#305; farkl&#305; &#252;r&#252;n aileleri i&#231;in 2&#8211;20 mm kal&#305;nl&#305;k ve 120 &#215; 120 ile 160 &#215; 320 cm aras&#305;nda formatlar listeler; her &#252;r&#252;n&#252;n &#246;l&#231;&#252;s&#252; ve teknik niteli&#287;i kendi kayd&#305;nda ayr&#305;ca belirtilir.</p>',
   };
@@ -117,7 +117,7 @@
       ? `srcset="${assetUrl(image.smallThumbnail)} ${image.smallThumbnailWidth}w, ${assetUrl(image.thumbnail)} ${image.thumbnailWidth}w"`
       : '';
     const productLabel = activeBrand === 'T-One'
-      ? escapeHtml(product.name).replace(/\b(?:Anthracite|Beige|Cityscape|Collection|Constantinople|Greige|Highway|Industrial|Innovation|Ivory|Light|Line|Massive|Mayfair|Metallic|Silver|Travertine|Unique|Vein|White)\b/g, '<span lang="en">$&</span>')
+      ? escapeHtml(product.name).replace(/\b(?:Anthracite|Beige|Calcario|Caldia|Cityscape|Collection|Constantinople|Denise|Di|Fiori|Greige|Highway|Imperiale|Industrial|Innovation|Ivory|Light|Line|Massive|Mayfair|Metallic|Olimpo|Palissandro|Patagonia|Pietra|Quarzite|Sarrancolin|Silver|Statuario|Travertine|Unique|Vein|Viola|White)\b/g, '<span lang="en">$&</span>')
       : escapeHtml(product.name);
     return `<a class="tone-product-card" href="?urun=${encodeURIComponent(product.slug)}" data-product-link="${escapeHtml(product.slug)}" aria-label="${escapeHtml(product.name)} ürününü incele">
       <span class="tone-product-card__image"><img src="${assetUrl(image.thumbnail)}" ${cardSrcset} sizes="${escapeHtml(image.sizes || '(max-width: 680px) 46vw, 22vw')}" width="${image.thumbnailWidth}" height="${image.thumbnailHeight}" alt="${escapeHtml(product.imageAlt || product.name)}" loading="lazy" decoding="async"></span>
@@ -188,7 +188,7 @@
     const nextProducts = relatedProducts.slice(productIndex + 1, productIndex + 5);
     const otherProducts = nextProducts.length ? nextProducts : relatedProducts.slice(Math.max(0, productIndex - 4), productIndex);
     const galleryMarkup = applications.length
-      ? `<div class="tone-detail__gallery${applications.length === 1 ? ' tone-detail__gallery--single' : ''}" aria-label="${escapeHtml(product.name)} mekân uygulamaları">${applications.map((application, index) => `<button type="button" data-lightbox-kind="application" data-image-index="${index}" aria-label="${escapeHtml(product.name)} mekân görselini büyüt"><img src="${assetUrl(application.thumbnail)}" width="${application.thumbnailWidth}" height="${application.thumbnailHeight}" alt="${escapeHtml(product.name)} taşının mekân uygulaması" loading="lazy" decoding="async"></button>`).join('')}</div>`
+      ? `<div class="tone-detail__gallery${applications.length === 1 ? ' tone-detail__gallery--single' : ''}" aria-label="${escapeHtml(product.name)} mekan uygulamaları">${applications.map((application, index) => `<button type="button" data-lightbox-kind="application" data-image-index="${index}" aria-label="${escapeHtml(product.name)} mekan görselini büyüt"><img src="${assetUrl(application.thumbnail)}" width="${application.thumbnailWidth}" height="${application.thumbnailHeight}" alt="${escapeHtml(product.name)} taşının mekan uygulaması" loading="lazy" decoding="async"></button>`).join('')}</div>`
       : '';
     const applicationImage = application => `<img src="${assetUrl(application.detailWebp || application.thumbnail)}" width="${application.width || application.thumbnailWidth}" height="${application.height || application.thumbnailHeight}" alt="${escapeHtml(product.name)} taşının uygulama görseli" decoding="async">`;
     const applicationButton = (application, index) => `<button type="button" data-lightbox-kind="application" data-image-index="${index}" aria-label="${escapeHtml(product.name)} uygulama görselini büyüt">${applicationImage(application)}</button>`;
@@ -222,7 +222,7 @@
     const applicationLabel = isEpiq ? 'Uygulama görsellerini gör' : showSingleApplication ? 'Uygulama görselini görüntüle' : 'Uygulama görsellerini göster';
     const applicationsMarkup = sharesApplicationStage
       ? (applications.length ? `<div class="tone-detail__applications"><button class="tone-detail__applications-toggle" type="button" data-toggle-applications aria-pressed="${showingApplications}">${showingApplications ? 'Plaka görselini göster' : applicationLabel} <span aria-hidden="true">${showingApplications ? '↶' : '+'}</span></button>${applicationNavigation}</div>` : '')
-      : applications.length ? `<div class="tone-detail__applications"><p class="eyebrow">Mekân uygulamaları</p>${galleryMarkup}</div>` : '';
+      : applications.length ? `<div class="tone-detail__applications"><p class="eyebrow">Mekan uygulamaları</p>${galleryMarkup}</div>` : '';
     const productVisual = sharesApplicationStage && showingApplications
       ? applicationStageMarkup
       : `<button class="tone-detail__image-button" type="button" data-lightbox-kind="product" aria-label="${escapeHtml(product.name)} görselini büyüt" style="display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in"><img class="tone-detail__main" src="${assetUrl(image.thumbnail)}" width="${image.thumbnailWidth}" height="${image.thumbnailHeight}" alt="${escapeHtml(product.name)} ${escapeHtml(productNoun)} dokusu" decoding="async"></button>`;
@@ -268,7 +268,7 @@
     const image = kind === 'application' ? product.applications[index] : product.mainImage;
     if (!image) return;
     const alt = kind === 'application'
-      ? `${product.name} taşının mekân uygulaması`
+      ? `${product.name} taşının mekan uygulaması`
       : `${product.name} ${productNoun} görseli`;
     const avif = image.detailAvif
       ? `<source type="image/avif" srcset="${assetUrl(image.detailAvif)}">`
