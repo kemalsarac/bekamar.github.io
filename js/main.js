@@ -9,7 +9,7 @@ const stones = [
   { name:'Elazığ Vişne', note:'Derin zemini ve ince damarlarıyla dramatik bir sahne kurar.', img:'assets/images/elazıg_visne.webp', applicationImg:'assets/optimized/media/elazigvisne1-d055058e-1402.webp', bg:stone(70,'#2b2a28','rgba(220,210,190,.35)','#555049') },
   { name:'Panda White', lang:'en', note:'Sıcak tonları ve doğal gözenekli dokusuyla ferah mekanlar yaratır.', img:'assets/images/pandawhite.webp', applicationImg:'assets/optimized/site/new-pandawhite-1448.webp', bg:stone(95,'#d8c7a8','rgba(150,120,80,.4)','#b49c78') },
   { name:'Carrara', note:'Yumuşak geçişleriyle sakin ve zarif yüzeyler sunar.', img:'assets/images/carrarawhite.webp', applicationImg:'assets/optimized/site/new-carrara-1534.webp', bg:stone(120,'#e0d5c3','rgba(130,110,85,.3)','#bfae94') },
-  { name:'Avakado', note:'Işığı geçiren yoğun dokusuyla özel projelere değer katar.', img:'assets/images/avakadourun.webp', applicationImg:'assets/optimized/media/avakado1-967fd8ad-1400.webp', bg:stone(50,'#46564b','rgba(210,225,205,.35)','#2c382f') },
+  { name:'Avocado', note:'Işığı geçiren yoğun dokusuyla özel projelere değer katar.', img:'assets/images/avakadourun.webp', applicationImg:'assets/optimized/media/avakado1-967fd8ad-1400.webp', bg:stone(50,'#46564b','rgba(210,225,205,.35)','#2c382f') },
   { name:'Bal Onyx', note:'Zamansız zarafetiyle mekanlara benzersiz bir karakter kazandırır.', img:'assets/images/bal-onyx_536_485.jpg', applicationImg:'assets/optimized/site/new-onyx-1448.webp', bg:stone(65,'#d9c9b0','rgba(110,80,50,.55)','#a89478') }
 ];
 const apps = [

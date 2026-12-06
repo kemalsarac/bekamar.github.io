@@ -10,9 +10,18 @@
   const turnstileContainer = form.querySelector('[data-contact-turnstile]');
   const params = new URLSearchParams(window.location.search);
   const requestedStone = params.get('urun')?.trim().slice(0, 100);
-  if (params.get('konu') === 'granit' && requestedStone) {
+  const stoneCategories = { quartzite: 'Kuvarsit', granit: 'Granit', mermer: 'Mermer', traverten: 'Traverten', onyx: 'Onyx' };
+  const stoneTopic = params.get('konu');
+  if (Object.hasOwn(stoneCategories, stoneTopic) && form.elements.namedItem('topic')?.options) {
+    const stoneCategory = stoneCategories[stoneTopic];
     form.elements.namedItem('topic').value = 'Doğal taş ürünleri';
-    form.elements.namedItem('message').value = `Granit ürünü hakkında bilgi almak istiyorum: ${requestedStone}`;
+    if (params.get('talep') === 'numune') {
+      form.elements.namedItem('message').value = `${stoneCategory} koleksiyonu için numune ve ürün bilgisi almak istiyorum.`;
+    } else if (requestedStone) {
+      form.elements.namedItem('message').value = `${stoneCategory} ürünü hakkında bilgi almak istiyorum: ${requestedStone}`;
+    } else {
+      form.elements.namedItem('message').value = `${stoneCategory} koleksiyonu hakkında bilgi almak istiyorum.`;
+    }
   }
   if (params.get('konu') === 'florim') {
     form.elements.namedItem('topic').value = 'Proje ve fiyat teklifi';

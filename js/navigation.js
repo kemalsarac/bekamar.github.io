@@ -39,13 +39,13 @@ if (navRoot && megaMenu) {
         'Renkleri, damar yapıları ve dokularıyla doğal taş koleksiyonlarını keşfedin.'),
       action: 'Koleksiyonu İncele', itemAction: 'Koleksiyonu İncele',
       items: [
-        page('Quartzite', 'dogal-taslar/index.html#quartzite', navigationImage('quarzite.webp'), 'Kuvarsit doğal taş uygulaması',
+        page('Kuvarsit', 'quartzite/index.html', navigationImage('quarzite.webp'), 'Kuvarsit doğal taş uygulaması',
           'Belirgin damarları ve sert yapısıyla öne çıkan kuvarsit yüzeyleri keşfedin.'),
         page('Granit', 'granit/index.html', optimizedImage('site/granitin-zamansiz-mimarisi-800'), 'Granit yüzey uygulaması',
           'Belirgin mineral dokularıyla granit koleksiyonunu inceleyin.'),
         page('Mermer', 'mermer/index.html', navigationImage('mermer.webp'), 'Mermer koleksiyonu',
           'Doğal damar ve renk çeşitliliğiyle mermer yüzeyleri keşfedin.'),
-        page('Onyx', 'onyx/index.html', navigationImage('onyx.webp'), 'Oniks koleksiyonu',
+        page('Oniks', 'onyx/index.html', navigationImage('onyx.webp'), 'Oniks koleksiyonu',
           'Yarı saydam yapısı ve katmanlı damarlarıyla oniks seçkisini inceleyin.'),
         page('Traverten', 'traverten/index.html', optimizedImage('site/traverten-duvarli-modern-salon-800'), 'Traverten kaplamalı oturma alanı',
           'Gözenekli dokusu ve sıcak tonlarıyla traverten koleksiyonunu keşfedin.')
@@ -281,7 +281,7 @@ if (navRoot && megaMenu) {
     const head = document.createElement('div');
     head.className = 'brand-mega';
     head.innerHTML = `<ul class="brand-mega__list" aria-label="${data.label}">${renderDesktopItems(data.items)}</ul>
-      <section class="brand-mega__feature" aria-label="Menü önizlemesi">${renderFeature(data, data)}</section>`;
+      <section class="brand-mega__feature" aria-label="Menü ön izlemesi">${renderFeature(data, data)}</section>`;
     trigger.after(megaMenu);
     megaMenu.replaceChildren(head);
     megaMenu.style.setProperty('--mega-top', `${Math.round(header.getBoundingClientRect().bottom)}px`);

@@ -213,7 +213,7 @@
   },
   {
     "id": "bekamar-onyx",
-    "title": "Renkleriyle Büyüleyen Bekamar Onyx",
+    "title": "Renkleriyle Büyüleyen Bekamar Oniks",
     "category": [
       "guide",
       "design"
@@ -221,12 +221,12 @@
     "categoryLabel": "DOĞAL TAŞ REHBERİ · MİMARİ VE TASARIM",
     "image": "Aydınlık Oniks Duvarlı Lüks Salon.webp",
     "alt": "Oniks taş duvarın aydınlattığı lüks salon",
-    "excerpt": "Onyx: Işığın Doğal Taşla Buluştuğu Zamansız Tasarımlar",
+    "excerpt": "Oniks: Işığın Doğal Taşla Buluştuğu Zamansız Tasarımlar",
     "blocks": [
       {
         "type": "heading",
         "level": 2,
-        "text": "Onyx: Işığın Doğal Taşla Buluştuğu Zamansız Tasarımlar"
+        "text": "Oniks: Işığın Doğal Taşla Buluştuğu Zamansız Tasarımlar"
       },
       {
         "type": "heading",
@@ -241,7 +241,7 @@
       {
         "type": "heading",
         "level": 3,
-        "text": "Onyx Nedir? Doğal Taşın Işıkla Buluşan Hali"
+        "text": "Oniks Nedir? Doğal Taşın Işıkla Buluşan Hali"
       },
       {
         "type": "paragraph",
@@ -271,7 +271,7 @@
       {
         "type": "heading",
         "level": 3,
-        "text": "İç Mekan Tasarımında Onyx Kullanımı"
+        "text": "İç Mekan Tasarımında Oniks Kullanımı"
       },
       {
         "type": "paragraph",
@@ -744,7 +744,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Bekamar, doğal taşların zamansız estetiğini ve kompoze yüzeylerin sunduğu modern seçenekleri geniş ürün yelpazesinde bir araya getiriyor. Mermer, granit, onyx, traverten ve kuvars yüzeylerden oluşan koleksiyonuyla farklı mimari ihtiyaçlara yönelik çözümler sunan Bekamar, doğadan ilham alan tasarımları yaşam alanlarıyla buluşturuyor. Doğru malzeme seçimi, estetik bütünlük ve işlevselliğin bir araya geldiği projelerde doğal ve kompoze taşlar, mekanlara özgün bir kimlik ve kalıcı değer kazandırıyor."
+        "text": "Bekamar, doğal taşların zamansız estetiğini ve kompoze yüzeylerin sunduğu modern seçenekleri geniş ürün yelpazesinde bir araya getiriyor. Mermer, granit, oniks, traverten ve kuvars yüzeylerden oluşan koleksiyonuyla farklı mimari ihtiyaçlara yönelik çözümler sunan Bekamar, doğadan ilham alan tasarımları yaşam alanlarıyla buluşturuyor. Doğru malzeme seçimi, estetik bütünlük ve işlevselliğin bir araya geldiği projelerde doğal ve kompoze taşlar, mekanlara özgün bir kimlik ve kalıcı değer kazandırıyor."
       }
     ],
     "sourcePage": 15
@@ -848,7 +848,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Yerkabuğunda doğal olarak bulunan uranyum, toryum ve potasyum-40 gibi radyoaktif elementler, farklı kayaç türlerinin mineral yapısında değişen oranlarda yer alabiliyor. Granit, oluşum süreci ve mineral bileşimi nedeniyle bu elementlerin belirli miktarlarını içerebilen doğal taşlardan biridir. Özellikle feldispat, mika ve bazı yardımcı mineraller, granitin doğal radyoaktivite özelliklerine katkıda bulunabilir."
+        "text": "Yer kabuğunda doğal olarak bulunan uranyum, toryum ve potasyum-40 gibi radyoaktif elementler, farklı kayaç türlerinin mineral yapısında değişen oranlarda yer alabiliyor. Granit, oluşum süreci ve mineral bileşimi nedeniyle bu elementlerin belirli miktarlarını içerebilen doğal taşlardan biridir. Özellikle feldispat, mika ve bazı yardımcı mineraller, granitin doğal radyoaktivite özelliklerine katkıda bulunabilir."
       },
       {
         "type": "paragraph",
@@ -863,7 +863,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Radon, doğal radyoaktif bozunma süreçleri sonucunda oluşan, renksiz ve kokusuz bir gazdır. Yerkabuğunda bulunan uranyumun bozunma zincirinde yer alan radyum-226'nın radyoaktif bozunmasıyla radon-222 meydana gelir. Bu gaz, toprak ve kayaçların içerisindeki boşluklardan hareket ederek çevreye yayılabilir."
+        "text": "Radon, doğal radyoaktif bozunma süreçleri sonucunda oluşan, renksiz ve kokusuz bir gazdır. Yer kabuğunda bulunan uranyumun bozunma zincirinde yer alan radyum-226'nın radyoaktif bozunmasıyla radon-222 meydana gelir. Bu gaz, toprak ve kayaçların içerisindeki boşluklardan hareket ederek çevreye yayılabilir."
       },
       {
         "type": "paragraph",
