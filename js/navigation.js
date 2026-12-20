@@ -4,17 +4,17 @@ const navRoot = document.getElementById('nav');
 const megaMenu = document.getElementById('megaMenu');
 if (navRoot && megaMenu) {
   const assetPrefix = document.body.dataset.assetPrefix || '';
-  const companyPath = document.body.dataset.companyPath || assetPrefix + 'sirketimiz/index.html';
   const optimizedImage = name => assetPrefix + 'assets/optimized/' + name + '.webp';
   const navigationImage = name => assetPrefix + 'assets/optimized/navigation/' + name;
   const page = (label, path, image, imageAlt, description) => ({
     label, href: assetPrefix + path, image, imageAlt, description
   });
-  const company = {
-    ...page('Şirketimiz', 'sirketimiz/index.html', optimizedImage('site/sirketimizimage-clean-800'), 'Traverten kemerli mimari mekan',
-      'BEKAMAR’ın doğal taş ve mimari yüzey alanındaki çalışmalarını tanıyın.'),
-    href: companyPath
-  };
+  // Kurumsal currently links directly to the company page on desktop and mobile.
+  for (const link of navRoot.querySelectorAll('a[data-menu="corporate"]')) {
+    link.removeAttribute('data-menu');
+    link.removeAttribute('aria-expanded');
+    link.removeAttribute('aria-controls');
+  }
   const catalogs = {
     label: 'Kataloglar', href: assetPrefix + 'kataloglar/index.html',
     image: assetPrefix + 'assets/optimized/media/mimari-katalog-7baa0923-400.webp',
@@ -22,31 +22,19 @@ if (navRoot && megaMenu) {
     description: 'Doğal taş, porselen ve kuvars yüzey kataloglarına göz atın.'
   };
   const menuData = {
-    corporate: {
-      ...company, label: 'Kurumsal', title: 'BEKAMAR', action: 'Şirketimizi Tanıyın',
-      items: [
-        company,
-        page('Birimlerimiz', 'birimlerimiz/index.html', optimizedImage('site/subemerkez1-800'), 'BEKAMAR depo ve sevkiyat alanı',
-          'BEKAMAR’ın birimlerini ve ilgili ekiplerin iletişim bilgilerini inceleyin.'),
-        page('Şubelerimiz', 'subelerimiz/index.html', optimizedImage('site/subemerkez2-800'), 'BEKAMAR merkez şubesi ve stok sahası',
-          'Şubelerimizin konumlarını ve iletişim bilgilerini bulun.'),
-        page('Haberler', 'haberler/index.html', optimizedImage('site/dogaltaslar-800'), 'Doğal taşın damar dokusu',
-          'BEKAMAR’dan güncel haberleri ve duyuruları okuyun.')
-      ]
-    },
     natural: {
       ...page('Doğal Taşlar', 'dogal-taslar/index.html', optimizedImage('site/dogaltaslar-800'), 'Doğal taş plakasının damarları',
         'Renkleri, damar yapıları ve dokularıyla doğal taş koleksiyonlarını keşfedin.'),
       action: 'Koleksiyonu İncele', itemAction: 'Koleksiyonu İncele',
       items: [
-        page('Kuvarsit', 'quartzite/index.html', navigationImage('quarzite.webp'), 'Kuvarsit doğal taş uygulaması',
-          'Belirgin damarları ve sert yapısıyla öne çıkan kuvarsit yüzeyleri keşfedin.'),
+        page('Quarzite', 'quartzite/index.html', navigationImage('quarzite.webp'), 'Quarzite doğal taş uygulaması',
+          'Belirgin damarları ve sert yapısıyla öne çıkan Quarzite yüzeyleri keşfedin.'),
         page('Granit', 'granit/index.html', optimizedImage('site/granitin-zamansiz-mimarisi-800'), 'Granit yüzey uygulaması',
           'Belirgin mineral dokularıyla granit koleksiyonunu inceleyin.'),
         page('Mermer', 'mermer/index.html', navigationImage('mermer.webp'), 'Mermer koleksiyonu',
           'Doğal damar ve renk çeşitliliğiyle mermer yüzeyleri keşfedin.'),
-        page('Oniks', 'onyx/index.html', navigationImage('onyx.webp'), 'Oniks koleksiyonu',
-          'Yarı saydam yapısı ve katmanlı damarlarıyla oniks seçkisini inceleyin.'),
+        page('Onyx', 'onyx/index.html', navigationImage('onyx.webp'), 'Onyx koleksiyonu',
+          'Yarı saydam yapısı ve katmanlı damarlarıyla Onyx seçkisini inceleyin.'),
         page('Traverten', 'traverten/index.html', optimizedImage('site/traverten-duvarli-modern-salon-800'), 'Traverten kaplamalı oturma alanı',
           'Gözenekli dokusu ve sıcak tonlarıyla traverten koleksiyonunu keşfedin.')
       ]
@@ -133,8 +121,7 @@ if (navRoot && megaMenu) {
       ...catalogs, label: 'Medya', title: 'BEKAMAR Medya', action: 'Katalogları İncele',
       items: [
         { ...catalogs, action: 'Katalogları İncele' },
-        page('Şube Fotoğrafları', 'sirketimiz/index.html#branchGallery', optimizedImage('site/subemerkez1-800'), 'BEKAMAR şube ve depo alanı',
-          'Şubelerimizin stok ve sergileme alanlarını fotoğraflarla keşfedin.'),
+        { label: 'Şube Fotoğrafları', unavailable: true, description: 'Şube fotoğrafları yakında erişime açılacak.' },
         { label: 'Video Galeri', unavailable: true, description: 'Video galerisi yakında erişime açılacak.' }
       ]
     }
@@ -221,17 +208,19 @@ if (navRoot && megaMenu) {
     const href = feature.collection ? assetPrefix + feature.collection : item.href;
     return `<div class="brand-mega__hero${(feature.image ? feature : data).showFullImage ? ' brand-mega__hero--full' : ''}">
       <img class="brand-mega__photo" src="${image}" alt="${feature.imageAlt || data.imageAlt}" decoding="async">
-      <div class="brand-mega__copy"><h3>${feature.title || item.label}</h3>
+      <div class="brand-mega__copy"><h3${stoneLang(item)}>${feature.title || item.label}</h3>
       <p class="brand-mega__description">${feature.description}</p>
       ${href ? `<div class="brand-mega__actions"><a href="${href}">${feature.action || data.itemAction || 'İncele'}</a>
       ${feature.technical ? `<a href="${assetPrefix + feature.technical}">Teknik Detaylar</a>` : ''}</div>` : ''}</div></div>
       <div class="brand-mega__strip">${textures ? `<div class="brand-mega__textures">${textures}</div>` : ''}${facts ? `<dl class="brand-mega__facts">${facts}</dl>` : ''}</div>`;
   }
 
+  const stoneLang = item => ['Quarzite', 'Onyx'].includes(item.label) ? ' lang="en"' : '';
+
   function renderDesktopItems(items) {
     const link = (item, id, childrenId) => item.unavailable
       ? `<span class="menu-link--unavailable" data-preview="${id}">${item.label}<small>Yakında</small></span>`
-      : `<a href="${item.href}" data-preview="${id}"${childrenId ? ` aria-expanded="false" aria-controls="${childrenId}"` : ''}>${item.label}${childrenId ? chevron : ''}</a>`;
+      : `<a${stoneLang(item)} href="${item.href}" data-preview="${id}"${childrenId ? ` aria-expanded="false" aria-controls="${childrenId}"` : ''}>${item.label}${childrenId ? chevron : ''}</a>`;
     itemsById = new Map();
     return items.map((item, index) => {
       const id = String(index);
@@ -307,10 +296,10 @@ if (navRoot && megaMenu) {
   function renderMobileItems(items) {
     return items.map(item => {
       if (item.unavailable) return `<li><span class="menu-link--unavailable">${item.label}<small>Yakında</small></span></li>`;
-      const link = `<a href="${item.href}">${item.label}</a>`;
+      const link = `<a${stoneLang(item)} href="${item.href}">${item.label}</a>`;
       return item.children?.length
         ? `<li><details name="nav-collections"><summary>${item.label}${chevron}</summary>
-          <ul><li><a href="${item.href}">${item.label} sayfası</a></li>${renderMobileItems(item.children)}</ul></details></li>`
+          <ul><li><a${stoneLang(item)} href="${item.href}">${item.label} sayfası</a></li>${renderMobileItems(item.children)}</ul></details></li>`
         : `<li>${link}</li>`;
     }).join('');
   }

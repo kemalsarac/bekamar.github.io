@@ -242,20 +242,20 @@
   },
   {
     "id": "bekamar-onyx",
-    "title": "Renkleriyle Büyüleyen Bekamar Oniks",
+    "title": "Renkleriyle Büyüleyen Bekamar Onyx",
     "category": [
       "guide",
       "design"
     ],
     "categoryLabel": "DOĞAL TAŞ REHBERİ · MİMARİ VE TASARIM",
     "image": "Aydınlık Oniks Duvarlı Lüks Salon.webp",
-    "alt": "Oniks taş duvarın aydınlattığı lüks salon",
-    "excerpt": "Oniks: Işığın Doğal Taşla Buluştuğu Zamansız Tasarımlar",
+    "alt": "Onyx taş duvarın aydınlattığı lüks salon",
+    "excerpt": "Onyx: Işığın Doğal Taşla Buluştuğu Zamansız Tasarımlar",
     "blocks": [
       {
         "type": "heading",
         "level": 2,
-        "text": "Oniks: Işığın Doğal Taşla Buluştuğu Zamansız Tasarımlar"
+        "text": "Onyx: Işığın Doğal Taşla Buluştuğu Zamansız Tasarımlar"
       },
       {
         "type": "heading",
@@ -270,7 +270,7 @@
       {
         "type": "heading",
         "level": 3,
-        "text": "Oniks Nedir? Doğal Taşın Işıkla Buluşan Hali"
+        "text": "Onyx Nedir? Doğal Taşın Işıkla Buluşan Hali"
       },
       {
         "type": "paragraph",
@@ -300,7 +300,7 @@
       {
         "type": "heading",
         "level": 3,
-        "text": "İç Mekan Tasarımında Oniks Kullanımı"
+        "text": "İç Mekan Tasarımında Onyx Kullanımı"
       },
       {
         "type": "paragraph",
@@ -773,7 +773,7 @@
       {
         "type": "paragraph",
         "level": 3,
-        "text": "Bekamar, doğal taşların zamansız estetiğini ve kompoze yüzeylerin sunduğu modern seçenekleri geniş ürün yelpazesinde bir araya getiriyor. Mermer, granit, oniks, traverten ve kuvars yüzeylerden oluşan koleksiyonuyla farklı mimari ihtiyaçlara yönelik çözümler sunan Bekamar, doğadan ilham alan tasarımları yaşam alanlarıyla buluşturuyor. Doğru malzeme seçimi, estetik bütünlük ve işlevselliğin bir araya geldiği projelerde doğal ve kompoze taşlar, mekanlara özgün bir kimlik ve kalıcı değer kazandırıyor."
+        "text": "Bekamar, doğal taşların zamansız estetiğini ve kompoze yüzeylerin sunduğu modern seçenekleri geniş ürün yelpazesinde bir araya getiriyor. Mermer, granit, Onyx, traverten ve kuvars yüzeylerden oluşan koleksiyonuyla farklı mimari ihtiyaçlara yönelik çözümler sunan Bekamar, doğadan ilham alan tasarımları yaşam alanlarıyla buluşturuyor. Doğru malzeme seçimi, estetik bütünlük ve işlevselliğin bir araya geldiği projelerde doğal ve kompoze taşlar, mekanlara özgün bir kimlik ve kalıcı değer kazandırıyor."
       }
     ],
     "sourcePage": 15

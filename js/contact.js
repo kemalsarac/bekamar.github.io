@@ -39,7 +39,7 @@
       feedback.textContent = 'Ürün bilgisi alınamadı. Genel iletişim formunu kullanabilirsiniz.';
     }).finally(() => { submitButton.disabled = false; });
   } else if (page === 'bize-ulasin' && !params.has('productId') && !params.has('urun')) {
-    const categories = { quartzite: 'Kuvarsit', granit: 'Granit', mermer: 'Mermer', traverten: 'Traverten', onyx: 'Onyx' };
+    const categories = { quartzite: 'Quarzite', granit: 'Granit', mermer: 'Mermer', traverten: 'Traverten', onyx: 'Onyx' };
     const subject = params.get('konu');
     if (Object.hasOwn(categories, subject)) {
       form.elements.message.value = categories[subject] + (params.get('talep') === 'numune'

@@ -56,6 +56,11 @@ function renderCol() {
   name.lang = s.lang || document.documentElement.lang;
   name.textContent = s.name; $('colNote').textContent = s.note; $('colIdx').textContent = `0${c + 1} / 0${stones.length}`;
   [...thumbsEl.children].forEach((b, i) => b.setAttribute('aria-current', i === c));
+  if (matchMedia('(max-width: 860px)').matches && thumbsEl.scrollWidth > thumbsEl.clientWidth) {
+    const selected = thumbsEl.children[c];
+    thumbsEl.scrollLeft = selected.offsetLeft - thumbsEl.firstElementChild.offsetLeft
+      - (thumbsEl.clientWidth - selected.offsetWidth) / 2;
+  }
 }
 $('cPrev').onclick = () => { c = mod(c - 1, stones.length); renderCol(); };
 $('cNext').onclick = () => { c = mod(c + 1, stones.length); renderCol(); };

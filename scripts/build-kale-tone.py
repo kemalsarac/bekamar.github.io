@@ -235,7 +235,7 @@ def main():
     base = re.search(r'<link rel="canonical" href="([^"]+)">', page)[1]
     header = re.search(r'<header class="site-header.*?</header><div class="mega-menu".*?</div>', page, re.S)[0]
     footer = re.search(r'<footer class="site-footer.*?</footer>', page, re.S)[0]
-    fonts = '<link rel="icon" type="image/webp" href="../../../assets/optimized/site/bekamarlogo-transparent-800.webp"><link href="../../../assets/fonts/regular.css" rel="stylesheet">'
+    fonts = '<link rel="icon" type="image/svg+xml" href="../../../assets/favicon.svg"><link href="../../../assets/fonts/regular.css" rel="stylesheet">'
     optimized = optimize(products, matched)
     for item in products:
         target = KALE / "t-one" / item["slug"] / "index.html"

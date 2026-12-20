@@ -42,6 +42,51 @@
       else toggle.scrollIntoView({ block: 'nearest' });
     });
   }
+  // Keys follow the category:article-id convention used by the contact form.
+  // Dimensions are in cm, in workbook order.
+  const specifications = new Map([
+    {"id": "granit:urun-nero-zimbabwe-patinatolu", "name": "Nero Zimbabwe Patinatolu", "category": "granit", "finish": "Patinato", "dimensions": [{"width": 342, "height": 199}], "origin": "Afrika", "productTypes": ["Plaka"]},
+    {"id": "granit:urun-blue-pearl", "name": "Blue Pearl", "category": "granit", "finish": "", "dimensions": [{"width": 195, "height": 335}], "origin": "Norveç", "productTypes": ["Este", "Plaka"]},
+    {"id": "granit:urun-emerald-pearl", "name": "Emerald Pearl", "category": "granit", "finish": "", "dimensions": [{"width": 310, "height": 155}], "origin": "", "productTypes": ["Plaka"]},
+    {"id": "mermer:urun-panda-white", "name": "Panda White", "category": "mermer", "finish": "", "dimensions": [{"width": 325, "height": 190}], "origin": "", "productTypes": []},
+    {"id": "quartzite:urun-revolution", "name": "Revolution", "category": "quartzite", "finish": "", "dimensions": [{"width": 335, "height": 205}], "origin": "", "productTypes": []},
+    {"id": "mermer:urun-elazig-visne", "name": "Elazığ Vişne", "category": "mermer", "finish": "", "dimensions": [{"width": 290, "height": 180}], "origin": "", "productTypes": []},
+    {"id": "granit:urun-ash-black", "name": "Ash Black", "category": "granit", "finish": "", "dimensions": [], "origin": "Hindistan", "productTypes": ["Este", "Plaka"]},
+    {"id": "granit:urun-absolute-black-patinatolu", "name": "Absolute Black Patinatolu", "category": "granit", "finish": "Patinato", "dimensions": [], "origin": "Hindistan", "productTypes": ["Este", "Mini"]},
+    {"id": "granit:urun-rosa-minho", "name": "Rosa Minho", "category": "granit", "finish": "", "dimensions": [], "origin": "İspanya", "productTypes": ["Este", "Plaka"]},
+    {"id": "granit:urun-white-pearl", "name": "White Pearl", "category": "granit", "finish": "", "dimensions": [], "origin": "İspanya", "productTypes": ["Este", "Plaka"]}
+  ].map(product => [product.id, product]));
+
+  function addSpecifications(source, product) {
+    if (!product) return;
+    const { name, finish, dimensions = [], productTypes = [], origin } = product;
+    const sizes = dimensions.map(({ width, height }) => `${width} × ${height} cm`);
+    const rows = [
+      ['Yüzey işlemi', finish],
+      [sizes.length > 1 ? 'Plaka ölçüleri' : 'Plaka ölçüsü', sizes.join('\n')],
+      ['Ürün tipi', productTypes.join(' / ')],
+      ['Menşei', origin]
+    ].filter(([, value]) => value);
+    if (!rows.length) return;
+
+    const section = document.createElement('section');
+    section.className = 'stone-specs';
+    section.lang = 'tr';
+    const title = document.createElement('h4');
+    title.textContent = 'Teknik Özellikler';
+    const list = document.createElement('dl');
+    for (const [label, value] of [['Ürün adı', name], ...rows]) {
+      const row = document.createElement('div');
+      const term = document.createElement('dt');
+      const description = document.createElement('dd');
+      term.textContent = label;
+      description.textContent = value;
+      row.append(term, description);
+      list.append(row);
+    }
+    section.append(title, list);
+    source.querySelector('dl').after(section);
+  }
   // Prepare the original links too, including details opened via a fragment.
   document.querySelectorAll('.stone-product-detail').forEach(source => {
     const request = source.querySelector('a.stone-action:not(.stone-detail-back)');
@@ -49,6 +94,7 @@
     const target = new URL(request.href);
     target.search = new URLSearchParams({ productId: target.searchParams.get('konu') + ':' + source.id });
     target.hash = 'contact-form';
+    addSpecifications(source, specifications.get(target.searchParams.get('productId')));
     request.href = target.href;
   });
   if (!grid || !dialog?.showModal) return;
