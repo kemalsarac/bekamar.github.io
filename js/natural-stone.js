@@ -42,6 +42,15 @@
       else toggle.scrollIntoView({ block: 'nearest' });
     });
   }
+  // Prepare the original links too, including details opened via a fragment.
+  document.querySelectorAll('.stone-product-detail').forEach(source => {
+    const request = source.querySelector('a.stone-action:not(.stone-detail-back)');
+    if (!request) return;
+    const target = new URL(request.href);
+    target.search = new URLSearchParams({ productId: target.searchParams.get('konu') + ':' + source.id });
+    target.hash = 'contact-form';
+    request.href = target.href;
+  });
   if (!grid || !dialog?.showModal) return;
 
   const content = dialog.querySelector('.stone-dialog__content');

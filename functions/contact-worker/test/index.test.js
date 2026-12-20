@@ -67,6 +67,7 @@ test("Florim catalog and sample requests preserve their structured fields", asyn
   const response = await worker.fetch(request({
     ...validPayload(),
     topic: "Katalog / Numune talebi",
+    phone: "+90 555 000 00 00",
     requestType: "Katalog talebi, Numune talebi",
     company: "Bekamar Studio",
     product: "Rinascenza",
@@ -81,7 +82,7 @@ test("Florim catalog and sample requests preserve their structured fields", asyn
 
 test("Florim requests require at least one valid request type", async () => {
   const { env, calls } = environment();
-  const response = await worker.fetch(request({ ...validPayload(), topic: "Katalog / Numune talebi" }), env);
+  const response = await worker.fetch(request({ ...validPayload(), phone: "5550000000", topic: "Katalog / Numune talebi" }), env);
   assert.equal(response.status, 400);
   assert.equal(calls.length, 0);
 });
@@ -141,4 +142,85 @@ test("email remains disabled when not explicitly enabled", async () => {
   assert.equal(calls.length, 1);
   assert.equal(calls[0].url.includes("siteverify"), true);
   assert.equal(calls.some(call => call.url.includes("api.resend.com")), false);
+});
+
+for (const [label, patch] of [
+  ["non-string phone", { phone: 123 }],
+  ["invalid optional phone", { phone: "abcdefg" }],
+  ["missing catalog phone", { topic: "Katalog / Numune talebi", requestType: "Katalog talebi" }],
+  ["unknown topic", { topic: "other" }],
+  ["long message", { message: "a".repeat(5001) }],
+  ["header controls", { email: "ada\r\n@example.com" }],
+  ["mailbox separator", { email: "a,b@example.com" }],
+  ["empty token", { turnstileToken: " " }],
+]) {
+  test(label, async () => {
+    const { env, calls } = environment();
+    assert.equal((await worker.fetch(request({ ...validPayload(), ...patch }), env)).status, 400);
+    assert.equal(calls.length, 0);
+  });
+}
+
+for (const [label, options, status] of [
+  ["broken JSON", { rawBody: "{" }, 400],
+  ["foreign origin", { headers: { Origin: "https://example.invalid" } }, 403],
+  ["wrong media", { headers: { "Content-Type": "text/plain" } }, 415],
+  ["stream limit", { headers: { "Content-Length": "1" }, rawBody: "a".repeat(16385) }, 413],
+  ["preflight", { method: "OPTIONS" }, 204],
+]) {
+  test(label, async () => {
+    const { env, calls } = environment();
+    const response = await worker.fetch(request(undefined, options), env);
+    assert.equal(response.status, status);
+    assert.equal(response.headers.get("Access-Control-Allow-Origin"), status === 403 ? null : origin);
+    assert.equal(calls.length, 0);
+  });
+}
+
+for (const key of ["TURNSTILE_SECRET_KEY", "RESEND_API_KEY", "EMAIL_FROM", "VERIFIED_SENDER_DOMAIN", "CONTACT_RATE_LIMITER", "TURNSTILE_TEST_MODE"]) {
+  test("fail closed " + key, async () => {
+    const { env, calls } = environment();
+    env[key] = key === "TURNSTILE_TEST_MODE" ? "true" : undefined;
+    assert.equal((await worker.fetch(request(validPayload()), env)).status, 503);
+    assert.equal(calls.length, 0);
+  });
+}
+
+for (const stage of ["siteverify", "resend"]) {
+  test(stage + " timeout", async () => {
+    const { env } = environment();
+    const mock = globalThis.fetch;
+    globalThis.fetch = async (url, init) => {
+      if (!url.includes(stage)) return mock(url, init);
+      assert.ok(init.signal);
+      throw new DOMException("internal detail", "TimeoutError");
+    };
+    const response = await worker.fetch(request(validPayload()), env);
+    assert.equal(response.status, stage === "siteverify" ? 403 : 502);
+    assert.deepEqual(await response.json(), { ok: false, error: stage === "siteverify" ? "verification_failed" : "email_unavailable" });
+  });
+}
+
+test("missing origin", async () => {
+  const { env } = environment();
+  const req = request(validPayload());
+  req.headers.delete("Origin");
+  assert.equal((await worker.fetch(req, env)).status, 403);
+});
+
+test("reused verification fails before a second email", async () => {
+  const { env, calls } = environment();
+  const mock = globalThis.fetch;
+  let verified = false;
+  globalThis.fetch = async (url, init) => {
+    if (url.includes("siteverify")) {
+      if (verified) return Response.json({ success: false });
+      verified = true;
+    }
+    return mock(url, init);
+  };
+  const payload = { ...validPayload(), name: "İpek Şen", message: "<script>/* metin */</script>" };
+  assert.equal((await worker.fetch(request(payload), env)).status, 200);
+  assert.equal((await worker.fetch(request(payload), env)).status, 403);
+  assert.equal(calls.filter(c => c.url.includes("resend")).length, 1);
 });

@@ -174,3 +174,24 @@
 .tone-page .tone-product-card__collection,.tone-page .tone-product-card__link{display:none}
 @media(max-width:1100px){.tone-page .tone-product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:700px){.tone-page .tone-product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.tone-page .tone-product-card{aspect-ratio:.95/1}.tone-page .tone-product-card__meta{right:8px;bottom:8px;left:8px}}
+
+/* Match the first page's native grid tracks, image ratio and two metadata lines. */
+:is(.calisco-page, .cimstone-page) .catalog-reservation {
+  display: contents;
+  visibility: hidden;
+}
+:is(.calisco-page, .cimstone-page) #tonePagination[hidden] {
+  display: none;
+}
+
+/* Match Manrope's link widths while the Windows system fallback is in use. */
+@font-face {
+  font-family: "Catalog link fallback";
+  src: local("Segoe UI Semibold");
+  font-weight: 600;
+}
+@media (max-width: 700px) {
+  :is(.calisco-page, .cimstone-page) .tone-catalog .florim-quick-links a {
+    font-family: "Manrope", "Catalog link fallback", system-ui, sans-serif;
+  }
+}

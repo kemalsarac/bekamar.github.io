@@ -128,7 +128,7 @@ def image_markup(item, prefix, *, eager=False, preview=False):
             )
     return (f'<img src="{escape(prefix + media["path"])}" '
             f'width="{media["width"]}" height="{media["height"]}" '
-            f'alt="{escape(item["name"] + " plaka görseli") if eager else ""}" '
+            f'alt="{escape(item["name"] + " görseli") if eager else ""}" '
             f'loading="{"eager" if eager else "lazy"}" decoding="async"{responsive}>')
 
 
@@ -155,6 +155,9 @@ def detail(item, base, header, footer, fonts):
             specs[label] = ", ".join(value) if isinstance(value, list) else value
     rows = "\n".join(f"      <div><dt>{escape(label)}</dt><dd>{escape(value)}</dd></div>" for label, value in specs.items())
     description = " · ".join(item[key] for key in ("name", "code", "dimensions", "thickness") if item[key])
+    dimensions = " · ".join(item[key] for key in ("dimensions", "thickness") if item[key])
+    if dimensions:
+        description = f'{item["name"]} için Kale T-ONE ürün görselini ve teknik bilgileri inceleyin. Ürün kodu {item["code"]}. {dimensions}.'
     schema = {"@context": "https://schema.org", "@type": "Product", "name": item["name"],
               "sku": item["code"], "url": canonical, "description": description,
               "brand": {"@type": "Brand", "name": "T-ONE"},
@@ -163,6 +166,7 @@ def detail(item, base, header, footer, fonts):
     if item.get("media"):
         schema["image"] = base.removesuffix("kale/") + item["media"]["path"]
         visual = f'<figure class="kale-tone-detail__plate">{image_markup(item, "../../../", eager=True)}</figure>'
+    social_image = escape(schema.get("image", base.removesuffix("kale/") + "assets/optimized/site/bekamarlogo-transparent-800.webp"))
     structured = json.dumps(schema, ensure_ascii=False).replace("<", "\\u003c")
     return f'''<!doctype html>
 <html lang="tr">
@@ -172,6 +176,17 @@ def detail(item, base, header, footer, fonts):
   <title>{name} | KALE T-ONE | BEKAMAR</title>
   <meta name="description" content="{escape(description)}">
   <link rel="canonical" href="{escape(canonical)}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Bekamar">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="{name} | KALE T-ONE | BEKAMAR">
+  <meta property="og:description" content="{escape(description)}">
+  <meta property="og:url" content="{escape(canonical)}">
+  <meta property="og:image" content="{social_image}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{name} | KALE T-ONE | BEKAMAR">
+  <meta name="twitter:description" content="{escape(description)}">
+  <meta name="twitter:image" content="{social_image}">
   {fonts}
   <link rel="stylesheet" href="../../../css/style.css">
   <link rel="stylesheet" href="../../../css/company.css">
@@ -190,7 +205,7 @@ def detail(item, base, header, footer, fonts):
 {rows}
       </dl>
       <div class="kale-tone-detail__actions">
-        <a class="btn btn--dark" href="../../../bize-ulasin/index.html">Bekamar’dan bilgi alın</a>
+        <a class="btn btn--dark" href="../../../bize-ulasin/index.html?productId=kale:{item['code']}#contact-form">Bekamar’dan bilgi alın</a>
         <a class="btn btn--dark" href="{escape(item["sourceUrl"])}">Resmî KALE ürün kaydı ↗</a>
       </div>
     </div>
@@ -220,7 +235,7 @@ def main():
     base = re.search(r'<link rel="canonical" href="([^"]+)">', page)[1]
     header = re.search(r'<header class="site-header.*?</header><div class="mega-menu".*?</div>', page, re.S)[0]
     footer = re.search(r'<footer class="site-footer.*?</footer>', page, re.S)[0]
-    fonts = re.search(r'<link rel="preconnect" href="https://fonts\.googleapis\.com">.*?<link href="https://fonts\.googleapis\.com/[^>]+>', page, re.S)[0]
+    fonts = '<link rel="icon" type="image/webp" href="../../../assets/optimized/site/bekamarlogo-transparent-800.webp"><link href="../../../assets/fonts/regular.css" rel="stylesheet">'
     optimized = optimize(products, matched)
     for item in products:
         target = KALE / "t-one" / item["slug"] / "index.html"

@@ -40,7 +40,7 @@ for record in awards:
 def esc(s): return html.escape(str(s), quote=True)
 def render(r, index):
     base = '../../../'
-    canonical = f"https://kemalsarac.github.io/bekamar.github.io/florim/oduller/{r['slug']}/"
+    canonical = f"https://bekamar.com/florim/oduller/{r['slug']}/"
     previous = awards[index-1] if index else None
     following = awards[index+1] if index < len(awards)-1 else None
     pictures = []
@@ -58,16 +58,16 @@ def render(r, index):
     collection_cta = r.get('collectionCta', 'Florim koleksiyonunu ke\u015ffet')
     title = f"{r['name']} — {r['award']} {r['year']} | Bekamar"
     description = f"{r['name']} koleksiyonunun {r['award']} {r['year']} başarısını, tasarım hikayesini ve Florim yüzeylerini Bekamar’da keşfedin."
-    breadcrumb = {'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Ana sayfa','item':'https://kemalsarac.github.io/bekamar.github.io/'},{'@type':'ListItem','position':2,'name':'Florim','item':'https://kemalsarac.github.io/bekamar.github.io/florim/'},{'@type':'ListItem','position':3,'name':'Ödüllü Koleksiyonlar','item':'https://kemalsarac.github.io/bekamar.github.io/florim/#florim-awards'},{'@type':'ListItem','position':4,'name':r['name'],'item':canonical}]}
-    article = {'@context':'https://schema.org','@type':'Article','headline':f"{r['name']} — {r['award']} {r['year']}",'description':description,'datePublished':r['date'],'author':{'@type':'Organization','name':'Bekamar'},'publisher':{'@type':'Organization','name':'Bekamar'},'mainEntityOfPage':canonical,'image':f"https://kemalsarac.github.io/bekamar.github.io/assets/optimized/florim/awards/{r['image']}"}
+    breadcrumb = {'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Ana sayfa','item':'https://bekamar.com/'},{'@type':'ListItem','position':2,'name':'Florim','item':'https://bekamar.com/florim/'},{'@type':'ListItem','position':3,'name':'Ödüllü Koleksiyonlar','item':'https://bekamar.com/florim/#florim-awards'},{'@type':'ListItem','position':4,'name':r['name'],'item':canonical}]}
+    article = {'@context':'https://schema.org','@type':'Article','headline':f"{r['name']} — {r['award']} {r['year']}",'description':description,'datePublished':r['date'],'author':{'@type':'Organization','name':'Bekamar'},'publisher':{'@type':'Organization','name':'Bekamar'},'mainEntityOfPage':canonical,'image':f"https://bekamar.com/assets/optimized/florim/awards/{r['image']}"}
     product_json = json.dumps({'@context':'https://schema.org','@type':'Product','name':r['name'],'brand':{'@type':'Brand','name':'Florim'},'image':article['image'],'url':r['collection'],'description':r['story']},ensure_ascii=False)
     return f'''<!doctype html>
 <html lang="tr">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f4f1eb">
   <title>{esc(title)}</title><meta name="description" content="{esc(description)}"><link rel="canonical" href="{canonical}">
-  <meta property="og:type" content="article"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{canonical}"><meta property="og:image" content="https://kemalsarac.github.io/bekamar.github.io/assets/optimized/florim/awards/{r['image']}"><meta name="twitter:card" content="summary_large_image">
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <meta property="og:type" content="article"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{canonical}"><meta property="og:image" content="https://bekamar.com/assets/optimized/florim/awards/{r['image']}"><meta property="og:site_name" content="Bekamar"><meta property="og:locale" content="tr_TR"><meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(description)}"><meta name="twitter:image" content="https://bekamar.com/assets/optimized/florim/awards/{r['image']}"><meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/webp" href="../../../assets/optimized/site/bekamarlogo-transparent-800.webp"><link href="../../../assets/fonts/regular.css" rel="stylesheet">
   <link rel="stylesheet" href="../../../css/style.css"><link rel="stylesheet" href="../../../css/company.css"><link rel="stylesheet" href="../../../css/splash.css"><link rel="stylesheet" href="../../florim.css"><link rel="stylesheet" href="../../florim-redesign.css"><link rel="stylesheet" href="../award-detail.css">
   <script type="application/ld+json">{json.dumps(breadcrumb,ensure_ascii=False)}</script><script type="application/ld+json">{json.dumps(article,ensure_ascii=False)}</script><script type="application/ld+json">{product_json}</script>
 </head>

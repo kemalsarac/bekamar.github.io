@@ -5,7 +5,7 @@ import json
 import re
 
 HERE = Path(__file__).resolve().parent
-SITE = 'https://kemalsarac.github.io/bekamar.github.io/'
+SITE = 'https://bekamar.com/'
 INDEX = SITE + 'florim/ozel-seriler/'
 DETAIL_TITLE = 'Kerakoll × Florim | SensiColore ve Fugabella Color | Bekamar'
 DESCRIPTION = 'Kerakoll × Florim iş birliğini, SensiColore koleksiyonunu ve 15 özel Fugabella Color derz eşleşmesini Bekamar Özel Seriler sayfasında keşfedin.'
@@ -59,7 +59,7 @@ def collaboration_page(page, main):
     page = page.replace('<script src="../../oduller/award-detail.js" defer></script>', '')
     page = page.replace('<body class="company-page florim-page award-detail-page">',
                         '<body class="company-page florim-page award-detail-page" data-asset-prefix="../../../">')
-    header_links = [
+    header_links = [] if 'data-menu="corporate"' in page else [
         ('sirketimiz/index.html', 'sirketimiz/index.html', 'corporate'),
         ('granit/index.html', 'dogal-taslar/index.html', 'natural'),
         ('sirketimiz/index.html#kompoze-urunler', 'kompoze-urunler/index.html', 'engineered'),
@@ -79,7 +79,7 @@ def collaboration_page(page, main):
 
 
 def index_page(detail, manifest):
-    title = 'Özel Seriler | Bekamar'
+    title = 'Florim Özel Serileri ve Kerakoll İş Birliği | Bekamar'
     description = 'Bekamar Özel Seriler’de Kerakoll × Florim iş birliğini ve SensiColore renk koleksiyonunu keşfedin.'
     detail_url = INDEX + 'kerakoll-x-florim/'
     header, _, body = detail.partition('<main')
@@ -95,7 +95,7 @@ def index_page(detail, manifest):
     photo = image(manifest, 'sensicolore-feature', 'Florim SensiColore seramik yüzeyleriyle tasarlanan banyo',
                   '(max-width: 700px) 90vw, 660px', eager=True).replace('../../../', '../../')
     share_image = SITE + manifest['sensicolore-feature']['webp'][-1]['path']
-    shell = re.sub(r'(<meta property="og:image" content=")[^"]+', lambda m: m[1] + share_image, shell)
+    shell = re.sub(r'(<meta (?:property="og:image"|name="twitter:image") content=")[^"]+', lambda m: m[1] + share_image, shell)
     breadcrumb = {
         '@context': 'https://schema.org',
         '@type': 'BreadcrumbList',

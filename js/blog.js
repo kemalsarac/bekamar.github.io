@@ -13,6 +13,35 @@
   const closeButton = document.querySelector('[data-blog-close]');
   const metaDescription = document.querySelector('meta[name="description"]');
   const originalTitle = document.title;
+  const canonical = document.querySelector('link[rel="canonical"]');
+  const blogUrl = canonical.href;
+  const shareTags = [...document.querySelectorAll('meta[property^="og:"],meta[name^="twitter:"]')];
+  const defaults = new Map(shareTags.map(tag => [tag, tag.content]));
+  const posting = document.createElement('script');
+  posting.type = 'application/ld+json';
+
+  function syncMetadata(article) {
+    if (!article) {
+      canonical.href = blogUrl;
+      defaults.forEach((value, tag) => { tag.content = value; });
+      posting.remove();
+      return;
+    }
+    const url = new URL(blogUrl);
+    url.searchParams.set('yazi', article.id);
+    canonical.href = url.href;
+    const image = new URL(imagePath(article), blogUrl).href;
+    const values = { title: document.title, description: metaDescription.content, type: 'article', url: url.href, image };
+    for (const tag of shareTags) {
+      const key = (tag.getAttribute('property') || tag.name).split(':')[1];
+      if (Object.hasOwn(values, key)) tag.content = values[key];
+    }
+    posting.textContent = JSON.stringify({
+      '@context': 'https://schema.org', '@type': 'BlogPosting', headline: article.title,
+      mainEntityOfPage: url.href, description: metaDescription.content, image, inLanguage: 'tr'
+    });
+    document.head.append(posting);
+  }
   const originalDescription = metaDescription?.content || '';
   if (!featured || !grid || !search || !empty || !count || !reader) return;
 
@@ -1417,8 +1446,8 @@
   }
 
   function makeReadButton(article) {
-    const button = makeElement('button', 'blog-read', 'YAZIYI OKU ');
-    button.type = 'button';
+    const button = makeElement('a', 'blog-read', 'YAZIYI OKU ');
+    button.href = '?yazi=' + encodeURIComponent(article.id);
     button.dataset.blogOpen = article.id;
     button.setAttribute('aria-controls', 'blogReader');
     button.setAttribute('aria-expanded', 'false');
@@ -1479,6 +1508,7 @@
       history.replaceState(history.state, '', url);
     }
     document.title = originalTitle;
+    syncMetadata(null);
     if (metaDescription) metaDescription.content = originalDescription;
   }
 
@@ -1513,8 +1543,9 @@
     activeOpener?.setAttribute('aria-expanded', 'true');
     if (article.sourcePage) {
       document.title = `${article.title} | Bekamar`;
-      if (metaDescription) metaDescription.content = article.excerpt || article.blocks.find((block) => block.type === 'paragraph')?.text || originalDescription;
+      if (metaDescription) metaDescription.content = article.excerpt || article.blocks.find((block) => block.type === 'paragraph' && block.text !== article.title)?.text || originalDescription;
     }
+    syncMetadata(article);
     if (updateUrl) {
       const url = new URL(location.href);
       url.searchParams.set('yazi', article.id);
@@ -1531,20 +1562,22 @@
       return;
     }
     if (!reader.hidden && activeOpener?.dataset.blogOpen === articleId) return;
-    openReader(document.querySelector(`[data-blog-open="${articleId}"]`), false);
+    const opener = [...document.querySelectorAll('[data-blog-open]')].find(item => item.dataset.blogOpen === articleId);
+    if (opener) openReader(opener, false);
+    else if (!reader.hidden) closeReader(false, false);
   }
 
   function updateResults() {
     const query = normalize(search.value.trim());
+    // Read rendered text before changing any card's layout.
+    const matches = cards.map(card => {
+      if (activeCategory !== 'all' && !card.dataset.category.split(/\s+/).includes(activeCategory)) return false;
+      return !query || normalize(`${card.dataset.search || ''} ${card.innerText}`).includes(query);
+    });
     let visibleCount = 0;
-    cards.forEach((card) => {
-      const categories = card.dataset.category.split(/\s+/);
-      const searchable = normalize(`${card.dataset.search || ''} ${card.innerText}`);
-      const matchesCategory = activeCategory === 'all' || categories.includes(activeCategory);
-      const matchesQuery = !query || searchable.includes(query);
-      const visible = matchesCategory && matchesQuery;
-      card.hidden = !visible;
-      if (visible) visibleCount += 1;
+    cards.forEach((card, index) => {
+      card.hidden = !matches[index];
+      if (matches[index]) visibleCount += 1;
     });
     empty.hidden = visibleCount > 0;
     count.textContent = String(visibleCount).padStart(2, '0');
@@ -1565,7 +1598,12 @@
   search.addEventListener('input', updateResults);
   document.addEventListener('click', (event) => {
     const button = event.target.closest('[data-blog-open]');
-    if (button) openReader(button);
+    if (!button || event.defaultPrevented) return;
+    if (button.matches('a')) {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+      event.preventDefault();
+    }
+    openReader(button);
   });
   window.addEventListener('popstate', syncReaderToUrl);
   closeButton?.addEventListener('click', () => closeReader());

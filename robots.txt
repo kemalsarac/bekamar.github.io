@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kemalsarac.github.io/bekamar.github.io/sitemap.xml
+Sitemap: https://bekamar.com/sitemap.xml

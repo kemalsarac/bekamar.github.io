@@ -8,9 +8,11 @@
   const loadVideo = video => {
     if (video.dataset.loaded) return;
     video.dataset.loaded = 'true';
-    video.querySelectorAll('source[data-src]').forEach(source => { source.src = source.dataset.src; });
+    const deferredSources = video.querySelectorAll('source[data-src]');
+    deferredSources.forEach(source => { source.src = source.dataset.src; });
     video.preload = 'auto';
-    video.load();
+    // Changing preload already starts a static source. Reload only newly assigned sources.
+    if (deferredSources.length) video.load();
     video.play().then(() => {
       video.classList.add('is-playing');
     }).catch(() => {

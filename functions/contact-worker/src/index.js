@@ -47,7 +47,7 @@ function cleanMessage(value) {
 
 function validEmail(value) {
   return value.length <= MAX_FIELD_LENGTHS.email &&
-    /^[^\s@<>]+@[^\s@<>.]+(?:\.[^\s@<>.]+)+$/.test(value);
+    /^[a-z0-9!#$%&'*+/=?^_\x60{|}~-]+(?:\.[a-z0-9!#$%&'*+/=?^_\x60{|}~-]+)*@(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/i.test(value);
 }
 
 function validateFields(input) {
@@ -55,8 +55,10 @@ function validateFields(input) {
   const allowedKeys = new Set(["name", "email", "phone", "topic", "message", "company", "product", "requestType", "turnstileToken"]);
   if (Object.keys(input).some(key => !allowedKeys.has(key))) return null;
   if (["name", "email", "topic", "message", "turnstileToken"].some(key => typeof input[key] !== "string")) return null;
-  if (["company", "product", "requestType"].some(key => input[key] !== undefined && typeof input[key] !== "string")) return null;
+  if (["phone", "company", "product", "requestType"].some(key => input[key] !== undefined && typeof input[key] !== "string")) return null;
 
+  if (Object.entries(MAX_FIELD_LENGTHS).some(([key, limit]) => (input[key] || "").length > limit)) return null;
+  if (Object.entries(input).some(([key, value]) => key !== "message" && /[\u0000-\u001f\u007f]/.test(value))) return null;
   const fields = {
     name: cleanSingleLine(input.name),
     email: cleanSingleLine(input.email),
@@ -68,9 +70,9 @@ function validateFields(input) {
     requestType: cleanSingleLine(input.requestType || ""),
     turnstileToken: input.turnstileToken,
   };
-  if (Object.entries(MAX_FIELD_LENGTHS).some(([key, limit]) => fields[key].length > limit)) return null;
+  if (fields.phone && (!/^[+()\d\s.-]+$/.test(fields.phone) || fields.phone.replace(/\D/g, "").length < 7)) return null;
   if (fields.name.length < 2 || !validEmail(fields.email) || !ALLOWED_TOPICS.has(fields.topic) || fields.message.length < 2) return null;
-  if (fields.topic === "Katalog / Numune talebi" && !ALLOWED_REQUEST_TYPES.has(fields.requestType)) return null;
+  if (fields.topic === "Katalog / Numune talebi" && (!fields.phone || !ALLOWED_REQUEST_TYPES.has(fields.requestType))) return null;
   if (fields.topic !== "Katalog / Numune talebi" && fields.requestType) return null;
   if (!fields.turnstileToken.trim() || fields.turnstileToken.length > MAX_TOKEN_LENGTH) return null;
   return fields;
@@ -193,12 +195,12 @@ export default {
     const allowed = originsFor(env);
     const origin = request.headers.get("Origin");
     const cors = corsHeaders(origin, allowed);
-    if (origin && !allowed.has(origin)) return json({ ok: false, error: "origin_not_allowed" }, 403);
+    if (!origin || !allowed.has(origin)) return json({ ok: false, error: "origin_not_allowed" }, 403);
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
     if (request.method !== "POST") return json({ ok: false, error: "method_not_allowed" }, 405, { Allow: "POST, OPTIONS", ...cors });
 
     const emailEnabled = env.EMAIL_ENABLED === "true";
-    if (!env.TURNSTILE_SECRET_KEY || !env.CONTACT_RATE_LIMITER || (emailEnabled && (!env.RESEND_API_KEY || !senderAddress(env)))) {
+    if ((emailEnabled && env.TURNSTILE_TEST_MODE === "true") || !env.TURNSTILE_SECRET_KEY?.trim() || !env.CONTACT_RATE_LIMITER || (emailEnabled && (!env.RESEND_API_KEY?.trim() || !senderAddress(env)))) {
       return json({ ok: false, error: "temporarily_unavailable" }, 503, cors);
     }
 

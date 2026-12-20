@@ -365,7 +365,8 @@ body:not(.company-page) .site-header{position:absolute;inset:0 0 auto}
 @media(max-width:1100px), (pointer:coarse), (pointer:none){
   .site-header{--header-logo-width:172px;height:96px;min-height:96px;grid-template-columns:minmax(0,1fr) auto;padding-inline:clamp(22px,4.5vw,50px);gap:16px}
   .site-header .nav{display:none;position:absolute;z-index:32;top:100%;left:clamp(16px,4vw,40px);right:clamp(16px,4vw,40px);max-height:calc(100svh - 110px);overflow-y:auto;align-items:stretch;flex-direction:column;gap:0;padding:12px 22px;background:#171715;border:1px solid rgba(201,187,168,.2)}
-  .site-header .nav.open{display:flex}
+  html:has(.site-header .nav.open){overflow:hidden}
+  .site-header .nav.open{display:flex;overscroll-behavior:contain}
   .site-header .nav>a{display:block;padding:14px 0;border-bottom:1px solid rgba(201,187,168,.14);font-size:12px}
     .site-header .nav--enhanced>a[data-menu]{display:none}
   .site-header .nav>a{min-height:44px}

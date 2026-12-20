@@ -1,4 +1,8 @@
-# Bekamar form API kurulumu
+# Bekamar iletişim formları
+
+Güncel PHP ve PHPMailer kurulumu için [SMTP kurulum ve test raporunu](SMTP.md) kullanın. Aşağıdaki Cloudflare Worker belgesi eski mimariye aittir. Güncel formlar bu servisi çağırmaz.
+
+## Arşiv – Worker kurulumu
 
 Bu dokuman, statik Bekamar sitesini Cloudflare Worker, Turnstile ve Resend ile baglamak icin gereken adimlari aciklar. Worker ve frontend su anda bilerek e-posta gondermez. `EMAIL_ENABLED` false, frontend API URL'si ve Turnstile site key bos birakilmistir. DNS, Worker route'u, API sirri veya canli gonderim yapilandirilmadi.
 

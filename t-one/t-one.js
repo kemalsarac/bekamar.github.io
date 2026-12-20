@@ -226,7 +226,10 @@
     const productVisual = sharesApplicationStage && showingApplications
       ? applicationStageMarkup
       : `<button class="tone-detail__image-button" type="button" data-lightbox-kind="product" aria-label="${escapeHtml(product.name)} görselini büyüt" style="display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in"><img class="tone-detail__main" src="${assetUrl(image.thumbnail)}" width="${image.thumbnailWidth}" height="${image.thumbnailHeight}" alt="${escapeHtml(product.name)} ${escapeHtml(productNoun)} dokusu" decoding="async"></button>`;
-    const requestUrl = `../bize-ulasin/index.html?marka=${encodeURIComponent(catalogBrand)}&amp;urun=${encodeURIComponent(product.name)}`;
+    const group = { Florim: 'florim', 'Çimstone': 'cimstone', Calisco: 'calisco', 'T-One': 'tone',
+      Kale: 'partner', Kalebodur: 'partner' }[catalogBrand];
+    const key = group === 'partner' ? product.code : product.id;
+    const requestUrl = '../bize-ulasin/index.html?productId=' + encodeURIComponent(group + ':' + key) + '#contact-form';
     const sourceLink = product.sourceUrl ? `<a href="${escapeHtml(product.sourceUrl)}" target="_blank" rel="noopener">${escapeHtml(catalogBrand)} ürün sayfası ↗</a>` : '';
     detail.innerHTML = `<button class="tone-detail__close" type="button" data-close-detail aria-label="Ürün detayını kapat">×</button><div class="tone-detail__layout">
       ${productVisual}

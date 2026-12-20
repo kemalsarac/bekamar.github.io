@@ -42,13 +42,13 @@ const thumbsEl = $('thumbs');
 stones.forEach((s, i) => {
   const b = el('button', { className:'thumb', ariaLabel:s.name, onclick:() => { c = i; renderCol(); } });
   if (s.lang) b.lang = s.lang;
-  b.style.background = s.img && siteImages ? `${siteImages.background(s.img, '', true)} center/cover` : bg(s); thumbsEl.append(b);
+  thumbsEl.append(b);
 });
 function renderCol() {
   const s = stones[c];
   const collectionTargets = ['mermer/index.html', 'mermer/index.html', 'mermer/index.html', 'mermer/index.html', 'onyx/index.html'];
   $('collectionCta').href = collectionTargets[c];
-  $('colBg').style.background = bg(s);
+  if (collectionReady || stageNear) stage.style.background = bg(s);
   const application = $('colApplication');
   application.hidden = !s.applicationImg;
   if (s.applicationImg) { application.alt = s.name + ' uygulama \u00f6rne\u011fi'; application.loading = 'lazy'; application.src = s.applicationImg; if (siteImages) siteImages.attach(application, s.applicationImg, '', '(max-width:700px) 100vw, 45vw'); }
@@ -81,6 +81,7 @@ const deferredBackgrounds = [...document.querySelectorAll('.media[data-backgroun
 const backgroundsObserver = new IntersectionObserver(entries => entries.forEach(entry => {
   if (!entry.isIntersecting) return;
   const element = entry.target;
+  if (element === collectionTarget) return loadCollection();
   backgroundsObserver.unobserve(element);
   const image = element.dataset.backgroundImage || art[element.dataset.bg]?.img;
   if (image) element.style.background = `${siteImages ? siteImages.background(image) : `url("${image}")`} center/cover`;
@@ -106,4 +107,31 @@ const skin3Observer = new IntersectionObserver(entries => {
   });
 }, { threshold: [0, 0.2] });
 skin3Observer.observe(skin3Section);
+// Keep the first swipe covered. A nearby stage need not load its distant thumbnails.
+const stage = $('colBg');
+const stageNear = stage.getBoundingClientRect().top <= innerHeight + 600;
+const collectionTarget = stageNear ? thumbsEl : stage;
+const collectionEvents = ['scroll', 'wheel', 'touchstart', 'keydown', 'focusin'];
+let collectionReady = false;
+function loadCollection() {
+  if (collectionReady) return;
+  collectionReady = true;
+  collectionEvents.forEach(type => window.removeEventListener(type, loadCollection));
+  backgroundsObserver.unobserve(collectionTarget);
+  if (!stageNear) stage.style.background = bg(stones[c]);
+  stones.forEach((s, i) => {
+    thumbsEl.children[i].style.background = s.img && siteImages
+      ? `${siteImages.background(s.img, '', true)} center/cover` : bg(s);
+  });
+}
+const connection = navigator.connection;
+const pageTiming = performance.getEntriesByType('navigation')[0];
+if (scrollY || location.hash || !pageTiming || pageTiming.responseStart - pageTiming.requestStart > 150 ||
+    collectionTarget.getBoundingClientRect().top <= innerHeight + 600 ||
+    (connection?.effectiveType && connection.effectiveType !== '4g')) {
+  loadCollection();
+} else {
+  backgroundsObserver.observe(collectionTarget);
+  collectionEvents.forEach(type => window.addEventListener(type, loadCollection, { passive: true }));
+}
 renderCol();
