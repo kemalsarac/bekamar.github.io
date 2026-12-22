@@ -1,0 +1,1782 @@
+{
+  "calisco:calia-calacatta-axis-4155": [
+    "Calacatta Axis 4155",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calia-carrara-mist-1300": [
+    "Carrara Mist 1300",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calia-centro-travertino-4444": [
+    "Centro Travertino 4444",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calia-cinder-1111": [
+    "Cinder 1111",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calia-deep-clarity-3633": [
+    "Deep Clarity 3633",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calia-graphite-grey-4022": [
+    "Graphite Grey 4022",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calia-horizon-1299": [
+    "Horizon 1299",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calia-imperio-7012": [
+    "Imperio 7012",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calia-ivory-mirage-2222": [
+    "Ivory Mirage 2222",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calia-lyric-white-7822": [
+    "Lyric White 7822",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calia-royal-gold-7800": [
+    "Royal Gold 7800",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calia-sandstorm-5555": [
+    "Sandstorm 5555",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calia-silence-4177": [
+    "Silence 4177",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calia-solenza-6754": [
+    "Solenza 6754",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calia-taj-light-9312": [
+    "Taj Light 9312",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calia-travertino-light-2803": [
+    "Travertino Light 2803",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calia-urban-grey-3333": [
+    "Urban Grey 3333",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calia-velluto-8467": [
+    "Velluto 8467",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calia-verde-6632": [
+    "Verde 6632",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calia-viora-6666": [
+    "Viora 6666",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calisco-001": [
+    "Admira 2101",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calisco-002": [
+    "Aymina 3001",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calisco-003": [
+    "Caramela 2005",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calisco-004": [
+    "Cordelia 2001",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calisco-005": [
+    "Daisy 4001",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calisco-006": [
+    "Elatris 4004",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calisco-007": [
+    "Lusetia White 5601",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calisco-008": [
+    "Lusida Black 5701",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calisco-009": [
+    "Lusida Grey 5702",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calisco-010": [
+    "Mivera 3201",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calisco-011": [
+    "Rugiada 2209",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calisco-012": [
+    "Sadira 2210",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calisco-013": [
+    "Sima 2103",
+    "Kuvars",
+    "Calisco"
+  ],
+  "calisco:calisco-014": [
+    "Visendra 2102",
+    "Kuvars",
+    "Calisco"
+  ],
+  "cimstone:cimstone-001": [
+    "100 Hierapolis",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-002": [
+    "160 Amanos",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-003": [
+    "170 Etna",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-004": [
+    "230 Meis",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-005": [
+    "260 Petra",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-006": [
+    "295 Milos",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-007": [
+    "333 Alpin",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-008": [
+    "350 Apollon",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-009": [
+    "425 Piastra",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-010": [
+    "435 Ararat",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-011": [
+    "488 Katanya",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-012": [
+    "546 Piran",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-013": [
+    "555 Neopolis",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-014": [
+    "591 Tiber",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-015": [
+    "613 Soli",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-016": [
+    "660 Sinasos",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-017": [
+    "717 Laranda",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-018": [
+    "820 Serrone",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-019": [
+    "970 Thyra",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-epiq-2000": [
+    "2000 Opus",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-epiq-2014": [
+    "2014 Leptis Magna",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-epiq-2017": [
+    "2017 Atlantis",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-epiq-2018": [
+    "2018 Helen",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-epiq-2022": [
+    "2022 Ani",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-epiq-2028": [
+    "2028 Apatit",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-epiq-2031": [
+    "2031 Kalsedon",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-epiq-2034": [
+    "2034 Everest",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-epiq-2035": [
+    "2035 Mesa Verde",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-epiq-2038": [
+    "2038 Arpels",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-epiq-2045": [
+    "2045 Amber",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-epiq-2055": [
+    "2055 Pompei",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-epiq-2057": [
+    "2057 Hatra",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-epiq-2064": [
+    "2064 Podima",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-epiq-2066": [
+    "2066 Argentum",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-epiq-2074": [
+    "2074 Calacatta Nif",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-epiq-2078": [
+    "2078 Aden",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-epiq-2081": [
+    "2081 Calacatta Anka",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-epiq-2087": [
+    "2087 Calacatta Tikal",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "cimstone:cimstone-epiq-2094": [
+    "2094 Calacatta Lal",
+    "Kuvars",
+    "Çimstone"
+  ],
+  "florim:florim-001": [
+    "Cement Light Gray Matte",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-002": [
+    "Cement Dark Gray Velvet",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-003": [
+    "Cement Ivory Matte",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-004": [
+    "Solid Black",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-005": [
+    "Marble Statuario A Matte",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-006": [
+    "Marble Calacatta Gold A Glossy",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-007": [
+    "Marble Marquinia Glossy",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-008": [
+    "Marble Laurent Matte",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-009": [
+    "Marble Breach A Matte",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-010": [
+    "Eternal Gold B Matte",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-011": [
+    "Marble Calacatta A Matte",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-012": [
+    "Marble Capraia Matte",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-013": [
+    "B Tundra Matte",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-014": [
+    "Verde Alpi Matte",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-015": [
+    "Stone Marfil Matte",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-016": [
+    "Marble Yamuna Moka Matte",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-017": [
+    "Marble Mahal",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-018": [
+    "Marble Brun",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-019": [
+    "Marble Sequoia",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-020": [
+    "Marble Yamuna Opal Matte",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-021": [
+    "18 Yamuna",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-022": [
+    "Apuano Oro",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-023": [
+    "Bronze Fantasy",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-024": [
+    "Dusty Rose",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-025": [
+    "Baroque Red",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-026": [
+    "Marble-Stone 01",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-027": [
+    "Metal Burnished",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-028": [
+    "Stone Gris",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-029": [
+    "Sahara Noir Glossy",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-030": [
+    "Stone Montpellier",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-031": [
+    "Stone Dordogne",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-032": [
+    "Stone Chablis",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-033": [
+    "Pearl Travertine",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-034": [
+    "Shake Travertine",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-035": [
+    "Gold Travertine",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-036": [
+    "Stone Lucania",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-037": [
+    "Nut Travertine",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-038": [
+    "Pearl Travertine",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-039": [
+    "Marble Nuage",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-040": [
+    "Gold Travertine",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-041": [
+    "Stonewood",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-042": [
+    "Pise Limo",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-043": [
+    "Pise Melange",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-044": [
+    "Pise Giaia",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-045": [
+    "Sage",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-046": [
+    "Smoky Black",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-047": [
+    "Cloudy White",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-048": [
+    "Almond",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-049": [
+    "Caramel",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-050": [
+    "Mint",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-051": [
+    "Russet",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-052": [
+    "Aged Bronze",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-053": [
+    "Marble Mahal",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-054": [
+    "Dusty Rose",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-055": [
+    "Forest Green",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-056": [
+    "Baroque Red",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-057": [
+    "Orosei Crust",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-058": [
+    "Heritage Emerald",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-059": [
+    "Ivory",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-060": [
+    "Breche Capraia",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-061": [
+    "Jaspe Rouge",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-062": [
+    "Ombre De Caravage",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-063": [
+    "Sodalite Bleu",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-064": [
+    "Mountain Peak",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-065": [
+    "Tundra",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-066": [
+    "Reve Perle",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-067": [
+    "Reve Choco",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-068": [
+    "Reve Noisette",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-069": [
+    "Reve Bleu",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-070": [
+    "Reve Jade",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-071": [
+    "Reve Rose",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-072": [
+    "Eucalypto",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-073": [
+    "Arena Bianco Antico",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-074": [
+    "Modulo Pietra",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-075": [
+    "Modulo Lichene",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-076": [
+    "Modulo Conchuglia",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-077": [
+    "Modulo Platino",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-078": [
+    "Tesserae Platino",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-079": [
+    "Carbone Grana",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-080": [
+    "Grana Rosato",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-081": [
+    "Sabbia Grana",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-082": [
+    "Grana Mattone",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-083": [
+    "Amaranto Grana",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-084": [
+    "Stone Grana Cotone",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-096": [
+    "Stone Marfil",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-097": [
+    "Bone Vein",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-098": [
+    "Trav3rse Life Hay Vein",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-099": [
+    "Cotton",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-100": [
+    "Dove",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-101": [
+    "Bark",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-102": [
+    "Storm",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-skin-780658": [
+    "Stone Dordogne",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-skin-780659": [
+    "Stone Chablis",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-skin-780661": [
+    "Cement White",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-skin-780662": [
+    "Cement Ivory",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-skin-780663": [
+    "Cement Light Gray",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-skin-780664": [
+    "Cement Dark Gray",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-skin-780665": [
+    "Wood Plank",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-skin-780666": [
+    "Dust Brown",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-skin-780667": [
+    "Metal Burnished",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-skin-780668": [
+    "Metal Corten",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-skin-780669": [
+    "Metal Bronze",
+    "Porselen",
+    "Florim"
+  ],
+  "florim:florim-skin-780670": [
+    "Marble Statuario",
+    "Porselen",
+    "Florim"
+  ],
+  "granit:urun-absolute-black-cilali": [
+    "Absolute Black Cilalı",
+    "Granit",
+    ""
+  ],
+  "granit:urun-absolute-black-patinatolu": [
+    "Absolute Black Patinatolu",
+    "Granit",
+    ""
+  ],
+  "granit:urun-ash-black": [
+    "Ash Black",
+    "Granit",
+    ""
+  ],
+  "granit:urun-baltic-brown": [
+    "Baltic Brown",
+    "Granit",
+    ""
+  ],
+  "granit:urun-belvedere": [
+    "Belvedere",
+    "Granit",
+    ""
+  ],
+  "granit:urun-bergama-gri": [
+    "Bergama Gri",
+    "Granit",
+    ""
+  ],
+  "granit:urun-bianco-nublado": [
+    "Bianco Nublado",
+    "Granit",
+    ""
+  ],
+  "granit:urun-black-marinace": [
+    "Black Marinace",
+    "Granit",
+    ""
+  ],
+  "granit:urun-black-pearl": [
+    "Black Pearl",
+    "Granit",
+    ""
+  ],
+  "granit:urun-blue-pearl": [
+    "Blue Pearl",
+    "Granit",
+    ""
+  ],
+  "granit:urun-coral-black": [
+    "Coral Black",
+    "Granit",
+    ""
+  ],
+  "granit:urun-crema-perla": [
+    "Crema Perla",
+    "Granit",
+    ""
+  ],
+  "granit:urun-emerald-pearl": [
+    "Emerald Pearl",
+    "Granit",
+    ""
+  ],
+  "granit:urun-ezine-gri": [
+    "Ezine Gri",
+    "Granit",
+    ""
+  ],
+  "granit:urun-giallo-ornamental": [
+    "Giallo Ornamental",
+    "Granit",
+    ""
+  ],
+  "granit:urun-green-butterfly": [
+    "Green Butterfly",
+    "Granit",
+    ""
+  ],
+  "granit:urun-green-marinace": [
+    "Green Marinace",
+    "Granit",
+    ""
+  ],
+  "granit:urun-griss-messi": [
+    "Griss Messi",
+    "Granit",
+    ""
+  ],
+  "granit:urun-labrador-hq": [
+    "Labrador Hq",
+    "Granit",
+    ""
+  ],
+  "granit:urun-magic-black": [
+    "Magic Black",
+    "Granit",
+    ""
+  ],
+  "granit:urun-nero-turka": [
+    "Nero Turka",
+    "Granit",
+    ""
+  ],
+  "granit:urun-nero-zimbabwe-patinatolu": [
+    "Nero Zimbabwe Patinatolu",
+    "Granit",
+    ""
+  ],
+  "granit:urun-platinum-white": [
+    "Platinum White",
+    "Granit",
+    ""
+  ],
+  "granit:urun-rain-white": [
+    "Rain White",
+    "Granit",
+    ""
+  ],
+  "granit:urun-rosa-beta": [
+    "Rosa Beta",
+    "Granit",
+    ""
+  ],
+  "granit:urun-rosa-minho": [
+    "Rosa Minho",
+    "Granit",
+    ""
+  ],
+  "granit:urun-rosa-porino": [
+    "Rosa Porino",
+    "Granit",
+    ""
+  ],
+  "granit:urun-star-galaxy": [
+    "Star Galaxy",
+    "Granit",
+    ""
+  ],
+  "granit:urun-tan-brown": [
+    "Tan Brown",
+    "Granit",
+    ""
+  ],
+  "granit:urun-violet": [
+    "Violet",
+    "Granit",
+    ""
+  ],
+  "granit:urun-white-pearl": [
+    "White Pearl",
+    "Granit",
+    ""
+  ],
+  "kale:310101108727": [
+    "Calacatta Caldia Mat Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101108729": [
+    "Calacatta Caldia Parlak Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101108839": [
+    "Patagonia Parlak Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101108880": [
+    "Luxury Cement Beyaz Mat Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101108992": [
+    "Bronze Line Parlak Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101108994": [
+    "Calacatta Viola Mat Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101108996": [
+    "Calacatta Viola Parlak Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101109066": [
+    "Calacatta Gold Parlak Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101109103": [
+    "Port Laurent Parlak Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101109149": [
+    "Alaska White Parlak Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101109166": [
+    "Marble Statuario Mat Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101109296": [
+    "Luxury Cement Çimento Mat Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101109314": [
+    "Innovation 2.0 Beyaz Mat Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101109316": [
+    "Innovation Siyah Mat Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101109348": [
+    "Innovation Mega Beyaz Parlak Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101109605": [
+    "Denise Parlak Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101109803": [
+    "Terra Rossa Mat Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101110172": [
+    "Calacatta Unique Modül A Mat Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101110174": [
+    "Calacatta Unique Modül B Mat Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101110184": [
+    "Florence Modül A Mat Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101110186": [
+    "Florence Modül B Mat Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101110190": [
+    "Golden Hour Modül A Mat Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101110198": [
+    "Pietra Nero Modül B Mat Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101110204": [
+    "Calacatta Unique Modül A Parlak Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101110206": [
+    "Calacatta Unique Modül B Parlak Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101110212": [
+    "Florence Modül A Parlak Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101110214": [
+    "Florence Modül B Parlak Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101110222": [
+    "Pietra Nero Modül B Parlak Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101110224": [
+    "Patagonia Modül A-B Parlak Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101110228": [
+    "Quarz Jadore Modül A Parlak Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101110230": [
+    "Quarz Jadore Modül B Parlak Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101110232": [
+    "Marble Statuario Parlak Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101110566": [
+    "Silver Roots Parlak Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101110575": [
+    "Calacatta Extra Vein Mat Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101111436": [
+    "Patagonia Flower Parlak Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101111437": [
+    "Black Swan Mat Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101112350": [
+    "Dreamy Red Vein Parlak Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101112596": [
+    "Massive Mat Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101113085": [
+    "Highway Kemik Mat Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101113274": [
+    "Borgogna Stone Kemik Mat Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101113346": [
+    "Mayfair Vein Mat Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101113347": [
+    "Constantinople Vein Mat Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101113349": [
+    "Calacatta Oro Vein Mat Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101113562": [
+    "Fiori Di Bosco Parlak Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101113664": [
+    "Reve Traverten Mat Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101113906": [
+    "Calacatta Unique Parlak Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101115180": [
+    "Imperiale Brown Mat Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101115182": [
+    "Imperiale Brown Parlak Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101115234": [
+    "Rosso Lepanto Parlak Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "kale:310101115267": [
+    "Cityscape 2.0 Mat Porselen Plaka",
+    "Porselen",
+    "Kale / T-ONE"
+  ],
+  "mermer:urun-amazonia": [
+    "Amazonia",
+    "Mermer",
+    ""
+  ],
+  "mermer:urun-arabescato": [
+    "Arabescato",
+    "Mermer",
+    ""
+  ],
+  "mermer:urun-bruno-perla": [
+    "Bruno Perla",
+    "Mermer",
+    ""
+  ],
+  "mermer:urun-calacatta": [
+    "Calacatta",
+    "Mermer",
+    ""
+  ],
+  "mermer:urun-calacatta-gold": [
+    "Calacatta Gold",
+    "Mermer",
+    ""
+  ],
+  "mermer:urun-carrara-gioia": [
+    "Carrara Gioia",
+    "Mermer",
+    ""
+  ],
+  "mermer:urun-carrara-statuario": [
+    "Carrara Statuario",
+    "Mermer",
+    ""
+  ],
+  "mermer:urun-elazig-visne": [
+    "Elazığ Vişne",
+    "Mermer",
+    ""
+  ],
+  "mermer:urun-emperador-dark": [
+    "Emperador Dark",
+    "Mermer",
+    ""
+  ],
+  "mermer:urun-emperador-dark-light": [
+    "Emperador Dark Light",
+    "Mermer",
+    ""
+  ],
+  "mermer:urun-emperador-dark-spain": [
+    "Emperador Dark Spain",
+    "Mermer",
+    ""
+  ],
+  "mermer:urun-forest-brown-patinatolu": [
+    "Forest Brown Patinatolu",
+    "Mermer",
+    ""
+  ],
+  "mermer:urun-forest-green-patinatolu": [
+    "Forest Green Patinatolu",
+    "Mermer",
+    ""
+  ],
+  "mermer:urun-grizio": [
+    "Grizio",
+    "Mermer",
+    ""
+  ],
+  "mermer:urun-marmara": [
+    "Marmara",
+    "Mermer",
+    ""
+  ],
+  "mermer:urun-olive-maron": [
+    "Olive Maron",
+    "Mermer",
+    ""
+  ],
+  "mermer:urun-panda-white": [
+    "Panda White",
+    "Mermer",
+    ""
+  ],
+  "mermer:urun-pietra-grey": [
+    "Pietra Grey",
+    "Mermer",
+    ""
+  ],
+  "mermer:urun-toros-black": [
+    "Toros Black",
+    "Mermer",
+    ""
+  ],
+  "mermer:urun-tundra-grey": [
+    "Tundra Grey",
+    "Mermer",
+    ""
+  ],
+  "mermer:urun-verde-guatemala": [
+    "Verde Guatemala",
+    "Mermer",
+    ""
+  ],
+  "mermer:urun-volakas": [
+    "Volakas",
+    "Mermer",
+    ""
+  ],
+  "onyx:urun-bal-onyx": [
+    "Bal Onyx",
+    "Onyx",
+    ""
+  ],
+  "onyx:urun-iranian-blue-onyx": [
+    "Iranian Blue Onyx",
+    "Onyx",
+    ""
+  ],
+  "partner:310100700789": [
+    "Aterna Smoke Mat Porselen Karo",
+    "Porselen",
+    "Kalebodur"
+  ],
+  "partner:310100700792": [
+    "Pietra Di Gre Cream Mat Porselen Karo",
+    "Porselen",
+    "Kalebodur"
+  ],
+  "partner:310100800792": [
+    "Berry Brown Marble Parlak Porselen Karo",
+    "Porselen",
+    "Kalebodur"
+  ],
+  "partner:310200200826": [
+    "Zero 2.0 Ada Oval Çanak Lavabo Mat Latte 60 × 40 cm",
+    "Banyo ürünleri",
+    "Kale"
+  ],
+  "partner:410200505712": [
+    "Tandem Lavabo Bataryası Gun Grey",
+    "Banyo ürünleri",
+    "Kale"
+  ],
+  "partner:610100201600": [
+    "Fold Pro Set Mat Vizon 100 cm",
+    "Banyo ürünleri",
+    "Kale"
+  ],
+  "quartzite:urun-avacado": [
+    "Avocado",
+    "Kuvarsit",
+    ""
+  ],
+  "quartzite:urun-belvedere": [
+    "Belvedere",
+    "Kuvarsit",
+    ""
+  ],
+  "quartzite:urun-blue-roma": [
+    "Blue Roma",
+    "Kuvarsit",
+    ""
+  ],
+  "quartzite:urun-cristallo": [
+    "Cristallo",
+    "Kuvarsit",
+    ""
+  ],
+  "quartzite:urun-green-army": [
+    "Green Army",
+    "Kuvarsit",
+    ""
+  ],
+  "quartzite:urun-lemurian": [
+    "Lemurian",
+    "Kuvarsit",
+    ""
+  ],
+  "quartzite:urun-patagonia": [
+    "Patagonia",
+    "Kuvarsit",
+    ""
+  ],
+  "quartzite:urun-revolution": [
+    "Revolution",
+    "Kuvarsit",
+    ""
+  ],
+  "quartzite:urun-roma-imperial": [
+    "Roma Imperial",
+    "Kuvarsit",
+    ""
+  ],
+  "quartzite:urun-tropical": [
+    "Tropical",
+    "Kuvarsit",
+    ""
+  ],
+  "quartzite:urun-victoria-regina": [
+    "Victoria Regina",
+    "Kuvarsit",
+    ""
+  ],
+  "tone:tone-001": [
+    "Alaska White",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-002": [
+    "Black Swan",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-003": [
+    "Borgogna Stone Bone",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-004": [
+    "Borgogna Stone Natural",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-005": [
+    "Bronze Line",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-006": [
+    "Calacatta Caldia",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-007": [
+    "Calacatta Extra Vein",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-008": [
+    "Calacatta Gold",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-009": [
+    "Calacatta Oro Vein",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-010": [
+    "Calacatta Unique",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-011": [
+    "Calacatta Viola",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-012": [
+    "Calcario Collection Greige",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-013": [
+    "Calcario Collection Light Greige",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-014": [
+    "Cityscape 2.0",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-015": [
+    "Constantinople Vein",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-016": [
+    "Crystallus",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-017": [
+    "Denise",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-018": [
+    "Dreamy Red Vein",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-019": [
+    "Earth Rapolano Ivory",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-020": [
+    "Earth Rapolano Silver",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-021": [
+    "Earth Travertine Ivory",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-022": [
+    "Earth Travertine Silver",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-023": [
+    "Fiori Di Bosco",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-024": [
+    "Florence",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-025": [
+    "Golden Hour",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-026": [
+    "Highway Bone",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-027": [
+    "Hollywood Kahve",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-028": [
+    "Imperiale Brown",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-029": [
+    "Industrial",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-030": [
+    "Innovation Black",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-031": [
+    "Innovation Extra White",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-032": [
+    "Innovation Mega Black",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-033": [
+    "Innovation White",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-034": [
+    "Intonaco Anthracite",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-035": [
+    "Intonaco Beige",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-036": [
+    "Intonaco Grey",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-037": [
+    "Intonaco Light Grey",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-038": [
+    "Intonaco White",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-039": [
+    "Luxury Cement Cemento",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-040": [
+    "Luxury Cement White",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-041": [
+    "Marble Statuario",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-042": [
+    "Massive",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-043": [
+    "Mayfair Vein",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-044": [
+    "Metallic-Anthracite",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-045": [
+    "Olimpo",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-046": [
+    "Palissandro",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-047": [
+    "Patagonia Flower",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-048": [
+    "Patagonia",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-049": [
+    "Pietra Nero",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-050": [
+    "Port Laurent",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-051": [
+    "Quarzite J adore",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-052": [
+    "Reve Travertine",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-053": [
+    "Rosso Lepanto",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-054": [
+    "Sarrancolin",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-055": [
+    "Silver Roots",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-056": [
+    "Taj Mahal",
+    "Porselen",
+    "T-One"
+  ],
+  "tone:tone-057": [
+    "Terra Rossa",
+    "Porselen",
+    "T-One"
+  ],
+  "traverten:urun-turkiye-traverten": [
+    "Türkiye Traverten",
+    "Traverten",
+    ""
+  ]
+}

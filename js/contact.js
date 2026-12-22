@@ -1,138 +1,180 @@
-(() => {
+(async () => {
   const form = document.querySelector('[data-contact-form]');
   if (!form) return;
-
-  const feedback = document.getElementById('formFeedback');
-  const submitButton = form.querySelector('button[type="submit"]');
-  const config = window.BEKAMAR_CONTACT_CONFIG || {};
-  const endpoint = typeof config.apiUrl === 'string' ? config.apiUrl.trim() : '';
-  const page = location.pathname.split('/').filter(Boolean).filter(part => part !== 'index.html').pop();
-  const trap = document.createElement('input');
-  trap.name = 'website';
-  trap.autocomplete = 'off';
-  trap.tabIndex = -1;
-  trap.hidden = true;
-  form.append(trap);
-  const params = new URLSearchParams(window.location.search);
-  let productId;
-  const topic = form.elements.namedItem('topic');
-  const candidate = params.get('productId');
-  const enabled = endpoint && !location.hostname.endsWith('.github.io') && location.protocol !== 'file:';
-  if (enabled && page === 'bize-ulasin' && [...params].length === 1 && /^[a-z]+:[a-z0-9-]{1,180}$/.test(candidate || '')) {
-    submitButton.disabled = true;
-    fetch('/api/product.php?id=' + encodeURIComponent(candidate), {
-      signal: AbortSignal.timeout?.(6000), redirect: 'error'
-    }).then(response => {
-      if (!response.ok) throw new Error('Ürün bilgisi alınamadı.');
-      return response.json();
-    }).then(product => {
-      if (product?.id !== candidate) return;
-      const summary = document.createElement('div');
-      summary.className = 'contact-product';
-      const label = document.createElement('strong');
-      label.textContent = 'İlgilendiğiniz Ürün';
-      summary.append(label, [product.name, product.category, product.brand].filter(Boolean).join(' — '));
-      form.prepend(summary);
-      productId = product.id;
-      if (product.brand && topic.selectedIndex === 0) topic.value = 'Proje ve fiyat teklifi';
-    }).catch(() => {
-      feedback.textContent = 'Ürün bilgisi alınamadı. Genel iletişim formunu kullanabilirsiniz.';
-    }).finally(() => { submitButton.disabled = false; });
-  } else if (page === 'bize-ulasin' && !params.has('productId') && !params.has('urun')) {
-    const categories = { quartzite: 'Quarzite', granit: 'Granit', mermer: 'Mermer', traverten: 'Traverten', onyx: 'Onyx' };
-    const subject = params.get('konu');
-    if (Object.hasOwn(categories, subject)) {
-      form.elements.message.value = categories[subject] + (params.get('talep') === 'numune'
-        ? ' koleksiyonu için numune ve ürün bilgisi almak istiyorum.'
-        : ' koleksiyonu hakkında bilgi almak istiyorum.');
-    } else if (subject === 'florim') {
-      topic.value = 'Proje ve fiyat teklifi';
-      form.elements.message.value = 'Florim koleksiyonları için fiyat teklifi almak istiyorum.';
+  const api = window.contactApi;
+  const button = form.querySelector('[type=submit]');
+  const feedback = form.querySelector('#formFeedback');
+  const mount = form.querySelector('[data-contact-turnstile]');
+  const dialog = form.closest('dialog');
+  const demo = api?.enabled && api.demo;
+  const fixed = { email: 'demo@example.invalid', phone: '0000000000', message: 'Bekamar demo test talebi.' };
+  if (demo) {
+    const notice = document.createElement('p');
+    notice.className = 'form-feedback';
+    notice.textContent = 'Bu form test amaçlıdır.';
+    form.prepend(notice);
+    for (const [name, text] of Object.entries(fixed)) {
+      const field = form.elements.namedItem(name);
+      field.defaultValue = field.value = text;
+      field.readOnly = true;
+    }
+    for (const name of ['company', 'product', 'topic']) {
+      const field = form.elements.namedItem(name);
+      if (field) field.disabled = true;
     }
   }
-  const setState = (state, message = '') => {
-    form.dataset.state = state;
-    feedback.dataset.state = state;
-    feedback.replaceChildren();
-    if (message) feedback.append(document.createTextNode(message));
-  };
-
-  const addFallback = () => {
-    const link = document.createElement('a');
-    link.href = 'mailto:info@bekamar.com';
-    link.textContent = 'E-posta taslağı oluştur';
-    feedback.append(' ', link);
-  };
-
-  if (!enabled) {
-    setState('error', 'G\u00fcvenli form g\u00f6nderimi hen\u00fcz etkin de\u011fil. Talebinizi e-posta uygulaman\u0131zda a\u00e7\u0131n: ');
-    addFallback();
-    form.addEventListener('submit', event => event.preventDefault());
-    submitButton.disabled = true;
-    return;
+  if (!api?.enabled) {
+    form.querySelectorAll('input, select, textarea, button').forEach(field => { field.disabled = true; });
+    form.prepend(feedback);
+    feedback.textContent = 'Önizleme sürümünde form gönderime kapalıdır.';
   }
+  const trap = document.createElement('input');
+  Object.assign(trap, { hidden: true, disabled: !api?.enabled, name: 'website', autocomplete: 'off', tabIndex: -1 });
+  form.append(trap);
+  const value = name => form.elements.namedItem(name)?.value.trim() || '';
+  const show = (message, state = 'error') => {
+    form.dataset.state = feedback.dataset.state = state;
+    feedback.textContent = message;
+  };
+  let product = {};
+  let token = '';
+  let widget;
+  let busy = false;
+  let retryAt = 0;
+  let previous;
+  const sync = () => {
+    button.disabled = busy || !token || Date.now() < retryAt;
+  };
 
   form.addEventListener('submit', async event => {
     event.preventDefault();
-    if (submitButton.disabled || form.dataset.state === 'loading') return;
-    const structured = Boolean(form.elements.namedItem('firstName') && form.elements.namedItem('lastName'));
-    const fields = (structured ? ['firstName', 'lastName', 'email', 'phone'] : ['name', 'email', 'topic', 'message', 'phone']).map(name => form.elements.namedItem(name));
-    const validPhone = value => /^[+()\d\s.-]{7,40}$/.test(value) && (value.match(/\d/g) || []).length >= 7;
-    const requestTypeInputs = [...form.querySelectorAll('[name="requestType"]')];
-    const requestTypes = requestTypeInputs.filter(field => field.checked).map(field => field.value);
-    if (requestTypeInputs.length && !requestTypes.length) {
-      setState('error', 'En az bir talep t\u00fcr\u00fc se\u00e7in.');
-      requestTypeInputs[0].focus();
-      return;
+    if (busy || button.disabled || !token || Date.now() < retryAt || trap.value) return;
+    const fullName = dialog ? value('firstName') + ' ' + value('lastName') : value('name');
+    if (demo && fullName !== 'Eylül Bekamar')
+      return show('Test için ad soyad alanına yalnızca Eylül Bekamar yazabilirsiniz.');
+    const email = demo ? fixed.email : value('email');
+    const phone = demo ? fixed.phone : value('phone').replace(/\D/g, '');
+    const note = demo ? fixed.message : value('message');
+    const sourcePage = location.origin + location.pathname;
+    if (fullName.length < 2 || fullName.length > 100 ||
+        (dialog && (value('firstName').length < 2 || value('lastName').length < 2))) {
+      return show('Lütfen adınızı ve soyadınızı kontrol edin (toplam 2–100 karakter).');
     }
-    const invalid = fields.filter(field => {
-      const value = field.value.trim();
-      if (!structured && field.name === 'phone' && !value) return false;
-      return !value || ((field.name === 'name' || field.name === 'message' || field.name === 'firstName' || field.name === 'lastName') && value.length < 2) || (field.type === 'email' && !field.validity.valid) || (field.type === 'tel' && !validPhone(value));
-    });
-    form.querySelectorAll('[aria-invalid="true"]').forEach(field => field.removeAttribute('aria-invalid'));
-    form.querySelectorAll('.field-error').forEach(error => { error.textContent = ''; });
-    if (invalid.length) {
-      for (const field of invalid) {
-        field.setAttribute('aria-invalid', 'true');
-        const error = document.getElementById(`${field.name}-error`);
-        if (error) error.textContent = field.type === 'email' ? 'Ge\u00e7erli bir e-posta adresi girin.' : field.type === 'tel' && !validPhone(field.value.trim()) ? 'En az 7 rakam i\u00e7eren ge\u00e7erli bir telefon girin.' : (field.name === 'name' || field.name === 'message' || field.name === 'firstName' || field.name === 'lastName') && field.value.trim().length < 2 ? 'En az iki karakter girin.' : 'Bu alan\u0131 doldurun.';
-      }
-      setState('error', 'L\u00fctfen i\u015faretli alanlar\u0131 kontrol edin.');
-      invalid[0].focus();
-      return;
-    }
-
-    submitButton.disabled = true;
-    setState('loading', 'Mesaj\u0131n\u0131z g\u00f6nderiliyor\u2026');
+    if (!demo && (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !form.elements.email.validity.valid))
+      return show('Lütfen geçerli bir e-posta adresi yazın.');
+    if (!demo && (!/^\+?[\d ().-]+$/.test(value('phone')) || !/^\d{7,15}$/.test(phone)))
+      return show('Telefon numaranız 7–15 rakam içermelidir.');
+    if (dialog && !value('requestType')) return show('Lütfen talep türünü seçin.');
+    if (!dialog && note.length < 10) return show('Lütfen en az 10 karakterlik bir mesaj yazın.');
+    const context = dialog ? [
+      document.body.dataset.catalogBrand || 'Florim', value('requestType'),
+      value('company') && 'Firma: ' + value('company'),
+      value('product') && 'Ürün / koleksiyon: ' + value('product'),
+    ] : ['Konu: ' + value('topic')];
+    const message = demo ? fixed.message : [note, ...context].filter(Boolean).join('\n');
+    if (message.length < 10 || message.length > 2000)
+      return show('Ek bilgilerle birlikte mesaj 10–2000 karakter olmalıdır. Lütfen uzunluğu kontrol edin.');
+    if (sourcePage.length > 2048) return show('Sayfa adresi çok uzun.');
+    const data = { fullName, email, phone, message, sourcePage, ...product, honeypot: '' };
+    const fingerprint = JSON.stringify(data);
+    if (previous?.fingerprint !== fingerprint) previous = { fingerprint, id: crypto.randomUUID() };
+    busy = true;
+    sync();
+    show('Talebiniz gönderiliyor…', 'loading');
+    const fields = [...form.querySelectorAll('input:enabled, textarea:enabled, select:enabled')];
+    fields.forEach(field => { field.disabled = true; });
     try {
-      const response = await fetch(endpoint, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        redirect: 'error',
-        mode: 'same-origin',
-        body: JSON.stringify({ ...Object.fromEntries(new FormData(form)), page, productId }),
-      });
-      const result = await response.json().catch(() => null);
-      if (!response.ok || result?.ok !== true) {
-        const messages = {
-          duplicate: 'Bu talep yakın zamanda işleme alındı. Lütfen tekrar göndermeyin.',
-          invalid: 'Alanları kontrol edin. HTML etiketleri ve açı ayraçları kullanmayın.',
-          rate_limited: 'K\u0131sa s\u00fcrede \u00e7ok fazla deneme yap\u0131ld\u0131. Biraz bekleyip yeniden deneyin.',
-          temporarily_unavailable: 'Form g\u00f6nderimi ge\u00e7ici olarak kullan\u0131lam\u0131yor.',
-          email_unavailable: 'Mesaj\u0131n\u0131z g\u00f6nderilemedi. L\u00fctfen e-posta ile ula\u015f\u0131n.',
-        };
-        throw new Error(messages[result?.error] || 'Mesaj\u0131n\u0131z g\u00f6nderilemedi. L\u00fctfen yeniden deneyin.');
+      const result = await api.send({ ...data, requestId: previous.id, turnstileToken: token });
+      if (result.ok) {
+        form.reset();
+        previous = null;
       }
-      setState('success', result.mock
-        ? 'Yerel test başarılı. E-posta gönderilmedi.'
-        : 'E-posta sunucusu talebinizi kabul etti. Talep numaranız ' + result.id);
-      form.reset();
-    } catch (error) {
-      setState('error', error instanceof TypeError ? 'Sunucuya ula\u015f\u0131lamad\u0131. L\u00fctfen yeniden deneyin veya e-posta ile ula\u015f\u0131n.' : error.message);
-      addFallback();
+      show(result.message, result.ok ? 'success' : 'error');
+      if (result.seconds) {
+        retryAt = Date.now() + result.seconds * 1000;
+        setTimeout(sync, result.seconds * 1000 + 50);
+      }
     } finally {
-      submitButton.disabled = false;
+      fields.forEach(field => { field.disabled = false; });
+      busy = false;
+      token = '';
+      sync();
+      window.turnstile.reset(widget);
     }
   });
+
+  const params = new URLSearchParams(location.search);
+  const brandGroup = new Map([['Calisco', 'calisco'], ['Çimstone', 'cimstone']]);
+  const group = params.get('konu') || brandGroup.get(params.get('marka'));
+  const categories = { granit: 'Granit', mermer: 'Mermer', quartzite: 'Kuvarsit', traverten: 'Traverten',
+    onyx: 'Onyx', florim: 'Florim', calisco: 'Calisco', 'calisco-teklif': 'Calisco', cimstone: 'Çimstone' };
+  let warning = '';
+  if (!dialog && (params.has('productId') || params.has('urun'))) {
+    try {
+      const catalog = await (await fetch('../js/contact-products.json', {
+        signal: AbortSignal.timeout(6000), redirect: 'error',
+      })).json();
+      const matches = Object.entries(catalog).filter(([id, [name]]) =>
+        params.has('productId') ? params.getAll('productId').length === 1 && !params.has('urun') && id === params.get('productId')
+          : params.getAll('urun').length === 1 && params.getAll('konu').length === 1 &&
+            id.startsWith(group + ':urun-') && name === params.get('urun'));
+      if (matches.length !== 1) throw new Error();
+      const [name, category, brand] = matches[0][1];
+      if (!name || name.length > 150 || !category || category.length > 80) throw new Error();
+      product = { productName: name, productCategory: category };
+      const summary = document.createElement('div');
+      summary.className = 'contact-product';
+      const label = document.createElement('strong');
+      label.textContent = 'İlgilendiğiniz ürün';
+      summary.append(label, [name, category, brand].filter(Boolean).join(' — '));
+      form.prepend(summary);
+      if (brand) form.elements.topic.value = 'Proje ve fiyat teklifi';
+    } catch {
+      warning = 'Ürün doğrulanamadı. Genel iletişim formunu kullanabilirsiniz. ';
+      show(warning);
+    }
+  } else if (!demo && !dialog && Object.hasOwn(categories, group)) {
+    const quote = group === 'florim' || group === 'calisco-teklif';
+    if (quote) form.elements.topic.value = 'Proje ve fiyat teklifi';
+    form.elements.message.value = categories[group] + ' koleksiyonu için ' +
+      (params.get('talep') === 'numune' ? 'numune ve ürün bilgisi' : quote ? 'fiyat teklifi' : 'bilgi') + ' almak istiyorum.';
+  }
+
+  if (!api?.enabled) {
+    show(warning + 'Önizleme sürümünde form gönderime kapalıdır.', 'preview');
+    return;
+  }
+
+  const securityError = 'Güvenlik doğrulamasını yenileyin. Sorun sürerse sayfayı yeniden açın.';
+  const invalidate = () => {
+    token = '';
+    sync();
+    if (!busy) show(securityError);
+  };
+  const script = document.createElement('script');
+  script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+  script.onerror = invalidate;
+  script.onload = () => {
+    try {
+      mount.hidden = false;
+      widget = window.turnstile.render(mount, {
+        sitekey: window.BEKAMAR_CONTACT_CONFIG.siteKey, action: 'contact', size: 'compact',
+        callback: response => {
+          if (typeof response !== 'string' || !response.trim() || response.length > 2048) return invalidate();
+          token = response;
+          if (feedback.textContent === securityError) show(warning, 'idle');
+          sync();
+        },
+        'error-callback': invalidate, 'timeout-callback': invalidate,
+        'expired-callback': () => { invalidate(); window.turnstile.reset(widget); },
+      });
+    } catch { invalidate(); }
+  };
+  const load = () => document.head.append(script);
+  if (dialog && !dialog.open) {
+    const observer = new MutationObserver(() => {
+      if (dialog.open) { observer.disconnect(); load(); }
+    });
+    observer.observe(dialog, { attributes: true, attributeFilter: ['open'] });
+  } else load();
 })();
